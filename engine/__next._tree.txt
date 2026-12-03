@@ -1,0 +1,5 @@
+:HL["/burhan-js/_next/static/chunks/08s72cy6emdi6.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"engine","h":96,"c":"$Q2"}]]
+0:{"b":"K_l7njmcJTSpAX3kur2uG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
