@@ -1,6 +1,6 @@
-:HL["/burhan-js/_next/static/chunks/41ipg7wh30ozh.css","style"]
+:HL["/burhan-js/_next/static/chunks/0wodg5yjrdqjl.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"not-defined","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"explain-error","h":262240,"c":"$Q2"}]]
-0:{"b":"f8MRzAyxeHhxFNXsMLGhK","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"S19d8Vz_PHeUE5mSp4OpF","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

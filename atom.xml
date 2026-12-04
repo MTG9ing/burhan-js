@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
+  <title>برهان — دروس javascript بالعربي</title>
+  <subtitle>كل درس ببرهان متشغّل، والناتج منسوخ من التشغيل نفسه.</subtitle>
+  <link href="https://mtg9ing.github.io/burhan-js/atom.xml" rel="self"/>
+  <link href="https://mtg9ing.github.io/burhan-js/"/>
+  <id>https://mtg9ing.github.io/burhan-js/</id>
+  <updated>2026-12-04T00:00:00Z</updated>
+  <author><name>برهان</name></author>
+  <entry>
+    <title>سلسلة الأخطاء: cause</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/gem-error-cause/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/gem-error-cause/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>لما تغلّف error برسالة أوضح، `cause` بيحفظ الأصل: السلسلة الكاملة بتفضل موجودة.</summary>
+  </entry>
+  <entry>
+    <title>structuredClone بالتفصيل</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/gem-structuredclone/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/gem-structuredclone/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`structuredClone` بتنسخ أعمق من spread، وبتفهم Date و Map والحلقات الدائرية، بس ليها حدود واضحة.</summary>
+  </entry>
+  <entry>
+    <title>Array.fromAsync</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/gem-fromasync/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/gem-fromasync/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`Array.fromAsync` بتحوّل async iterator لarray جاهزة، فبتختصر `for await` اللي بتجمع بإيدك.</summary>
+  </entry>
+  <entry>
+    <title>allSettled و any</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/gem-promise-combos/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/gem-promise-combos/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`Promise.all` مش هي بس: `allSettled` بتستنى الكل مهما حصل، و`any` بتكسب بأول نجاح.</summary>
+  </entry>
+  <entry>
+    <title>Promise بمفاتيح برّه</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/gem-withresolvers/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/gem-withresolvers/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`Promise.withResolvers` بتديك الـpromise والـresolve والـreject برّه الـconstructor، فبتقفل الفجوة بين callbacks القديمة والـasync.</summary>
+  </entry>
+  <entry>
+    <title>iterators عليها map و filter</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/gem-iterator-helpers/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/gem-iterator-helpers/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>أي iterator بقى عليه `map` و`filter` و`take` زي الـarray، بس كسول: مفيش حساب لحد ما تطلب القيمة.</summary>
+  </entry>
+  <entry>
+    <title>عمليات المجموعات الجاهزة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/gem-set-methods/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/gem-set-methods/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>الـSet بقى فيها union و intersection و difference: عمليات المجموعات اللي كنت بتكتبها بإيدك بقت جاهزة من ES2025.</summary>
+  </entry>
+  <entry>
+    <title>جمّع بسطر: groupBy</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/gem-groupby/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/gem-groupby/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>التجميع اللي كنت بتعمله بإيدك بـreduce بقى سطر واحد: Object.groupBy بترجّع object، و Map.groupBy بترجّع Map.</summary>
+  </entry>
+  <entry>
+    <title>الوضع الصارم والفخاخ الشائعة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/strict-mode/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/strict-mode/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`'use strict'` وقايمة الأخطاء اللي كل مبتدئ بيقع فيها، ومعاها الحل لكل واحدة.</summary>
+  </entry>
+  <entry>
+    <title>الاختبار</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/testing/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/testing/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>اختبار تلقائي بـ `node:test` و`assert`: اكتب مرة، وشغّله ألف مرة من غير قلق.</summary>
+  </entry>
+  <entry>
+    <title>الأداء والذاكرة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/performance/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/performance/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>قِس قبل ما تحسّن: الوقت بيضيع فين، وإزاي تكتب كود سريع، وإيه اللي بيمنع تسريب الذاكرة.</summary>
+  </entry>
+  <entry>
+    <title>events</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/events/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/events/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`addEventListener` وانتشار الحدث والتفويض: إزاي الصفحة بتتفاعل مع المستخدم.</summary>
+  </entry>
+  <entry>
+    <title>الـ DOM</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/dom/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/dom/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>صفحة الويب كشجرة objects: إزاي تختارها وتغيّرها من جافاسكريبت، وإيه اللي مش موجود بره المتصفح.</summary>
+  </entry>
+  <entry>
+    <title>الثبات ونسخ البيانات</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/immutability/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/immutability/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>متعدّلش البيانات، اعمل نسخة جديدة: مفاجآت أقل وأسهل في الاختبار.</summary>
+  </entry>
+  <entry>
+    <title>Proxy و Reflect</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/proxy-reflect/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/proxy-reflect/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>اعترض القراءة والكتابة على أي object: التحقق والقيم الافتراضية والتتبع.</summary>
+  </entry>
+  <entry>
+    <title>fetch والشبكة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/fetch/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/fetch/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>اطلب بيانات من server: الـrequest، والـresponse، وفحص الحالة، وأخطاء الشبكة اللي الـ`catch` مبيمسكهاش.</summary>
+  </entry>
+  <entry>
+    <title>async patterns</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/async-patterns/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/async-patterns/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>المهلة والإلغاء والمحاولة تاني والتزامن المحدود: اللي بيفرّق كود الإنتاج عن كود التجربة.</summary>
+  </entry>
+  <entry>
+    <title>event loop</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/event-loop/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/event-loop/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>إزاي جافاسكريبت بتعمل حاجات كتير بخيط واحد: الـstack، والـqueue، و microtask.</summary>
+  </entry>
+  <entry>
+    <title>modules</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/modules/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/modules/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>قسّم الكود لملفات بتصدّر وتستورد: `export` و`import`، والdynamic، والفرق عن CommonJS.</summary>
+  </entry>
+  <entry>
+    <title>التواريخ و Intl</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/dates-intl/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/dates-intl/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`Date` ومشاكلها، والتنسيق الصح بالعربي بـ `Intl` بدل نصوص مكتوبة بإيدك.</summary>
+  </entry>
+  <entry>
+    <title>التعبيرات النمطية</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/regex/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/regex/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>أداة قوية للبحث في النصوص: الأنماط والflags والمجموعات، وإمتى تتجنبها.</summary>
+  </entry>
+  <entry>
+    <title>JSON</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/json/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/json/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>صيغة نصية لتبادل البيانات: `stringify` و`parse`، وإيه اللي بيضيع في الطريق.</summary>
+  </entry>
+  <entry>
+    <title>errors</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/errors/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/errors/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`try` و`catch` و`finally`، وأنواع errors، وإزاي تكتب error الناس تفهمها.</summary>
+  </entry>
+  <entry>
+    <title>generators</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/generators/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/generators/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>function ينفع توقفها وتكمّلها: بتطلّع قيم لما تطلبها، وبتعمل سلاسل ملهاش نهاية.</summary>
+  </entry>
+  <entry>
+    <title>iterator و Symbol</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/iterators/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/iterators/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`for...of` بتشتغل إزاي من جوه، وإزاي تخلّي أي object قابل للمرور عليه.</summary>
+  </entry>
+  <entry>
+    <title>Map و Set</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/map-set/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/map-set/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>بنيتين بيانات بيحلّوا مشاكل object و array: مفاتيح من أي نوع، وقيم من غير تكرار.</summary>
+  </entry>
+  <entry>
+    <title>getters و setters والحقول الخاصة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/accessors/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/accessors/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>property شكلها حقل وبتشتغل زي function: للتحقق، وللقيم المحسوبة، ولإخفاء التفاصيل.</summary>
+  </entry>
+  <entry>
+    <title>الوراثة والـprototype</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/prototypes/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/prototypes/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>كل object ليه أب بيدوّر فيه على اللي مش لاقيه. السلسلة دي هي أساس الوراثة كلها.</summary>
+  </entry>
+  <entry>
+    <title>classes</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/classes/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/classes/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>قالب بتعمل منه objects شبه بعض: constructor، و methods، وحقول، و static.</summary>
+  </entry>
+  <entry>
+    <title>الكلمة this</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/this/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/this/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`this` مبتتحددش فين اتكتبت، لكن فين اتنادت. أربع قواعد بيحلّوا كل الحالات.</summary>
+  </entry>
+  <entry>
+    <title>الاستدعاء الذاتي</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/recursion/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/recursion/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>function بتنادي نفسها: امتى بتبقى أوضح من loops، وإزاي متخلّيش الذاكرة تنهار.</summary>
+  </entry>
+  <entry>
+    <title>higher-order functions و callback</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/higher-order/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/higher-order/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>function بتستقبل function أو بترجّع function: أساس `map` و`filter` ولغة جافاسكريبت كلها.</summary>
+  </entry>
+  <entry>
+    <title>التفكيك</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/destructuring/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/destructuring/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>اسحب القيم من array أو object لـvariables في سطر واحد، بأسماء جديدة وقيم افتراضية.</summary>
+  </entry>
+  <entry>
+    <title>array methods</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/array-methods/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/array-methods/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`map` و`filter` و`reduce` و`find` و`some` و`flat`: ست أدوات بتغنيك عن معظم loops.</summary>
+  </entry>
+  <entry>
+    <title>template literals</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/template-literals/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/template-literals/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>علامات الباكتيك: دمج القيم، وأسطر كتير، و tagged templates لما تحتاجها.</summary>
+  </entry>
+  <entry>
+    <title>القيم الافتراضية و rest و spread</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/default-rest-spread/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/default-rest-spread/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>تلات نقط في تلات مواضع: بتخلّي functions و arrays أقصر وأوضح.</summary>
+  </entry>
+  <entry>
+    <title>loops</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/loops/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/loops/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`for` و`while` و`for...of` و`for...in`: امتى تستخدم كل واحد، وأنهي واحد تتجنبه.</summary>
+  </entry>
+  <entry>
+    <title>numbers و BigInt</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/numbers/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/numbers/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>نوع واحد للأرقام العادية، وواحد للأرقام الضخمة، وأدوات Math لكل اللي بينهم.</summary>
+  </entry>
+  <entry>
+    <title>الكود بيشتغل إزاي</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/how-code-runs/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/how-code-runs/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>قبل ما تكتب سطر: مين اللي بيقرا كود جافاسكريبت، وفين بيشتغل، وإيه معنى إنك «تشغّله».</summary>
+  </entry>
+  <entry>
+    <title>غير المتزامن: Promises و async/await</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/async/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/async/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`async` و`await` بيخلّوا الكود غير المتزامن يتقري كأنه ورا بعض، مع errors تقدر تمسكها.</summary>
+  </entry>
+</feed>
