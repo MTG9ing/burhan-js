@@ -64,6 +64,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/async-in-loop/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/async-patterns/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/async/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/classes/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/control-flow/</loc><lastmod>2026-12-04</lastmod></url>
@@ -121,6 +122,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/nan-check/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/number-parse/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/numbers/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/object-spread-order/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/objects/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/operators/</loc><lastmod>2026-12-04</lastmod></url>
@@ -365,6 +367,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/this-lost/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/this/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/try-catch-async/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/try-finally-return/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/types/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/values/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/let-var-const/</loc><lastmod>2026-12-04</lastmod></url>

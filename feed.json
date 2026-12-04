@@ -62,6 +62,27 @@
    "date_modified": "2026-12-04T00:00:00Z"
   },
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/try-finally-return/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/try-finally-return/",
+   "title": "finally بتغلب return",
+   "summary": "الكود في `finally` بينفّذ في كل الحالات، ولو فيه `return` هو اللي بيرجع. والخطأ بيفضل ماشي لو الـ`finally` مفيش فيها `return`.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/",
+   "title": "new Boolean(false) بتنجح في الشرط",
+   "summary": "أي كائن في شرط بيعتبر صحيح، حتى لو جواه `false`. `new Boolean(false)` كائن، وده اللي بيوقّع الناس.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/",
+   "title": "Object.freeze بتجمّد المستوى الأول بس",
+   "summary": "`Object.freeze` بتمنع تعديل مفاتيح الكائن نفسه، لكن الكائنات اللي جوه بتفضل قابلة للتعديل. والكتابة على مجمّد بترمي خطأ في الوضع الصارم.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/",
    "url": "https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/",
    "title": "delete بتشيل المفتاح، undefined بتسيبه",
@@ -262,27 +283,6 @@
    "url": "https://mtg9ing.github.io/burhan-js/js/modules/",
    "title": "modules",
    "summary": "قسّم الكود لملفات بتصدّر وتستورد: `export` و`import`، والdynamic، والفرق عن CommonJS.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/dates-intl/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/dates-intl/",
-   "title": "التواريخ و Intl",
-   "summary": "`Date` ومشاكلها، والتنسيق الصح بالعربي بـ `Intl` بدل نصوص مكتوبة بإيدك.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/regex/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/regex/",
-   "title": "التعبيرات النمطية",
-   "summary": "أداة قوية للبحث في النصوص: الأنماط والflags والمجموعات، وإمتى تتجنبها.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/json/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/json/",
-   "title": "JSON",
-   "summary": "صيغة نصية لتبادل البيانات: `stringify` و`parse`، وإيه اللي بيضيع في الطريق.",
    "date_modified": "2026-12-04T00:00:00Z"
   }
  ]

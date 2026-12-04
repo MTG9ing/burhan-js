@@ -64,6 +64,27 @@
     <summary>التجميع اللي كنت بتعمله بإيدك بـreduce بقى سطر واحد: Object.groupBy بترجّع object، و Map.groupBy بترجّع Map.</summary>
   </entry>
   <entry>
+    <title>finally بتغلب return</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/try-finally-return/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/try-finally-return/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>الكود في `finally` بينفّذ في كل الحالات، ولو فيه `return` هو اللي بيرجع. والخطأ بيفضل ماشي لو الـ`finally` مفيش فيها `return`.</summary>
+  </entry>
+  <entry>
+    <title>new Boolean(false) بتنجح في الشرط</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>أي كائن في شرط بيعتبر صحيح، حتى لو جواه `false`. `new Boolean(false)` كائن، وده اللي بيوقّع الناس.</summary>
+  </entry>
+  <entry>
+    <title>Object.freeze بتجمّد المستوى الأول بس</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`Object.freeze` بتمنع تعديل مفاتيح الكائن نفسه، لكن الكائنات اللي جوه بتفضل قابلة للتعديل. والكتابة على مجمّد بترمي خطأ في الوضع الصارم.</summary>
+  </entry>
+  <entry>
     <title>delete بتشيل المفتاح، undefined بتسيبه</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/</id>
@@ -265,26 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/modules/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>قسّم الكود لملفات بتصدّر وتستورد: `export` و`import`، والdynamic، والفرق عن CommonJS.</summary>
-  </entry>
-  <entry>
-    <title>التواريخ و Intl</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/dates-intl/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/dates-intl/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>`Date` ومشاكلها، والتنسيق الصح بالعربي بـ `Intl` بدل نصوص مكتوبة بإيدك.</summary>
-  </entry>
-  <entry>
-    <title>التعبيرات النمطية</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/regex/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/regex/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>أداة قوية للبحث في النصوص: الأنماط والflags والمجموعات، وإمتى تتجنبها.</summary>
-  </entry>
-  <entry>
-    <title>JSON</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/json/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/json/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>صيغة نصية لتبادل البيانات: `stringify` و`parse`، وإيه اللي بيضيع في الطريق.</summary>
   </entry>
 </feed>
