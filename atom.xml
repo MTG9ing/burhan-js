@@ -64,6 +64,48 @@
     <summary>التجميع اللي كنت بتعمله بإيدك بـreduce بقى سطر واحد: Object.groupBy بترجّع object، و Map.groupBy بترجّع Map.</summary>
   </entry>
   <entry>
+    <title>length بيعدّ وحدات مش حروف</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/string-emoji/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/string-emoji/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`length` بتعدّ وحدات UTF-16، والإيموجي بيتاخد وحدتين. `[...s]` بتعدّ الحروف المركّبة صح.</summary>
+  </entry>
+  <entry>
+    <title>try/catch مبتلمسش وعد مش مستني عليه</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/try-catch-async/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/try-catch-async/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`try/catch` بتمسك الأخطاء اللي بتحصل في نفس اللحظة. وعد فاشل مش مستني عليه بيفلت منها ويروح لمستمع الرفض.</summary>
+  </entry>
+  <entry>
+    <title>JSON.stringify بترمي مع BigInt</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/json-bigint/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/json-bigint/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`JSON.stringify` مبتعرفش `BigInt` وبتطلع خطأ، والتاريخ بيتحوّل لنص. الحل: حوّل القيم بنفسك قبل التحويل.</summary>
+  </entry>
+  <entry>
+    <title>map(parseInt) بتقرا الفهرس كأساس</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/map-parseint/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/map-parseint/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`map` بتبعت للدالة تلات وسايط: العنصر والفهرس والمصفوفة. `parseInt` بتاخد الوسيط التاني كأساس، فبتحسب بأساس الفهرس.</summary>
+  </entry>
+  <entry>
+    <title>forEach مبتستناش الـasync</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/async-in-loop/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/async-in-loop/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`forEach` بتبعت الدالة على كل عنصر وترجع على طول، فمفيش انتظار. `for...of` مع `await` بتستنى كل لفة قبل اللي بعدها.</summary>
+  </entry>
+  <entry>
+    <title>this بيضيع لما تفصل الدالة عن الكائن</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/this-lost/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/this-lost/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>الدالة اللي جوّه object بتعرف `this` من طريقة النداء، مش من مكان كتابتها. لو خدت الدالة لوحدها، `this` بيضيع.</summary>
+  </entry>
+  <entry>
     <title>0.1 + 0.2 والفكة</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/float-money/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/float-money/</id>
@@ -244,47 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/recursion/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>function بتنادي نفسها: امتى بتبقى أوضح من loops، وإزاي متخلّيش الذاكرة تنهار.</summary>
-  </entry>
-  <entry>
-    <title>higher-order functions و callback</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/higher-order/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/higher-order/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>function بتستقبل function أو بترجّع function: أساس `map` و`filter` ولغة جافاسكريبت كلها.</summary>
-  </entry>
-  <entry>
-    <title>التفكيك</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/destructuring/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/destructuring/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>اسحب القيم من array أو object لـvariables في سطر واحد، بأسماء جديدة وقيم افتراضية.</summary>
-  </entry>
-  <entry>
-    <title>array methods</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/array-methods/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/array-methods/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>`map` و`filter` و`reduce` و`find` و`some` و`flat`: ست أدوات بتغنيك عن معظم loops.</summary>
-  </entry>
-  <entry>
-    <title>template literals</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/template-literals/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/template-literals/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>علامات الباكتيك: دمج القيم، وأسطر كتير، و tagged templates لما تحتاجها.</summary>
-  </entry>
-  <entry>
-    <title>القيم الافتراضية و rest و spread</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/default-rest-spread/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/default-rest-spread/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>تلات نقط في تلات مواضع: بتخلّي functions و arrays أقصر وأوضح.</summary>
-  </entry>
-  <entry>
-    <title>loops</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/loops/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/loops/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>`for` و`while` و`for...of` و`for...in`: امتى تستخدم كل واحد، وأنهي واحد تتجنبه.</summary>
   </entry>
 </feed>
