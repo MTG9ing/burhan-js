@@ -73,6 +73,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/event-loop/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/events/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/fetch/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/float-money/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/functions/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/gem-abort/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/gem-asynciterator/</loc><lastmod>2026-12-04</lastmod></url>
@@ -105,6 +106,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/immutability/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/iterators/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/json/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/loop-closure/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/loops/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/map-set/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/methods/</loc><lastmod>2026-12-04</lastmod></url>
@@ -333,6 +335,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/reference/structured-clone/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/regex/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/scope-closures/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/sort-mutates/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/start/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/start/decide/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/start/function/</loc><lastmod>2026-12-04</lastmod></url>

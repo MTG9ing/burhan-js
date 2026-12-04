@@ -62,6 +62,27 @@
    "date_modified": "2026-12-04T00:00:00Z"
   },
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/float-money/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/float-money/",
+   "title": "0.1 + 0.2 والفكة",
+   "summary": "الأرقام العشرية مش دقيقة في جافاسكريبت، فمقارنة الفلوس بيها بتفشل. الحل: احسب بالقروش (أعداد صحيحة) وحوّل في الآخر.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/sort-mutates/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/sort-mutates/",
+   "title": "sort بترتّب الأصل، والأرقام بتترتّب كنصوص",
+   "summary": "`sort` بتعدّل المصفوفة نفسها وترجّعها، فـ`const copy = arr` مش نسخة. ومن غير دالة مقارنة بترتّب الأرقام كنصوص.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/loop-closure/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/loop-closure/",
+   "title": "var في الحلقة: كلهم بيشوفوا آخر قيمة",
+   "summary": "لو عملت دالة جوّه حلقة بـ`var`، كل الدوال بيشوفوا نفس المتغير، فكلهم بيرجّعوا آخر قيمة. `let` بيعمل متغير جديد مع كل لفة.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/strict-mode/",
    "url": "https://mtg9ing.github.io/burhan-js/js/strict-mode/",
    "title": "الوضع الصارم والفخاخ الشائعة",
@@ -262,27 +283,6 @@
    "url": "https://mtg9ing.github.io/burhan-js/js/loops/",
    "title": "loops",
    "summary": "`for` و`while` و`for...of` و`for...in`: امتى تستخدم كل واحد، وأنهي واحد تتجنبه.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/numbers/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/numbers/",
-   "title": "numbers و BigInt",
-   "summary": "نوع واحد للأرقام العادية، وواحد للأرقام الضخمة، وأدوات Math لكل اللي بينهم.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/how-code-runs/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/how-code-runs/",
-   "title": "الكود بيشتغل إزاي",
-   "summary": "قبل ما تكتب سطر: مين اللي بيقرا كود جافاسكريبت، وفين بيشتغل، وإيه معنى إنك «تشغّله».",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/async/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/async/",
-   "title": "غير المتزامن: Promises و async/await",
-   "summary": "`async` و`await` بيخلّوا الكود غير المتزامن يتقري كأنه ورا بعض، مع errors تقدر تمسكها.",
    "date_modified": "2026-12-04T00:00:00Z"
   }
  ]

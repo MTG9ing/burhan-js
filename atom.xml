@@ -64,6 +64,27 @@
     <summary>التجميع اللي كنت بتعمله بإيدك بـreduce بقى سطر واحد: Object.groupBy بترجّع object، و Map.groupBy بترجّع Map.</summary>
   </entry>
   <entry>
+    <title>0.1 + 0.2 والفكة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/float-money/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/float-money/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>الأرقام العشرية مش دقيقة في جافاسكريبت، فمقارنة الفلوس بيها بتفشل. الحل: احسب بالقروش (أعداد صحيحة) وحوّل في الآخر.</summary>
+  </entry>
+  <entry>
+    <title>sort بترتّب الأصل، والأرقام بتترتّب كنصوص</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/sort-mutates/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/sort-mutates/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`sort` بتعدّل المصفوفة نفسها وترجّعها، فـ`const copy = arr` مش نسخة. ومن غير دالة مقارنة بترتّب الأرقام كنصوص.</summary>
+  </entry>
+  <entry>
+    <title>var في الحلقة: كلهم بيشوفوا آخر قيمة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/loop-closure/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/loop-closure/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>لو عملت دالة جوّه حلقة بـ`var`، كل الدوال بيشوفوا نفس المتغير، فكلهم بيرجّعوا آخر قيمة. `let` بيعمل متغير جديد مع كل لفة.</summary>
+  </entry>
+  <entry>
     <title>الوضع الصارم والفخاخ الشائعة</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/strict-mode/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/strict-mode/</id>
@@ -265,26 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/loops/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>`for` و`while` و`for...of` و`for...in`: امتى تستخدم كل واحد، وأنهي واحد تتجنبه.</summary>
-  </entry>
-  <entry>
-    <title>numbers و BigInt</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/numbers/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/numbers/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>نوع واحد للأرقام العادية، وواحد للأرقام الضخمة، وأدوات Math لكل اللي بينهم.</summary>
-  </entry>
-  <entry>
-    <title>الكود بيشتغل إزاي</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/how-code-runs/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/how-code-runs/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>قبل ما تكتب سطر: مين اللي بيقرا كود جافاسكريبت، وفين بيشتغل، وإيه معنى إنك «تشغّله».</summary>
-  </entry>
-  <entry>
-    <title>غير المتزامن: Promises و async/await</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/async/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/async/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>`async` و`await` بيخلّوا الكود غير المتزامن يتقري كأنه ورا بعض، مع errors تقدر تمسكها.</summary>
   </entry>
 </feed>
