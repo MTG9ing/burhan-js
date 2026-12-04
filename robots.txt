@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /burhan-js/
+Sitemap: https://mtg9ing.github.io/burhan-js/sitemap.xml
