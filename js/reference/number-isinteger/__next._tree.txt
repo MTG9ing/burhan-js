@@ -1,0 +1,7 @@
+:HL["/burhan-js/_next/static/chunks/0-q-4osvbokm3.css","style"]
+:HC["/",""]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"method","t":"d","k":"number-isinteger","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"reference","h":262240,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"track","t":"d","k":"js","s":["api-docs","engine","explain-error","game","glossary","playground","preview","privacy","projects","quiz","reference","search","story"]},"h":393312,"c":"$Q2"}]]
+0:{"b":"12_9EdVYQn4_hGn2vq614","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
