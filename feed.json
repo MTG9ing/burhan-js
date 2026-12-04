@@ -62,6 +62,27 @@
    "date_modified": "2026-12-04T00:00:00Z"
   },
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/",
+   "title": "delete بتشيل المفتاح، undefined بتسيبه",
+   "summary": "`delete` بتشيل الخاصية خالص، والإسناد لـ`undefined` بيسيب المفتاح موجود بقيمة فاضية. الفرق بيبان في `in` وفي `JSON.stringify`.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/getters-in-spread/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/getters-in-spread/",
+   "title": "الدمج بينادي الـgetters",
+   "summary": "`{ ...obj }` بتقرا القيم، وده بينادي أي getter. النسخة بتاخد القيمة مش الـgetter، والحساب بيحصل مرة واحدة وقت الدمج.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/nan-check/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/nan-check/",
+   "title": "NaN مش بتساوي نفسها",
+   "summary": "`NaN === NaN` بترجّع `false`. والفحص الصح `Number.isNaN`، لأن `isNaN` القديمة بتحوّل النص الأول.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/object-spread-order/",
    "url": "https://mtg9ing.github.io/burhan-js/js/object-spread-order/",
    "title": "الدمج بالترتيب: الأخير بيكسب",
@@ -262,27 +283,6 @@
    "url": "https://mtg9ing.github.io/burhan-js/js/json/",
    "title": "JSON",
    "summary": "صيغة نصية لتبادل البيانات: `stringify` و`parse`، وإيه اللي بيضيع في الطريق.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/errors/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/errors/",
-   "title": "errors",
-   "summary": "`try` و`catch` و`finally`، وأنواع errors، وإزاي تكتب error الناس تفهمها.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/generators/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/generators/",
-   "title": "generators",
-   "summary": "function ينفع توقفها وتكمّلها: بتطلّع قيم لما تطلبها، وبتعمل سلاسل ملهاش نهاية.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/iterators/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/iterators/",
-   "title": "iterator و Symbol",
-   "summary": "`for...of` بتشتغل إزاي من جوه، وإزاي تخلّي أي object قابل للمرور عليه.",
    "date_modified": "2026-12-04T00:00:00Z"
   }
  ]

@@ -64,6 +64,27 @@
     <summary>التجميع اللي كنت بتعمله بإيدك بـreduce بقى سطر واحد: Object.groupBy بترجّع object، و Map.groupBy بترجّع Map.</summary>
   </entry>
   <entry>
+    <title>delete بتشيل المفتاح، undefined بتسيبه</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`delete` بتشيل الخاصية خالص، والإسناد لـ`undefined` بيسيب المفتاح موجود بقيمة فاضية. الفرق بيبان في `in` وفي `JSON.stringify`.</summary>
+  </entry>
+  <entry>
+    <title>الدمج بينادي الـgetters</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/getters-in-spread/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/getters-in-spread/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`{ ...obj }` بتقرا القيم، وده بينادي أي getter. النسخة بتاخد القيمة مش الـgetter، والحساب بيحصل مرة واحدة وقت الدمج.</summary>
+  </entry>
+  <entry>
+    <title>NaN مش بتساوي نفسها</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/nan-check/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/nan-check/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`NaN === NaN` بترجّع `false`. والفحص الصح `Number.isNaN`، لأن `isNaN` القديمة بتحوّل النص الأول.</summary>
+  </entry>
+  <entry>
     <title>الدمج بالترتيب: الأخير بيكسب</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/object-spread-order/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/object-spread-order/</id>
@@ -265,26 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/json/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>صيغة نصية لتبادل البيانات: `stringify` و`parse`، وإيه اللي بيضيع في الطريق.</summary>
-  </entry>
-  <entry>
-    <title>errors</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/errors/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/errors/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>`try` و`catch` و`finally`، وأنواع errors، وإزاي تكتب error الناس تفهمها.</summary>
-  </entry>
-  <entry>
-    <title>generators</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/generators/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/generators/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>function ينفع توقفها وتكمّلها: بتطلّع قيم لما تطلبها، وبتعمل سلاسل ملهاش نهاية.</summary>
-  </entry>
-  <entry>
-    <title>iterator و Symbol</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/iterators/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/iterators/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>`for...of` بتشتغل إزاي من جوه، وإزاي تخلّي أي object قابل للمرور عليه.</summary>
   </entry>
 </feed>
