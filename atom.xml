@@ -64,6 +64,27 @@
     <summary>التجميع اللي كنت بتعمله بإيدك بـreduce بقى سطر واحد: Object.groupBy بترجّع object، و Map.groupBy بترجّع Map.</summary>
   </entry>
   <entry>
+    <title>الـregex بـg بيفضل فاكر مكانه</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/regex-lastindex/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/regex-lastindex/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>الـregex اللي فيه `g` بيحتفظ بـ`lastIndex` بين النداءات، فـ`test` بترجّع نتايج مختلفة على نفس النص.</summary>
+  </entry>
+  <entry>
+    <title>النسخة السطحية بتشارك الكائنات</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`{ ...obj }` بتنسخ المستوى الأول بس. الكائنات اللي جوه بتفضل مشتركة، والتعديل فيها بيبان في الأصل.</summary>
+  </entry>
+  <entry>
+    <title>Number وparseInt مش زي بعض</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/number-parse/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/number-parse/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`Number` بتحوّل النص كله أو تفشل، و`parseInt` بتقرا أول رقم وتسيب الباقي. والنص الفاضي بيتحوّل لصفر مع `Number`.</summary>
+  </entry>
+  <entry>
     <title>length بيعدّ وحدات مش حروف</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/string-emoji/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/string-emoji/</id>
@@ -265,26 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/prototypes/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>كل object ليه أب بيدوّر فيه على اللي مش لاقيه. السلسلة دي هي أساس الوراثة كلها.</summary>
-  </entry>
-  <entry>
-    <title>classes</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/classes/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/classes/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>قالب بتعمل منه objects شبه بعض: constructor، و methods، وحقول، و static.</summary>
-  </entry>
-  <entry>
-    <title>الكلمة this</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/this/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/this/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>`this` مبتتحددش فين اتكتبت، لكن فين اتنادت. أربع قواعد بيحلّوا كل الحالات.</summary>
-  </entry>
-  <entry>
-    <title>الاستدعاء الذاتي</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/recursion/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/recursion/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>function بتنادي نفسها: امتى بتبقى أوضح من loops، وإزاي متخلّيش الذاكرة تنهار.</summary>
   </entry>
 </feed>

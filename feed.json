@@ -62,6 +62,27 @@
    "date_modified": "2026-12-04T00:00:00Z"
   },
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/regex-lastindex/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/regex-lastindex/",
+   "title": "الـregex بـg بيفضل فاكر مكانه",
+   "summary": "الـregex اللي فيه `g` بيحتفظ بـ`lastIndex` بين النداءات، فـ`test` بترجّع نتايج مختلفة على نفس النص.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/",
+   "title": "النسخة السطحية بتشارك الكائنات",
+   "summary": "`{ ...obj }` بتنسخ المستوى الأول بس. الكائنات اللي جوه بتفضل مشتركة، والتعديل فيها بيبان في الأصل.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/number-parse/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/number-parse/",
+   "title": "Number وparseInt مش زي بعض",
+   "summary": "`Number` بتحوّل النص كله أو تفشل، و`parseInt` بتقرا أول رقم وتسيب الباقي. والنص الفاضي بيتحوّل لصفر مع `Number`.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/string-emoji/",
    "url": "https://mtg9ing.github.io/burhan-js/js/string-emoji/",
    "title": "length بيعدّ وحدات مش حروف",
@@ -262,27 +283,6 @@
    "url": "https://mtg9ing.github.io/burhan-js/js/prototypes/",
    "title": "الوراثة والـprototype",
    "summary": "كل object ليه أب بيدوّر فيه على اللي مش لاقيه. السلسلة دي هي أساس الوراثة كلها.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/classes/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/classes/",
-   "title": "classes",
-   "summary": "قالب بتعمل منه objects شبه بعض: constructor، و methods، وحقول، و static.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/this/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/this/",
-   "title": "الكلمة this",
-   "summary": "`this` مبتتحددش فين اتكتبت، لكن فين اتنادت. أربع قواعد بيحلّوا كل الحالات.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/recursion/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/recursion/",
-   "title": "الاستدعاء الذاتي",
-   "summary": "function بتنادي نفسها: امتى بتبقى أوضح من loops، وإزاي متخلّيش الذاكرة تنهار.",
    "date_modified": "2026-12-04T00:00:00Z"
   }
  ]
