@@ -30,3 +30,7 @@ Next.js static export, TypeScript, a Cloudflare Worker + Postgres for the API, G
 ## Status
 
 Active. Reference coverage and practice depth keep growing; the JavaScript track comes before Node, Bun and TypeScript.
+
+## Author
+
+Created by Mohammed Talaat Ghazy (https://github.com/MTG9ing).
