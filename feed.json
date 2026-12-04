@@ -62,6 +62,27 @@
    "date_modified": "2026-12-04T00:00:00Z"
   },
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/plus-concat/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/plus-concat/",
+   "title": "+ على المصفوفات بيلزق نصوص",
+   "summary": "`+` على المصفوفات بيحوّلهم نصوص ويلزقهم، فـ`[1,2] + [3,4]` بتطلع `\"1,23,4\"`. والطرح والضرب بيحوّلوا لرقم دايمًا، وده اللي بيخلي الخطأ يعدّي.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/math-round-negative/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/math-round-negative/",
+   "title": "Math.round مع السالب: -1.5 بتبقى -1",
+   "summary": "`Math.round` بتقرّب لأنصاف ناحية `+∞`، فالسالب بيمشي عكس اللي متوقعه: `-1.5` بتبقى `-1`، و`-0.4` بترجّع `-0`.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/tofixed-string/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/tofixed-string/",
+   "title": "toFixed بترجّع نص والتقريب مش اللي متوقعه",
+   "summary": "`toFixed` بترجّع نص مش رقم، والتقريب بيشتغل على القيمة الثنائية الحقيقية، فـ`(1.005).toFixed(2)` بتطلع `\"1.00\"` مش `\"1.01\"`.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/json-circular/",
    "url": "https://mtg9ing.github.io/burhan-js/js/json-circular/",
    "title": "JSON.stringify على كائن دائري بترمي خطأ",
@@ -262,27 +283,6 @@
    "url": "https://mtg9ing.github.io/burhan-js/js/dom/",
    "title": "الـ DOM",
    "summary": "صفحة الويب كشجرة objects: إزاي تختارها وتغيّرها من جافاسكريبت، وإيه اللي مش موجود بره المتصفح.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/immutability/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/immutability/",
-   "title": "الثبات ونسخ البيانات",
-   "summary": "متعدّلش البيانات، اعمل نسخة جديدة: مفاجآت أقل وأسهل في الاختبار.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/proxy-reflect/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/proxy-reflect/",
-   "title": "Proxy و Reflect",
-   "summary": "اعترض القراءة والكتابة على أي object: التحقق والقيم الافتراضية والتتبع.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/fetch/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/fetch/",
-   "title": "fetch والشبكة",
-   "summary": "اطلب بيانات من server: الـrequest، والـresponse، وفحص الحالة، وأخطاء الشبكة اللي الـ`catch` مبيمسكهاش.",
    "date_modified": "2026-12-04T00:00:00Z"
   }
  ]

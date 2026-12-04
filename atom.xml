@@ -64,6 +64,27 @@
     <summary>التجميع اللي كنت بتعمله بإيدك بـreduce بقى سطر واحد: Object.groupBy بترجّع object، و Map.groupBy بترجّع Map.</summary>
   </entry>
   <entry>
+    <title>+ على المصفوفات بيلزق نصوص</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/plus-concat/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/plus-concat/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`+` على المصفوفات بيحوّلهم نصوص ويلزقهم، فـ`[1,2] + [3,4]` بتطلع `&quot;1,23,4&quot;`. والطرح والضرب بيحوّلوا لرقم دايمًا، وده اللي بيخلي الخطأ يعدّي.</summary>
+  </entry>
+  <entry>
+    <title>Math.round مع السالب: -1.5 بتبقى -1</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/math-round-negative/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/math-round-negative/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`Math.round` بتقرّب لأنصاف ناحية `+∞`، فالسالب بيمشي عكس اللي متوقعه: `-1.5` بتبقى `-1`، و`-0.4` بترجّع `-0`.</summary>
+  </entry>
+  <entry>
+    <title>toFixed بترجّع نص والتقريب مش اللي متوقعه</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/tofixed-string/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/tofixed-string/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`toFixed` بترجّع نص مش رقم، والتقريب بيشتغل على القيمة الثنائية الحقيقية، فـ`(1.005).toFixed(2)` بتطلع `&quot;1.00&quot;` مش `&quot;1.01&quot;`.</summary>
+  </entry>
+  <entry>
     <title>JSON.stringify على كائن دائري بترمي خطأ</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/json-circular/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/json-circular/</id>
@@ -265,26 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/dom/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>صفحة الويب كشجرة objects: إزاي تختارها وتغيّرها من جافاسكريبت، وإيه اللي مش موجود بره المتصفح.</summary>
-  </entry>
-  <entry>
-    <title>الثبات ونسخ البيانات</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/immutability/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/immutability/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>متعدّلش البيانات، اعمل نسخة جديدة: مفاجآت أقل وأسهل في الاختبار.</summary>
-  </entry>
-  <entry>
-    <title>Proxy و Reflect</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/proxy-reflect/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/proxy-reflect/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>اعترض القراءة والكتابة على أي object: التحقق والقيم الافتراضية والتتبع.</summary>
-  </entry>
-  <entry>
-    <title>fetch والشبكة</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/fetch/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/fetch/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>اطلب بيانات من server: الـrequest، والـresponse، وفحص الحالة، وأخطاء الشبكة اللي الـ`catch` مبيمسكهاش.</summary>
   </entry>
 </feed>
