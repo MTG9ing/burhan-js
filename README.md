@@ -1,6 +1,6 @@
 # برهان (Burhan)
 
-**Arabic JavaScript documentation where every example actually runs.** The output you read on a page is copied from a real execution on a pinned Node version, not typed by hand. If a proof fails or prints something unstable, the build stops and nothing ships.
+**Burhan is an Arabic site for learning JavaScript from scratch: every example runs on the page and its output is copied from the run.** The output is copied from a real execution on a pinned Node version, not typed by hand. If a proof fails or prints something unstable, the build stops and nothing ships.
 
 **Live: <https://mtg9ing.github.io/burhan-js/>**
 
