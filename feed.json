@@ -62,6 +62,27 @@
    "date_modified": "2026-12-04T00:00:00Z"
   },
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/json-circular/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/json-circular/",
+   "title": "JSON.stringify على كائن دائري بترمي خطأ",
+   "summary": "الكائن اللي بيشير لنفسه بيمنع `JSON.stringify` من إنها تخلص، فبترمي `TypeError`. ولو حميت التسلسل من أي مرجع متكرر، هتقطع نسخ مش دائرة.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/keys-order/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/keys-order/",
+   "title": "ترتيب Object.keys: الأرقام الأول",
+   "summary": "ترتيب مفاتيح الكائن مش ترتيب الإدخال. المفاتيح اللي شكلها رقم صحيح بتطلع الأول ومترتبة تصاعدي، والباقي بيطلع بترتيب الإدخال.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/for-in-inherited/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/for-in-inherited/",
+   "title": "for...in بتعدّي على المفاتيح الموروثة",
+   "summary": "`for...in` بتمشي على كل المفاتيح القابلة للعد، مش ملك الكائن بس. المفاتيح اللي جاية من الـprototype بتظهر معاها، و`Object.keys` بترجّع ملك الكائن بس.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/try-finally-return/",
    "url": "https://mtg9ing.github.io/burhan-js/js/try-finally-return/",
    "title": "finally بتغلب return",
@@ -262,27 +283,6 @@
    "url": "https://mtg9ing.github.io/burhan-js/js/fetch/",
    "title": "fetch والشبكة",
    "summary": "اطلب بيانات من server: الـrequest، والـresponse، وفحص الحالة، وأخطاء الشبكة اللي الـ`catch` مبيمسكهاش.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/async-patterns/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/async-patterns/",
-   "title": "async patterns",
-   "summary": "المهلة والإلغاء والمحاولة تاني والتزامن المحدود: اللي بيفرّق كود الإنتاج عن كود التجربة.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/event-loop/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/event-loop/",
-   "title": "event loop",
-   "summary": "إزاي جافاسكريبت بتعمل حاجات كتير بخيط واحد: الـstack، والـqueue، و microtask.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/modules/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/modules/",
-   "title": "modules",
-   "summary": "قسّم الكود لملفات بتصدّر وتستورد: `export` و`import`، والdynamic، والفرق عن CommonJS.",
    "date_modified": "2026-12-04T00:00:00Z"
   }
  ]

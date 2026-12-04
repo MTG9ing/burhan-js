@@ -64,6 +64,27 @@
     <summary>التجميع اللي كنت بتعمله بإيدك بـreduce بقى سطر واحد: Object.groupBy بترجّع object، و Map.groupBy بترجّع Map.</summary>
   </entry>
   <entry>
+    <title>JSON.stringify على كائن دائري بترمي خطأ</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/json-circular/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/json-circular/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>الكائن اللي بيشير لنفسه بيمنع `JSON.stringify` من إنها تخلص، فبترمي `TypeError`. ولو حميت التسلسل من أي مرجع متكرر، هتقطع نسخ مش دائرة.</summary>
+  </entry>
+  <entry>
+    <title>ترتيب Object.keys: الأرقام الأول</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/keys-order/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/keys-order/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>ترتيب مفاتيح الكائن مش ترتيب الإدخال. المفاتيح اللي شكلها رقم صحيح بتطلع الأول ومترتبة تصاعدي، والباقي بيطلع بترتيب الإدخال.</summary>
+  </entry>
+  <entry>
+    <title>for...in بتعدّي على المفاتيح الموروثة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/for-in-inherited/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/for-in-inherited/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`for...in` بتمشي على كل المفاتيح القابلة للعد، مش ملك الكائن بس. المفاتيح اللي جاية من الـprototype بتظهر معاها، و`Object.keys` بترجّع ملك الكائن بس.</summary>
+  </entry>
+  <entry>
     <title>finally بتغلب return</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/try-finally-return/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/try-finally-return/</id>
@@ -265,26 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/fetch/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>اطلب بيانات من server: الـrequest، والـresponse، وفحص الحالة، وأخطاء الشبكة اللي الـ`catch` مبيمسكهاش.</summary>
-  </entry>
-  <entry>
-    <title>async patterns</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/async-patterns/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/async-patterns/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>المهلة والإلغاء والمحاولة تاني والتزامن المحدود: اللي بيفرّق كود الإنتاج عن كود التجربة.</summary>
-  </entry>
-  <entry>
-    <title>event loop</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/event-loop/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/event-loop/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>إزاي جافاسكريبت بتعمل حاجات كتير بخيط واحد: الـstack، والـqueue، و microtask.</summary>
-  </entry>
-  <entry>
-    <title>modules</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/modules/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/modules/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>قسّم الكود لملفات بتصدّر وتستورد: `export` و`import`، والdynamic، والفرق عن CommonJS.</summary>
   </entry>
 </feed>
