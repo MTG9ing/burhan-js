@@ -1,3 +1,26 @@
 User-agent: *
 Allow: /burhan-js/
+
+# بوتات المساعدين: مسموح لها بالقراءة عن قصد
+User-agent: GPTBot
+Allow: /burhan-js/
+
+User-agent: OAI-SearchBot
+Allow: /burhan-js/
+
+User-agent: ChatGPT-User
+Allow: /burhan-js/
+
+User-agent: ClaudeBot
+Allow: /burhan-js/
+
+User-agent: Claude-SearchBot
+Allow: /burhan-js/
+
+User-agent: PerplexityBot
+Allow: /burhan-js/
+
+User-agent: Google-Extended
+Allow: /burhan-js/
+
 Sitemap: https://mtg9ing.github.io/burhan-js/sitemap.xml
