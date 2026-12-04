@@ -58,6 +58,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/javascript-vs-typescript/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/accessors/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/array-fill-reference/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/array-methods/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/arrays/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/async-in-loop/</loc><lastmod>2026-12-04</lastmod></url>
@@ -117,6 +118,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/modules/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/number-parse/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/numbers/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/object-spread-order/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/objects/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/operators/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/performance/</loc><lastmod>2026-12-04</lastmod></url>
@@ -353,6 +355,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/start/what/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/strict-mode/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/string-emoji/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/string-replace-first/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/strings/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/template-literals/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/testing/</loc><lastmod>2026-12-04</lastmod></url>

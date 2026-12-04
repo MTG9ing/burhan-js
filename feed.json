@@ -62,6 +62,27 @@
    "date_modified": "2026-12-04T00:00:00Z"
   },
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/object-spread-order/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/object-spread-order/",
+   "title": "الدمج بالترتيب: الأخير بيكسب",
+   "summary": "في `{ ...a, ...b }` المفاتيح اللي في `b` بتغلب اللي في `a`. الترتيب هو اللي بيحدد النتيجة، مش الأسماء.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/string-replace-first/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/string-replace-first/",
+   "title": "replace بتبدّل أول مرة بس",
+   "summary": "`replace` بنص بتبدّل أول تطابق بس. لكل التطابقات استخدم `replaceAll` أو regex فيه `g`.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/array-fill-reference/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/array-fill-reference/",
+   "title": "fill بكائن بتحط نفس المرجع في كل خانة",
+   "summary": "`Array(3).fill(obj)` بتحط نفس الكائن في التلات خانات. تعديل خانة بيعدّل الباقي، لأنهم كلهم نفس المرجع.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/regex-lastindex/",
    "url": "https://mtg9ing.github.io/burhan-js/js/regex-lastindex/",
    "title": "الـregex بـg بيفضل فاكر مكانه",
@@ -262,27 +283,6 @@
    "url": "https://mtg9ing.github.io/burhan-js/js/iterators/",
    "title": "iterator و Symbol",
    "summary": "`for...of` بتشتغل إزاي من جوه، وإزاي تخلّي أي object قابل للمرور عليه.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/map-set/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/map-set/",
-   "title": "Map و Set",
-   "summary": "بنيتين بيانات بيحلّوا مشاكل object و array: مفاتيح من أي نوع، وقيم من غير تكرار.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/accessors/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/accessors/",
-   "title": "getters و setters والحقول الخاصة",
-   "summary": "property شكلها حقل وبتشتغل زي function: للتحقق، وللقيم المحسوبة، ولإخفاء التفاصيل.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/prototypes/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/prototypes/",
-   "title": "الوراثة والـprototype",
-   "summary": "كل object ليه أب بيدوّر فيه على اللي مش لاقيه. السلسلة دي هي أساس الوراثة كلها.",
    "date_modified": "2026-12-04T00:00:00Z"
   }
  ]

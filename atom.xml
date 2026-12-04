@@ -64,6 +64,27 @@
     <summary>التجميع اللي كنت بتعمله بإيدك بـreduce بقى سطر واحد: Object.groupBy بترجّع object، و Map.groupBy بترجّع Map.</summary>
   </entry>
   <entry>
+    <title>الدمج بالترتيب: الأخير بيكسب</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/object-spread-order/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/object-spread-order/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>في `{ ...a, ...b }` المفاتيح اللي في `b` بتغلب اللي في `a`. الترتيب هو اللي بيحدد النتيجة، مش الأسماء.</summary>
+  </entry>
+  <entry>
+    <title>replace بتبدّل أول مرة بس</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/string-replace-first/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/string-replace-first/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`replace` بنص بتبدّل أول تطابق بس. لكل التطابقات استخدم `replaceAll` أو regex فيه `g`.</summary>
+  </entry>
+  <entry>
+    <title>fill بكائن بتحط نفس المرجع في كل خانة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/array-fill-reference/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/array-fill-reference/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`Array(3).fill(obj)` بتحط نفس الكائن في التلات خانات. تعديل خانة بيعدّل الباقي، لأنهم كلهم نفس المرجع.</summary>
+  </entry>
+  <entry>
     <title>الـregex بـg بيفضل فاكر مكانه</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/regex-lastindex/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/regex-lastindex/</id>
@@ -265,26 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/iterators/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>`for...of` بتشتغل إزاي من جوه، وإزاي تخلّي أي object قابل للمرور عليه.</summary>
-  </entry>
-  <entry>
-    <title>Map و Set</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/map-set/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/map-set/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>بنيتين بيانات بيحلّوا مشاكل object و array: مفاتيح من أي نوع، وقيم من غير تكرار.</summary>
-  </entry>
-  <entry>
-    <title>getters و setters والحقول الخاصة</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/accessors/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/accessors/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>property شكلها حقل وبتشتغل زي function: للتحقق، وللقيم المحسوبة، ولإخفاء التفاصيل.</summary>
-  </entry>
-  <entry>
-    <title>الوراثة والـprototype</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/prototypes/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/prototypes/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>كل object ليه أب بيدوّر فيه على اللي مش لاقيه. السلسلة دي هي أساس الوراثة كلها.</summary>
   </entry>
 </feed>
