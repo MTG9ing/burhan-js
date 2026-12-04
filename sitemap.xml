@@ -10,12 +10,14 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/class-needs-new/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/const-assign/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/cors/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/delete-non-configurable/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/destructure-nullish/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/failed-to-fetch-browser/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/fetch-failed/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/illegal-invocation/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/invalid-array-length/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/invalid-count/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/invalid-string-length/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/invalid-time/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/invalid-token/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/json-bigint/</loc><lastmod>2026-12-04</lastmod></url>
@@ -28,6 +30,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/not-a-function/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/not-defined/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/not-extensible/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/not-iterable-fn/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/not-iterable/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/null-to-object/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/private-member/</loc><lastmod>2026-12-04</lastmod></url>
@@ -47,8 +50,10 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/unexpected-identifier/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/unexpected-token/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/weak-key/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/founder/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/game/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/glossary/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/google70eff38803c27b62/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/interview/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/javascript-vs-typescript/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/</loc><lastmod>2026-12-04</lastmod></url>
