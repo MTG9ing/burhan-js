@@ -62,6 +62,69 @@
    "date_modified": "2026-12-04T00:00:00Z"
   },
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/date-month-zero/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/date-month-zero/",
+   "title": "الشهر في Date بيبدأ من صفر",
+   "summary": "الشهر في `Date` بيبدأ من `0`، فـ`new Date(2026, 0, 1)` هو أول يناير. وشهر `12` بينقل التاريخ للسنة اللي بعدها بدل ما يرمي خطأ.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/sort-undefined-last/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/sort-undefined-last/",
+   "title": "sort بتحط undefined في الآخر",
+   "summary": "`sort` بتحط `undefined` في آخر المصفوفة دايمًا، و`NaN` بتتعامل معاها كأنها صفر في المقارنة. الترتيب رقمي مش مضمون غير بمقارن.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/reduce-empty-throws/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/reduce-empty-throws/",
+   "title": "reduce على الفاضي من غير مبدئي بترمي",
+   "summary": "`reduce` على مصفوفة فاضية من غير قيمة ابتدائية بترمي `TypeError`، لأنها ملقيتش أول عنصر تبدأ بيه.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/max-safe-integer/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/max-safe-integer/",
+   "title": "أرقام فوق 2^53 - 1 بتفقد دقة",
+   "summary": "أكبر عدد صحيح آمن في JS هو `Number.MAX_SAFE_INTEGER` (`9007199254740991`). فوق كده، رقمين مختلفين ممكن يبقوا نفس القيمة.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/optional-chain-paren/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/optional-chain-paren/",
+   "title": "الأقواس بتقطع سلسلة ?.",
+   "summary": "`user?.profile.name` بترجّع `undefined` لو `user` فاضي، لكن `(user?.profile).name` بترمي `TypeError` لأن الأقواس قفلت الحماية.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/splice-loop-skip/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/splice-loop-skip/",
+   "title": "الحذف بـsplice جوّه لوب بيفوّت اللي بعده",
+   "summary": "لما بتحذف عنصر بـ`splice` وانت بتلف لفوق، اللي بعده بياخد مكانه والعدّاد بيعدّيه. اللف من الآخر لتحت أو `filter` بيمنعوها.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/switch-strict/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/switch-strict/",
+   "title": "switch بتقارن بـ===",
+   "summary": "`switch` بتقارن بـ`===` مش بـ`==`، فـ`1` مش هتطابق `'1'`. ولو النوع جاي من input أو JSON، الحالة هتقع في `default`.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/map-object-key/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/map-object-key/",
+   "title": "Map بمفاتيح كائنات بتقارن بالمرجع",
+   "summary": "`Map` و`Set` بيقارنوا مفاتيح الكائنات بالمرجع مش بالشكل، فكائنين فيهم نفس البيانات بيبقوا مفتاحين مختلفين.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/date-string-zones/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/date-string-zones/",
+   "title": "نص التاريخ بيتقرا بتوقيتين مختلفين",
+   "summary": "نص التاريخ اللي فيه يوم بس بيتقرا كـUTC، ونص فيه وقت من غير `Z` بيتقرا بتوقيت الجهاز. الاتنين ممكن يدّوك لحظتين مختلفتين.",
+   "date_modified": "2026-12-04T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/plus-concat/",
    "url": "https://mtg9ing.github.io/burhan-js/js/plus-concat/",
    "title": "+ على المصفوفات بيلزق نصوص",
@@ -220,69 +283,6 @@
    "url": "https://mtg9ing.github.io/burhan-js/js/async-in-loop/",
    "title": "forEach مبتستناش الـasync",
    "summary": "`forEach` بتبعت الدالة على كل عنصر وترجع على طول، فمفيش انتظار. `for...of` مع `await` بتستنى كل لفة قبل اللي بعدها.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/this-lost/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/this-lost/",
-   "title": "this بيضيع لما تفصل الدالة عن الكائن",
-   "summary": "الدالة اللي جوّه object بتعرف `this` من طريقة النداء، مش من مكان كتابتها. لو خدت الدالة لوحدها، `this` بيضيع.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/float-money/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/float-money/",
-   "title": "0.1 + 0.2 والفكة",
-   "summary": "الأرقام العشرية مش دقيقة في جافاسكريبت، فمقارنة الفلوس بيها بتفشل. الحل: احسب بالقروش (أعداد صحيحة) وحوّل في الآخر.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/sort-mutates/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/sort-mutates/",
-   "title": "sort بترتّب الأصل، والأرقام بتترتّب كنصوص",
-   "summary": "`sort` بتعدّل المصفوفة نفسها وترجّعها، فـ`const copy = arr` مش نسخة. ومن غير دالة مقارنة بترتّب الأرقام كنصوص.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/loop-closure/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/loop-closure/",
-   "title": "var في الحلقة: كلهم بيشوفوا آخر قيمة",
-   "summary": "لو عملت دالة جوّه حلقة بـ`var`، كل الدوال بيشوفوا نفس المتغير، فكلهم بيرجّعوا آخر قيمة. `let` بيعمل متغير جديد مع كل لفة.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/strict-mode/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/strict-mode/",
-   "title": "الوضع الصارم والفخاخ الشائعة",
-   "summary": "`'use strict'` وقايمة الأخطاء اللي كل مبتدئ بيقع فيها، ومعاها الحل لكل واحدة.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/testing/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/testing/",
-   "title": "الاختبار",
-   "summary": "اختبار تلقائي بـ `node:test` و`assert`: اكتب مرة، وشغّله ألف مرة من غير قلق.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/performance/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/performance/",
-   "title": "الأداء والذاكرة",
-   "summary": "قِس قبل ما تحسّن: الوقت بيضيع فين، وإزاي تكتب كود سريع، وإيه اللي بيمنع تسريب الذاكرة.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/events/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/events/",
-   "title": "events",
-   "summary": "`addEventListener` وانتشار الحدث والتفويض: إزاي الصفحة بتتفاعل مع المستخدم.",
-   "date_modified": "2026-12-04T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/dom/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/dom/",
-   "title": "الـ DOM",
-   "summary": "صفحة الويب كشجرة objects: إزاي تختارها وتغيّرها من جافاسكريبت، وإيه اللي مش موجود بره المتصفح.",
    "date_modified": "2026-12-04T00:00:00Z"
   }
  ]

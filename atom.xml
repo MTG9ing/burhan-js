@@ -64,6 +64,69 @@
     <summary>التجميع اللي كنت بتعمله بإيدك بـreduce بقى سطر واحد: Object.groupBy بترجّع object، و Map.groupBy بترجّع Map.</summary>
   </entry>
   <entry>
+    <title>الشهر في Date بيبدأ من صفر</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/date-month-zero/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/date-month-zero/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>الشهر في `Date` بيبدأ من `0`، فـ`new Date(2026, 0, 1)` هو أول يناير. وشهر `12` بينقل التاريخ للسنة اللي بعدها بدل ما يرمي خطأ.</summary>
+  </entry>
+  <entry>
+    <title>sort بتحط undefined في الآخر</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/sort-undefined-last/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/sort-undefined-last/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`sort` بتحط `undefined` في آخر المصفوفة دايمًا، و`NaN` بتتعامل معاها كأنها صفر في المقارنة. الترتيب رقمي مش مضمون غير بمقارن.</summary>
+  </entry>
+  <entry>
+    <title>reduce على الفاضي من غير مبدئي بترمي</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/reduce-empty-throws/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/reduce-empty-throws/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`reduce` على مصفوفة فاضية من غير قيمة ابتدائية بترمي `TypeError`، لأنها ملقيتش أول عنصر تبدأ بيه.</summary>
+  </entry>
+  <entry>
+    <title>أرقام فوق 2^53 - 1 بتفقد دقة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/max-safe-integer/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/max-safe-integer/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>أكبر عدد صحيح آمن في JS هو `Number.MAX_SAFE_INTEGER` (`9007199254740991`). فوق كده، رقمين مختلفين ممكن يبقوا نفس القيمة.</summary>
+  </entry>
+  <entry>
+    <title>الأقواس بتقطع سلسلة ?.</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/optional-chain-paren/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/optional-chain-paren/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`user?.profile.name` بترجّع `undefined` لو `user` فاضي، لكن `(user?.profile).name` بترمي `TypeError` لأن الأقواس قفلت الحماية.</summary>
+  </entry>
+  <entry>
+    <title>الحذف بـsplice جوّه لوب بيفوّت اللي بعده</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/splice-loop-skip/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/splice-loop-skip/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>لما بتحذف عنصر بـ`splice` وانت بتلف لفوق، اللي بعده بياخد مكانه والعدّاد بيعدّيه. اللف من الآخر لتحت أو `filter` بيمنعوها.</summary>
+  </entry>
+  <entry>
+    <title>switch بتقارن بـ===</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/switch-strict/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/switch-strict/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`switch` بتقارن بـ`===` مش بـ`==`، فـ`1` مش هتطابق `'1'`. ولو النوع جاي من input أو JSON، الحالة هتقع في `default`.</summary>
+  </entry>
+  <entry>
+    <title>Map بمفاتيح كائنات بتقارن بالمرجع</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/map-object-key/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/map-object-key/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>`Map` و`Set` بيقارنوا مفاتيح الكائنات بالمرجع مش بالشكل، فكائنين فيهم نفس البيانات بيبقوا مفتاحين مختلفين.</summary>
+  </entry>
+  <entry>
+    <title>نص التاريخ بيتقرا بتوقيتين مختلفين</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/date-string-zones/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/date-string-zones/</id>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <summary>نص التاريخ اللي فيه يوم بس بيتقرا كـUTC، ونص فيه وقت من غير `Z` بيتقرا بتوقيت الجهاز. الاتنين ممكن يدّوك لحظتين مختلفتين.</summary>
+  </entry>
+  <entry>
     <title>+ على المصفوفات بيلزق نصوص</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/plus-concat/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/plus-concat/</id>
@@ -223,68 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/async-in-loop/</id>
     <updated>2026-12-04T00:00:00Z</updated>
     <summary>`forEach` بتبعت الدالة على كل عنصر وترجع على طول، فمفيش انتظار. `for...of` مع `await` بتستنى كل لفة قبل اللي بعدها.</summary>
-  </entry>
-  <entry>
-    <title>this بيضيع لما تفصل الدالة عن الكائن</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/this-lost/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/this-lost/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>الدالة اللي جوّه object بتعرف `this` من طريقة النداء، مش من مكان كتابتها. لو خدت الدالة لوحدها، `this` بيضيع.</summary>
-  </entry>
-  <entry>
-    <title>0.1 + 0.2 والفكة</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/float-money/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/float-money/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>الأرقام العشرية مش دقيقة في جافاسكريبت، فمقارنة الفلوس بيها بتفشل. الحل: احسب بالقروش (أعداد صحيحة) وحوّل في الآخر.</summary>
-  </entry>
-  <entry>
-    <title>sort بترتّب الأصل، والأرقام بتترتّب كنصوص</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/sort-mutates/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/sort-mutates/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>`sort` بتعدّل المصفوفة نفسها وترجّعها، فـ`const copy = arr` مش نسخة. ومن غير دالة مقارنة بترتّب الأرقام كنصوص.</summary>
-  </entry>
-  <entry>
-    <title>var في الحلقة: كلهم بيشوفوا آخر قيمة</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/loop-closure/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/loop-closure/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>لو عملت دالة جوّه حلقة بـ`var`، كل الدوال بيشوفوا نفس المتغير، فكلهم بيرجّعوا آخر قيمة. `let` بيعمل متغير جديد مع كل لفة.</summary>
-  </entry>
-  <entry>
-    <title>الوضع الصارم والفخاخ الشائعة</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/strict-mode/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/strict-mode/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>`'use strict'` وقايمة الأخطاء اللي كل مبتدئ بيقع فيها، ومعاها الحل لكل واحدة.</summary>
-  </entry>
-  <entry>
-    <title>الاختبار</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/testing/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/testing/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>اختبار تلقائي بـ `node:test` و`assert`: اكتب مرة، وشغّله ألف مرة من غير قلق.</summary>
-  </entry>
-  <entry>
-    <title>الأداء والذاكرة</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/performance/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/performance/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>قِس قبل ما تحسّن: الوقت بيضيع فين، وإزاي تكتب كود سريع، وإيه اللي بيمنع تسريب الذاكرة.</summary>
-  </entry>
-  <entry>
-    <title>events</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/events/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/events/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>`addEventListener` وانتشار الحدث والتفويض: إزاي الصفحة بتتفاعل مع المستخدم.</summary>
-  </entry>
-  <entry>
-    <title>الـ DOM</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/dom/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/dom/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>صفحة الويب كشجرة objects: إزاي تختارها وتغيّرها من جافاسكريبت، وإيه اللي مش موجود بره المتصفح.</summary>
   </entry>
 </feed>
