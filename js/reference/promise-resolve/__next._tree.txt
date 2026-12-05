@@ -1,7 +1,7 @@
-:HL["/burhan-js/_next/static/chunks/2nrjmcwc8zfd5.css","style"]
+:HL["/burhan-js/_next/static/chunks/3a890y4lvtbko.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"method","t":"d","k":"promise-resolve","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"reference","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"track","t":"d","k":"js","s":["about","api-docs","engine","explain-error","founder","game","glossary","interview","javascript-vs-typescript","let-var-const","map-vs-foreach","playground","preview","privacy","projects","promise-all-race","quiz","reference","search","story","tasks"]},"h":393312,"c":"$Q2"}]]
-0:{"b":"boCkGZRXhOc23X-pidkdq","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"-EIWU7OV_SUxBWzEttyEV","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

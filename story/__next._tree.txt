@@ -1,5 +1,5 @@
-:HL["/burhan-js/_next/static/chunks/2nrjmcwc8zfd5.css","style"]
+:HL["/burhan-js/_next/static/chunks/3a890y4lvtbko.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"story","h":96,"c":"$Q2"}]]
-0:{"b":"boCkGZRXhOc23X-pidkdq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-EIWU7OV_SUxBWzEttyEV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
