@@ -8,6 +8,27 @@
   <updated>2026-12-05T00:00:00Z</updated>
   <author><name>برهان</name></author>
   <entry>
+    <title>flat بتحتاج عمق، والافتراضي مستوى واحد</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/flat-depth/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/flat-depth/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>`flat()` من غير رقم بتفك مستوى واحد بس. ولازم `flat(Infinity)` لو عايز تفك كل المستويات. و`flatMap` بتفك مستوى واحد بعد الـmap.</summary>
+  </entry>
+  <entry>
+    <title>every على مصفوفة فاضية بترجّع true</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/every-empty-true/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/every-empty-true/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>`every` على مصفوفة فاضية بترجّع `true`، و`some` بترجّع `false`. مفيش عنصر يفشل الشرط، فالحكم بيمشي في صالح الشرط.</summary>
+  </entry>
+  <entry>
+    <title>مقارنة النصوص بالكود مش بالطول</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/string-compare/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/string-compare/</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>النصين بيتقارنوا حرف حرف بكود الحرف، فـ`'10' &lt; '9'` بترجّع `true`. والأحرف الكبيرة بتيجي قبل الصغيرة.</summary>
+  </entry>
+  <entry>
     <title>split على نص فاضي بترجّع عنصر واحد</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/string-split-empty/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/string-split-empty/</id>
@@ -265,26 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/float-money/</id>
     <updated>2026-12-05T00:00:00Z</updated>
     <summary>الأرقام العشرية مش دقيقة في جافاسكريبت، فمقارنة الفلوس بيها بتفشل. الحل: احسب بالقروش (أعداد صحيحة) وحوّل في الآخر.</summary>
-  </entry>
-  <entry>
-    <title>sort بترتّب الأصل، والأرقام بتترتّب كنصوص</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/sort-mutates/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/sort-mutates/</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <summary>`sort` بتعدّل المصفوفة نفسها وترجّعها، فـ`const copy = arr` مش نسخة. ومن غير دالة مقارنة بترتّب الأرقام كنصوص.</summary>
-  </entry>
-  <entry>
-    <title>var في الحلقة: كلهم بيشوفوا آخر قيمة</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/loop-closure/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/loop-closure/</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <summary>لو عملت دالة جوّه حلقة بـ`var`، كل الدوال بيشوفوا نفس المتغير، فكلهم بيرجّعوا آخر قيمة. `let` بيعمل متغير جديد مع كل لفة.</summary>
-  </entry>
-  <entry>
-    <title>سلسلة الأخطاء: cause</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/gem-error-cause/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/gem-error-cause/</id>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <summary>لما تغلّف error برسالة أوضح، `cause` بيحفظ الأصل: السلسلة الكاملة بتفضل موجودة.</summary>
   </entry>
 </feed>

@@ -6,6 +6,27 @@
  "language": "ar",
  "items": [
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/flat-depth/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/flat-depth/",
+   "title": "flat بتحتاج عمق، والافتراضي مستوى واحد",
+   "summary": "`flat()` من غير رقم بتفك مستوى واحد بس. ولازم `flat(Infinity)` لو عايز تفك كل المستويات. و`flatMap` بتفك مستوى واحد بعد الـmap.",
+   "date_modified": "2026-12-05T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/every-empty-true/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/every-empty-true/",
+   "title": "every على مصفوفة فاضية بترجّع true",
+   "summary": "`every` على مصفوفة فاضية بترجّع `true`، و`some` بترجّع `false`. مفيش عنصر يفشل الشرط، فالحكم بيمشي في صالح الشرط.",
+   "date_modified": "2026-12-05T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/string-compare/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/string-compare/",
+   "title": "مقارنة النصوص بالكود مش بالطول",
+   "summary": "النصين بيتقارنوا حرف حرف بكود الحرف، فـ`'10' < '9'` بترجّع `true`. والأحرف الكبيرة بتيجي قبل الصغيرة.",
+   "date_modified": "2026-12-05T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/string-split-empty/",
    "url": "https://mtg9ing.github.io/burhan-js/js/string-split-empty/",
    "title": "split على نص فاضي بترجّع عنصر واحد",
@@ -263,27 +284,6 @@
    "title": "0.1 + 0.2 والفكة",
    "summary": "الأرقام العشرية مش دقيقة في جافاسكريبت، فمقارنة الفلوس بيها بتفشل. الحل: احسب بالقروش (أعداد صحيحة) وحوّل في الآخر.",
    "date_modified": "2026-12-05T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/sort-mutates/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/sort-mutates/",
-   "title": "sort بترتّب الأصل، والأرقام بتترتّب كنصوص",
-   "summary": "`sort` بتعدّل المصفوفة نفسها وترجّعها، فـ`const copy = arr` مش نسخة. ومن غير دالة مقارنة بترتّب الأرقام كنصوص.",
-   "date_modified": "2026-12-05T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/loop-closure/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/loop-closure/",
-   "title": "var في الحلقة: كلهم بيشوفوا آخر قيمة",
-   "summary": "لو عملت دالة جوّه حلقة بـ`var`، كل الدوال بيشوفوا نفس المتغير، فكلهم بيرجّعوا آخر قيمة. `let` بيعمل متغير جديد مع كل لفة.",
-   "date_modified": "2026-12-05T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/gem-error-cause/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/gem-error-cause/",
-   "title": "سلسلة الأخطاء: cause",
-   "summary": "لما تغلّف error برسالة أوضح، `cause` بيحفظ الأصل: السلسلة الكاملة بتفضل موجودة.",
-   "date_modified": "2026-12-04T00:00:00Z"
   }
  ]
 }
