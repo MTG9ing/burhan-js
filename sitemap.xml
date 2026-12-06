@@ -419,6 +419,33 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/promise-all-race/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/quiz/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/reference/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/abort-signal/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/buffer-vs-string/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/child-process/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/events-sync-emit/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/exit-vs-exitcode/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/gc-observe/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/heap-usage/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/http-sync-handler/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/journey-of-a-line/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/json-vs-structured-clone/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/loop-order/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/map-vs-object/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/microtasks/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/nexttick/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/path-and-url/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/starve-loop/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/stream-backpressure/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/sync-vs-async-io/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/then-vs-await/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/timer-drift/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/transferable-buffer/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/unhandled-rejection/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/what-is-a-runtime/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/why-a-host/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/worker-pool/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/runtime/worker-vs-main/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/search/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/story/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/tasks/</loc><lastmod>2026-12-06</lastmod></url>
