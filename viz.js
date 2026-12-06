@@ -1,5 +1,5 @@
 /* محرّك تنفيذ خطوة بخطوة — JavaScript subset, client-side only, no eval. */
-const KW = new Set(['var', 'let', 'const', 'function', 'if', 'else', 'while', 'for', 'return', 'true', 'false', 'null', 'undefined', 'typeof', 'new', 'break', 'continue']);
+const KW = new Set(['var', 'let', 'const', 'function', 'if', 'else', 'while', 'for', 'return', 'true', 'false', 'null', 'undefined', 'typeof', 'new', 'break', 'continue', 'try', 'catch', 'finally', 'throw']);
 function lex(src) {
     const out = [];
     let i = 0;
@@ -44,6 +44,22 @@ function lex(src) {
             let s = '';
             i++;
             let started = line;
+            if (q === '`') {
+                let j = i, found = false;
+                while (j < src.length && src[j] !== '`') {
+                    if (src[j] === '\\') {
+                        j += 2;
+                        continue;
+                    }
+                    if (src[j] === '$' && src[j + 1] === '{') {
+                        found = true;
+                        break;
+                    }
+                    j++;
+                }
+                if (found)
+                    throw new Error(`template literal فيه \${...} مش مدعوم لحد الآن (السطر ${line})`);
+            }
             while (i < src.length && src[i] !== q) {
                 if (src[i] === '\\') {
                     s += src[i + 1] ?? '';
@@ -132,6 +148,14 @@ class Parser {
             this.eat(';');
             return { type: 'continue', line };
         }
+        if (t.v === 'throw') {
+            const line = this.next().line;
+            const arg = this.expr();
+            this.eat(';');
+            return { type: 'throw', arg, line };
+        }
+        if (t.v === 'try')
+            return this.tryStmt();
         if (t.v === '{')
             return this.block();
         if (t.v === ';') {
@@ -172,6 +196,25 @@ class Parser {
         this.expect(')');
         const body = this.block();
         return { type: 'funcdecl', name, params, body, line };
+    }
+    tryStmt() {
+        const line = this.next().line;
+        const block = this.block();
+        let param = null, handler = null, finalizer = null;
+        if (this.is('catch')) {
+            this.next();
+            if (this.is('(')) {
+                this.next();
+                param = this.next().v;
+                this.expect(')');
+            }
+            handler = this.block();
+        }
+        if (this.is('finally')) {
+            this.next();
+            finalizer = this.block();
+        }
+        return { type: 'try', block, param, handler, finalizer, line };
     }
     ifStmt() {
         const line = this.next().line;
@@ -361,19 +404,21 @@ class Parser {
         throw new Error(`تعبير غير مدعوم عند "${t.v}" في السطر ${t.line}`);
     }
 }
-const MAX_STEPS = 240;
+const MAX_STEPS = 2000;
 const MAX_DEPTH = 120;
-function show(v) {
+function show(v, nested = false) {
     if (v === undefined)
         return 'undefined';
     if (v === null)
         return 'null';
     if (typeof v === 'string')
-        return `"${v}"`;
+        return nested ? v : `"${v}"`;
     if (typeof v === 'number' || typeof v === 'boolean')
         return String(v);
     if (Array.isArray(v))
-        return `[${v.map(show).join(', ')}]`;
+        return `[${v.map((x) => show(x, true)).join(', ')}]`;
+    if (v && v.__err)
+        return `${v.name || 'Error'}: ${v.message}`;
     if (v && v.__fn)
         return `ƒ ${v.name}`;
     if (v && v.__promise)
@@ -381,7 +426,7 @@ function show(v) {
     if (v && v.__host)
         return v.label;
     if (typeof v === 'object')
-        return `{ ${Object.keys(v).map((k) => `${k}: ${show(v[k])}`).join(', ')} }`;
+        return `{ ${Object.keys(v).map((k) => `${k}: ${show(v[k], true)}`).join(', ')} }`;
     return String(v);
 }
 class Interp {
@@ -449,6 +494,9 @@ class Interp {
     /* TDZ: بنسجّل let/const قبل التنفيذ، وأي قراءة قبل التعريف بترمي */
     predeclare(body, env) {
         for (const st of body) {
+            if (st && st.type === 'funcdecl' && !env.vars.has(st.name)) {
+                env.vars.set(st.name, { kind: 'function', value: { __fn: true, name: st.name, params: st.params, body: st.body, env } });
+            }
             if (st && st.type === 'var' && st.kind !== 'var') {
                 for (const d of st.decls)
                     if (!env.vars.has(d.name))
@@ -499,17 +547,37 @@ class Interp {
             case 'var': {
                 for (const d of n.decls) {
                     const val = d.init ? this.eval(d.init) : undefined;
-                    const existing = this.env.vars.get(d.name);
-                    if (existing && existing.tdz) {
-                        existing.value = val;
-                        existing.tdz = false;
+                    if (n.kind === 'var') {
+                        let e = this.env;
+                        let hit = null;
+                        while (e) {
+                            const v = e.vars.get(d.name);
+                            if (v) {
+                                hit = v;
+                                break;
+                            }
+                            e = e.parent;
+                        }
+                        if (hit && hit.tdz) {
+                            hit.value = val;
+                            hit.tdz = false;
+                        }
+                        else if (hit)
+                            hit.value = val;
+                        else
+                            this.env.vars.set(d.name, { kind: 'var', value: val });
                     }
-                    else if (existing && n.kind === 'var')
-                        existing.value = val;
-                    else
-                        this.env.vars.set(d.name, { kind: n.kind, value: val });
+                    else {
+                        const existing = this.env.vars.get(d.name);
+                        if (existing && existing.tdz) {
+                            existing.value = val;
+                            existing.tdz = false;
+                        }
+                        else
+                            this.env.vars.set(d.name, { kind: n.kind, value: val });
+                    }
                 }
-                const names = n.decls.map((d) => `${d.name} = ${show(this.env.vars.get(d.name).value)}`).join('، ');
+                const names = n.decls.map((d) => `${d.name} = ${show(this.lookup(d.name).entry.value)}`).join('، ');
                 this.rec(n.line, `${n.kind} ${names}`);
                 return;
             }
@@ -574,6 +642,37 @@ class Interp {
                 const v = n.arg ? this.eval(n.arg) : undefined;
                 this.rec(n.line, `return ${show(v)}`);
                 return { type: 'return', value: v };
+            }
+            case 'throw': {
+                const v = this.eval(n.arg);
+                this.rec(n.line, `throw ${show(v)}`);
+                throw (v && v.__err ? v : { __err: true, message: show(v) });
+            }
+            case 'try': {
+                let thrown = null;
+                let result = undefined;
+                try {
+                    result = this.exec(n.block);
+                }
+                catch (err) {
+                    thrown = err;
+                }
+                if (thrown && n.handler) {
+                    const env = this.child('catch');
+                    if (n.param)
+                        env.vars.set(n.param, { kind: 'catch', value: thrown });
+                    this.rec(n.line, `مسكنا الخطأ: ${thrown && thrown.message ? thrown.message : show(thrown)}`);
+                    result = this.withEnv(env, () => this.exec(n.handler));
+                    thrown = null;
+                }
+                if (n.finalizer) {
+                    const fr = this.exec(n.finalizer);
+                    if (fr && fr.type === 'return')
+                        return fr;
+                }
+                if (thrown)
+                    throw thrown;
+                return result;
             }
             case 'break':
                 this.rec(n.line, 'break');
@@ -683,8 +782,18 @@ class Interp {
                 return o[i];
             }
             case 'new': {
-                const c = this.eval(n.callee);
-                return { __host: true, label: `new ${c && c.name ? c.name : 'Object'}` };
+                let ctor = n.callee;
+                let argNodes = n.args || [];
+                if (ctor.type === 'call') {
+                    argNodes = ctor.args;
+                    ctor = ctor.callee;
+                }
+                const nm = ctor.type === 'ident' ? ctor.name : (ctor.type === 'member' ? ctor.prop : '');
+                if (/Error$/.test(nm)) {
+                    const msg = argNodes.length ? this.eval(argNodes[0]) : '';
+                    return { __err: true, message: String(msg), name: nm };
+                }
+                return { __host: true, label: `new ${nm || 'Object'}` };
             }
             case 'call': return this.call(n);
         }
@@ -743,6 +852,114 @@ class Interp {
             this.rec(n.line, `Promise.resolve().then: اتحجز في طابور الميكروتاسك`);
             return { __promise: true, state: 'pending', value: undefined };
         }
+        if (callee.type === 'member' && callee.obj.type === 'ident' && callee.obj.name === 'Object' && (callee.prop === 'keys' || callee.prop === 'values')) {
+            const v = callee.prop === 'keys' ? Object.keys(args[0] || {}) : Object.values(args[0] || {});
+            this.rec(n.line, `Object.${callee.prop} → ${show(v)}`);
+            return v;
+        }
+        if (callee.type === 'member') {
+            const recv = this.eval(callee.obj);
+            const p = callee.prop;
+            const cb = args[0];
+            const call1 = (v, i) => this.invoke(cb, [v, i, recv], 'sync', cb && cb.name ? cb.name : 'callback');
+            if (Array.isArray(recv)) {
+                switch (p) {
+                    case 'pop': {
+                        const v = recv.pop();
+                        this.rec(n.line, `pop → ${show(v)}`);
+                        return v;
+                    }
+                    case 'shift': {
+                        const v = recv.shift();
+                        this.rec(n.line, `shift → ${show(v)}`);
+                        return v;
+                    }
+                    case 'unshift': {
+                        const len = recv.unshift(...args);
+                        this.rec(n.line, `unshift → ${show(recv)}`);
+                        return len;
+                    }
+                    case 'join': {
+                        const v = recv.map((x) => (x === null || x === undefined ? '' : String(x))).join(args.length ? String(args[0]) : ',');
+                        this.rec(n.line, `join → "${v}"`);
+                        return v;
+                    }
+                    case 'indexOf': {
+                        const v = recv.indexOf(args[0]);
+                        this.rec(n.line, `indexOf → ${show(v)}`);
+                        return v;
+                    }
+                    case 'includes': {
+                        const v = recv.indexOf(args[0]) >= 0;
+                        this.rec(n.line, `includes → ${show(v)}`);
+                        return v;
+                    }
+                    case 'slice': {
+                        const v = recv.slice(args[0], args[1]);
+                        this.rec(n.line, `slice → ${show(v)}`);
+                        return v;
+                    }
+                    case 'reverse': {
+                        recv.reverse();
+                        this.rec(n.line, `reverse → ${show(recv)}`);
+                        return recv;
+                    }
+                    case 'sort': {
+                        recv.sort();
+                        this.rec(n.line, `sort → ${show(recv)}`);
+                        return recv;
+                    }
+                    case 'map': {
+                        const out = recv.map((v, i) => call1(v, i));
+                        this.rec(n.line, `map → ${show(out)}`);
+                        return out;
+                    }
+                    case 'filter': {
+                        const out = recv.filter((v, i) => !!call1(v, i));
+                        this.rec(n.line, `filter → ${show(out)}`);
+                        return out;
+                    }
+                    case 'forEach': {
+                        recv.forEach((v, i) => { call1(v, i); });
+                        this.rec(n.line, 'forEach خلص');
+                        return undefined;
+                    }
+                    case 'find': {
+                        const hit = recv.find((v, i) => !!call1(v, i));
+                        this.rec(n.line, `find → ${show(hit)}`);
+                        return hit;
+                    }
+                    case 'reduce': {
+                        let acc = args.length > 1 ? args[1] : recv[0];
+                        const start = args.length > 1 ? 0 : 1;
+                        for (let i = start; i < recv.length; i++)
+                            acc = this.invoke(cb, [acc, recv[i], i, recv], 'sync', cb && cb.name ? cb.name : 'callback');
+                        this.rec(n.line, `reduce → ${show(acc)}`);
+                        return acc;
+                    }
+                }
+            }
+            if (typeof recv === 'string') {
+                switch (p) {
+                    case 'toUpperCase': return recv.toUpperCase();
+                    case 'toLowerCase': return recv.toLowerCase();
+                    case 'trim': return recv.trim();
+                    case 'split': {
+                        const v = args.length ? recv.split(String(args[0])) : [recv];
+                        this.rec(n.line, `split → ${show(v)}`);
+                        return v;
+                    }
+                    case 'indexOf': return recv.indexOf(String(args[0]));
+                    case 'includes': return recv.indexOf(String(args[0])) >= 0;
+                    case 'charAt': return recv.charAt(Number(args[0]));
+                    case 'repeat': return recv.repeat(Number(args[0]));
+                    case 'slice': return recv.slice(args[0], args[1]);
+                }
+            }
+            if (recv && typeof recv === 'object' && callee.obj.type === 'ident' && callee.obj.name === 'Object') { /* لا */ }
+            if (p === 'hasOwnProperty')
+                return Object.prototype.hasOwnProperty.call(recv, args[0]);
+        }
         if (callee.type === 'member' && callee.prop === 'push') {
             const arr = this.eval(callee.obj);
             arr.push(...args);
@@ -763,14 +980,14 @@ class Interp {
             throw new Error('Maximum call stack size exceeded');
         const prevPhase = this.phase;
         this.phase = phase;
-        const env = this.child(`دالة ${fn.name}`);
+        const env = { vars: new Map(), parent: fn.env || this.env, label: `دالة ${fn.name}` };
         this.hoistVars(fn.body.body, env);
         fn.params.forEach((p, i) => env.vars.set(p, { kind: 'param', value: args[i] }));
         const prevEnv = this.env;
         this.env = env;
         this.depth++;
         this.stack.push({ name: fn.name, line: fn.body.line });
-        this.rec(fn.body.line, `دخلنا ${fn.name}(${args.map(show).join(', ')}) — ${phase === 'sync' ? 'تنفيذ متزامن' : phase === 'microtask' ? 'من طابور الميكروتاسك' : 'من طابور الماكروتاسك'}`);
+        this.rec(fn.body.line, `دخلنا ${fn.name}(${args.map((x) => show(x, true)).join(', ')}) — ${phase === 'sync' ? 'تنفيذ متزامن' : phase === 'microtask' ? 'من طابور الميكروتاسك' : 'من طابور الماكروتاسك'}`);
         let result = undefined;
         try {
             const r = this.execBlock(fn.body.body);
@@ -840,6 +1057,6 @@ function runSteps(src) {
     catch (e) {
         return { steps: it.steps, error: String(e.message || e) };
     }
-    return { steps: it.steps };
+    return { steps: it.steps, truncated: it.stopped };
 }
 window.BurhanViz = { runSteps: runSteps };
