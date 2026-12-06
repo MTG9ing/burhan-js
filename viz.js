@@ -437,14 +437,51 @@ class Interp {
         let e = this.env;
         while (e) {
             const hit = e.vars.get(name);
-            if (hit)
+            if (hit) {
+                if (hit.tdz)
+                    throw new Error(`ReferenceError: Cannot access '${name}' before initialization`);
                 return { env: e, entry: hit };
+            }
             e = e.parent;
         }
         throw new Error(`المتغيّر "${name}" غير معرّف`);
     }
+    /* TDZ: بنسجّل let/const قبل التنفيذ، وأي قراءة قبل التعريف بترمي */
+    predeclare(body, env) {
+        for (const st of body) {
+            if (st && st.type === 'var' && st.kind !== 'var') {
+                for (const d of st.decls)
+                    if (!env.vars.has(d.name))
+                        env.vars.set(d.name, { kind: st.kind, value: undefined, tdz: true });
+            }
+        }
+    }
+    /* var hoisting: كل var في الدالة (من غير الدوال الجوّاها) بتتعرف undefined من الأول */
+    hoistVars(body, env) {
+        const walk = (n) => {
+            if (!n || typeof n !== 'object')
+                return;
+            if (Array.isArray(n)) {
+                n.forEach(walk);
+                return;
+            }
+            if (n.type === 'funcdecl' || n.type === 'funcexpr')
+                return;
+            if (n.type === 'var' && n.kind === 'var') {
+                for (const d of n.decls)
+                    if (!env.vars.has(d.name))
+                        env.vars.set(d.name, { kind: 'var', value: undefined });
+            }
+            for (const k of ['body', 'cons', 'alt', 'init', 'update', 'test', 'arg', 'expr', 'value', 'left', 'right'])
+                if (n[k])
+                    walk(n[k]);
+        };
+        walk(body);
+    }
     /* --- statements --- */
     execBlock(body, env) {
+        const target = env || this.env;
+        this.predeclare(body, target);
         const run = () => { for (const s of body) {
             if (this.stopped)
                 return;
@@ -462,7 +499,15 @@ class Interp {
             case 'var': {
                 for (const d of n.decls) {
                     const val = d.init ? this.eval(d.init) : undefined;
-                    this.env.vars.set(d.name, { kind: n.kind, value: val });
+                    const existing = this.env.vars.get(d.name);
+                    if (existing && existing.tdz) {
+                        existing.value = val;
+                        existing.tdz = false;
+                    }
+                    else if (existing && n.kind === 'var')
+                        existing.value = val;
+                    else
+                        this.env.vars.set(d.name, { kind: n.kind, value: val });
                 }
                 const names = n.decls.map((d) => `${d.name} = ${show(this.env.vars.get(d.name).value)}`).join('، ');
                 this.rec(n.line, `${n.kind} ${names}`);
@@ -719,6 +764,7 @@ class Interp {
         const prevPhase = this.phase;
         this.phase = phase;
         const env = this.child(`دالة ${fn.name}`);
+        this.hoistVars(fn.body.body, env);
         fn.params.forEach((p, i) => env.vars.set(p, { kind: 'param', value: args[i] }));
         const prevEnv = this.env;
         this.env = env;
@@ -771,6 +817,7 @@ function runSteps(src) {
     }
     const globalEnv = { vars: new Map(), parent: null, label: 'global' };
     const it = new Interp(globalEnv);
+    it.hoistVars(ast, globalEnv);
     try {
         it.rec(1, 'بداية التنفيذ: الكود كله بيتنفّذ على مكدّس الاستدعاء (call stack)');
         it.execBlock(ast);
