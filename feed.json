@@ -6,6 +6,83 @@
  "language": "ar",
  "items": [
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/boolean-conversion/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/boolean-conversion/",
+   "title": "كل قيمة بتبقى true إلا الثمانية الكاذبة",
+   "summary": "ثماني قيم بس بتتحوّل لـ`false`: false و0 و-0 و0n و'' وnull وundefined وNaN. وكل حاجة تانية `true`، حتى `'0'` و`'false'` و`[]`.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/parseint-radix/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/parseint-radix/",
+   "title": "parseInt محتاجة radix",
+   "summary": "`parseInt` بتفهم النص حسب الأساس اللي بتحدده، وبلا أساس بتحاول تخمّنه، و`map(parseInt)` بتمرّر الفهرس كأساس.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/string-to-number/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/string-to-number/",
+   "title": "Number بترفض، و parseInt بتقتطع",
+   "summary": "`Number` بتحوّل النص كله أو ترجّع `NaN`، و`parseInt` بتقرأ من الأول وتوقف عند أول حرف غريب.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/number-conversion/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/number-conversion/",
+   "title": "تحويل القيم لأرقام بقواعد مش بديهية",
+   "summary": "النص الفاضي و`null` والـarray الفاضية بيتحوّلوا لصفر، و`undefined` والـobject بيتحوّلوا لـ`NaN`.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/typeof-null/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/typeof-null/",
+   "title": "typeof null بترجّع object",
+   "summary": "`typeof null` بترجّع `'object'`، ففحص `null` بـ`typeof` مش شغال، والفحص الصح `x === null`.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/seven-primitives/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/seven-primitives/",
+   "title": "سبعة أنواع أولية وكل حاجة تانية object",
+   "summary": "الأنواع الأولية سبعة: string و number و boolean و null و undefined و symbol و bigint. وكل حاجة تانية object.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/redeclare-let-error/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/redeclare-let-error/",
+   "title": "إعادة تعريف نفس الاسم بـ let SyntaxError",
+   "summary": "`let` و`const` بيرفضوا تعريف نفس الاسم مرتين في نفس النطاق، و`var` كانت بتسمح.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/var-hoisting/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/var-hoisting/",
+   "title": "var بيتشال لفوق وبيسرّب بره البلوك",
+   "summary": "`var` بيتعمله hoisting على مستوى الـfunction، فبيبان قبل سطره وبيسرّب من البلوكات.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/block-scope/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/block-scope/",
+   "title": "الاسم بيعيش جوه البلوك اللي اتكتب فيه",
+   "summary": "`let` و`const` محدودين بالبلوك `{ }`، والاسم اللي جوه بلوك مش بيبان بره.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/const-not-frozen/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/const-not-frozen/",
+   "title": "const مبيمنعش تعديل المحتوى",
+   "summary": "object أو array معرّفين بـ`const` تقدر تعدّل جواهم، و`Object.freeze` هي اللي بتقفل التعديل.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/let-const-var/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/let-const-var/",
+   "title": "ابدأ بـ const وغيّرها لـ let لما تحتاج",
+   "summary": "`const` بيمنع إعادة الإسناد، و`let` بيسمح بيها، و`var` فاضل من نسخة قديمة من اللغة.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/object-entries-array/",
    "url": "https://mtg9ing.github.io/burhan-js/js/object-entries-array/",
    "title": "Object.entries على مصفوفة بترجّع فهارس نصية",
@@ -206,83 +283,6 @@
    "url": "https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/",
    "title": "new Boolean(false) بتنجح في الشرط",
    "summary": "أي كائن في شرط بيعتبر صحيح، حتى لو جواه `false`. `new Boolean(false)` كائن، وده اللي بيوقّع الناس.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/",
-   "title": "Object.freeze بتجمّد المستوى الأول بس",
-   "summary": "`Object.freeze` بتمنع تعديل مفاتيح الكائن نفسه، لكن الكائنات اللي جوه بتفضل قابلة للتعديل. والكتابة على مجمّد بترمي خطأ في الوضع الصارم.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/",
-   "title": "delete بتشيل المفتاح، undefined بتسيبه",
-   "summary": "`delete` بتشيل الخاصية خالص، والإسناد لـ`undefined` بيسيب المفتاح موجود بقيمة فاضية. الفرق بيبان في `in` وفي `JSON.stringify`.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/getters-in-spread/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/getters-in-spread/",
-   "title": "الدمج بينادي الـgetters",
-   "summary": "`{ ...obj }` بتقرا القيم، وده بينادي أي getter. النسخة بتاخد القيمة مش الـgetter، والحساب بيحصل مرة واحدة وقت الدمج.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/nan-check/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/nan-check/",
-   "title": "NaN مش بتساوي نفسها",
-   "summary": "`NaN === NaN` بترجّع `false`. والفحص الصح `Number.isNaN`، لأن `isNaN` القديمة بتحوّل النص الأول.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/object-spread-order/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/object-spread-order/",
-   "title": "الدمج بالترتيب: الأخير بيكسب",
-   "summary": "في `{ ...a, ...b }` المفاتيح اللي في `b` بتغلب اللي في `a`. الترتيب هو اللي بيحدد النتيجة، مش الأسماء.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/string-replace-first/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/string-replace-first/",
-   "title": "replace بتبدّل أول مرة بس",
-   "summary": "`replace` بنص بتبدّل أول تطابق بس. لكل التطابقات استخدم `replaceAll` أو regex فيه `g`.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/array-fill-reference/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/array-fill-reference/",
-   "title": "fill بكائن بتحط نفس المرجع في كل خانة",
-   "summary": "`Array(3).fill(obj)` بتحط نفس الكائن في التلات خانات. تعديل خانة بيعدّل الباقي، لأنهم كلهم نفس المرجع.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/regex-lastindex/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/regex-lastindex/",
-   "title": "الـregex بـg بيفضل فاكر مكانه",
-   "summary": "الـregex اللي فيه `g` بيحتفظ بـ`lastIndex` بين النداءات، فـ`test` بترجّع نتايج مختلفة على نفس النص.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/",
-   "title": "النسخة السطحية بتشارك الكائنات",
-   "summary": "`{ ...obj }` بتنسخ المستوى الأول بس. الكائنات اللي جوه بتفضل مشتركة، والتعديل فيها بيبان في الأصل.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/number-parse/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/number-parse/",
-   "title": "Number وparseInt مش زي بعض",
-   "summary": "`Number` بتحوّل النص كله أو تفشل، و`parseInt` بتقرا أول رقم وتسيب الباقي. والنص الفاضي بيتحوّل لصفر مع `Number`.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/string-emoji/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/string-emoji/",
-   "title": "length بيعدّ وحدات مش حروف",
-   "summary": "`length` بتعدّ وحدات UTF-16، والإيموجي بيتاخد وحدتين. `[...s]` بتعدّ الحروف المركّبة صح.",
    "date_modified": "2026-12-06T00:00:00Z"
   }
  ]

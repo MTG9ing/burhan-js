@@ -8,6 +8,83 @@
   <updated>2026-12-06T00:00:00Z</updated>
   <author><name>برهان</name></author>
   <entry>
+    <title>كل قيمة بتبقى true إلا الثمانية الكاذبة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/boolean-conversion/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/boolean-conversion/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>ثماني قيم بس بتتحوّل لـ`false`: false و0 و-0 و0n و'' وnull وundefined وNaN. وكل حاجة تانية `true`، حتى `'0'` و`'false'` و`[]`.</summary>
+  </entry>
+  <entry>
+    <title>parseInt محتاجة radix</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/parseint-radix/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/parseint-radix/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`parseInt` بتفهم النص حسب الأساس اللي بتحدده، وبلا أساس بتحاول تخمّنه، و`map(parseInt)` بتمرّر الفهرس كأساس.</summary>
+  </entry>
+  <entry>
+    <title>Number بترفض، و parseInt بتقتطع</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/string-to-number/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/string-to-number/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`Number` بتحوّل النص كله أو ترجّع `NaN`، و`parseInt` بتقرأ من الأول وتوقف عند أول حرف غريب.</summary>
+  </entry>
+  <entry>
+    <title>تحويل القيم لأرقام بقواعد مش بديهية</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/number-conversion/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/number-conversion/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>النص الفاضي و`null` والـarray الفاضية بيتحوّلوا لصفر، و`undefined` والـobject بيتحوّلوا لـ`NaN`.</summary>
+  </entry>
+  <entry>
+    <title>typeof null بترجّع object</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/typeof-null/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/typeof-null/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`typeof null` بترجّع `'object'`، ففحص `null` بـ`typeof` مش شغال، والفحص الصح `x === null`.</summary>
+  </entry>
+  <entry>
+    <title>سبعة أنواع أولية وكل حاجة تانية object</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/seven-primitives/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/seven-primitives/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>الأنواع الأولية سبعة: string و number و boolean و null و undefined و symbol و bigint. وكل حاجة تانية object.</summary>
+  </entry>
+  <entry>
+    <title>إعادة تعريف نفس الاسم بـ let SyntaxError</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/redeclare-let-error/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/redeclare-let-error/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`let` و`const` بيرفضوا تعريف نفس الاسم مرتين في نفس النطاق، و`var` كانت بتسمح.</summary>
+  </entry>
+  <entry>
+    <title>var بيتشال لفوق وبيسرّب بره البلوك</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/var-hoisting/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/var-hoisting/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`var` بيتعمله hoisting على مستوى الـfunction، فبيبان قبل سطره وبيسرّب من البلوكات.</summary>
+  </entry>
+  <entry>
+    <title>الاسم بيعيش جوه البلوك اللي اتكتب فيه</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/block-scope/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/block-scope/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`let` و`const` محدودين بالبلوك `{ }`، والاسم اللي جوه بلوك مش بيبان بره.</summary>
+  </entry>
+  <entry>
+    <title>const مبيمنعش تعديل المحتوى</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/const-not-frozen/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/const-not-frozen/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>object أو array معرّفين بـ`const` تقدر تعدّل جواهم، و`Object.freeze` هي اللي بتقفل التعديل.</summary>
+  </entry>
+  <entry>
+    <title>ابدأ بـ const وغيّرها لـ let لما تحتاج</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/let-const-var/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/let-const-var/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`const` بيمنع إعادة الإسناد، و`let` بيسمح بيها، و`var` فاضل من نسخة قديمة من اللغة.</summary>
+  </entry>
+  <entry>
     <title>Object.entries على مصفوفة بترجّع فهارس نصية</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/object-entries-array/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/object-entries-array/</id>
@@ -209,82 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/</id>
     <updated>2026-12-06T00:00:00Z</updated>
     <summary>أي كائن في شرط بيعتبر صحيح، حتى لو جواه `false`. `new Boolean(false)` كائن، وده اللي بيوقّع الناس.</summary>
-  </entry>
-  <entry>
-    <title>Object.freeze بتجمّد المستوى الأول بس</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`Object.freeze` بتمنع تعديل مفاتيح الكائن نفسه، لكن الكائنات اللي جوه بتفضل قابلة للتعديل. والكتابة على مجمّد بترمي خطأ في الوضع الصارم.</summary>
-  </entry>
-  <entry>
-    <title>delete بتشيل المفتاح، undefined بتسيبه</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`delete` بتشيل الخاصية خالص، والإسناد لـ`undefined` بيسيب المفتاح موجود بقيمة فاضية. الفرق بيبان في `in` وفي `JSON.stringify`.</summary>
-  </entry>
-  <entry>
-    <title>الدمج بينادي الـgetters</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/getters-in-spread/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/getters-in-spread/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`{ ...obj }` بتقرا القيم، وده بينادي أي getter. النسخة بتاخد القيمة مش الـgetter، والحساب بيحصل مرة واحدة وقت الدمج.</summary>
-  </entry>
-  <entry>
-    <title>NaN مش بتساوي نفسها</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/nan-check/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/nan-check/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`NaN === NaN` بترجّع `false`. والفحص الصح `Number.isNaN`، لأن `isNaN` القديمة بتحوّل النص الأول.</summary>
-  </entry>
-  <entry>
-    <title>الدمج بالترتيب: الأخير بيكسب</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/object-spread-order/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/object-spread-order/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>في `{ ...a, ...b }` المفاتيح اللي في `b` بتغلب اللي في `a`. الترتيب هو اللي بيحدد النتيجة، مش الأسماء.</summary>
-  </entry>
-  <entry>
-    <title>replace بتبدّل أول مرة بس</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/string-replace-first/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/string-replace-first/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`replace` بنص بتبدّل أول تطابق بس. لكل التطابقات استخدم `replaceAll` أو regex فيه `g`.</summary>
-  </entry>
-  <entry>
-    <title>fill بكائن بتحط نفس المرجع في كل خانة</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/array-fill-reference/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/array-fill-reference/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`Array(3).fill(obj)` بتحط نفس الكائن في التلات خانات. تعديل خانة بيعدّل الباقي، لأنهم كلهم نفس المرجع.</summary>
-  </entry>
-  <entry>
-    <title>الـregex بـg بيفضل فاكر مكانه</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/regex-lastindex/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/regex-lastindex/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>الـregex اللي فيه `g` بيحتفظ بـ`lastIndex` بين النداءات، فـ`test` بترجّع نتايج مختلفة على نفس النص.</summary>
-  </entry>
-  <entry>
-    <title>النسخة السطحية بتشارك الكائنات</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`{ ...obj }` بتنسخ المستوى الأول بس. الكائنات اللي جوه بتفضل مشتركة، والتعديل فيها بيبان في الأصل.</summary>
-  </entry>
-  <entry>
-    <title>Number وparseInt مش زي بعض</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/number-parse/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/number-parse/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`Number` بتحوّل النص كله أو تفشل، و`parseInt` بتقرا أول رقم وتسيب الباقي. والنص الفاضي بيتحوّل لصفر مع `Number`.</summary>
-  </entry>
-  <entry>
-    <title>length بيعدّ وحدات مش حروف</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/string-emoji/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/string-emoji/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`length` بتعدّ وحدات UTF-16، والإيموجي بيتاخد وحدتين. `[...s]` بتعدّ الحروف المركّبة صح.</summary>
   </entry>
 </feed>
