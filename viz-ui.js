@@ -1,0 +1,81 @@
+(function () {
+    var EX = {
+        loop: 'let sum = 0;\nfor (let i = 1; i <= 3; i++) {\n  sum += i;\n}\nconsole.log(sum);',
+        recur: 'function fact(n) {\n  if (n <= 1) return 1;\n  return n * fact(n - 1);\n}\nconst r = fact(3);\nconsole.log(r);',
+        async: "function a() {\n  console.log('a');\n}\nsetTimeout(a, 0);\nPromise.resolve(7).then(function b(v) {\n  console.log(v);\n});\nconsole.log('sync');"
+    };
+    var $ = function (id) { return document.getElementById(id); };
+    var steps = [], at = 0, timer = null, codeLines = [];
+
+    function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+    function drawCode() {
+        var ol = $('viz-lines');
+        ol.innerHTML = codeLines.map(function (l) { return '<li>' + (esc(l) || '&nbsp;') + '</li>'; }).join('');
+    }
+    function markLine(line) {
+        var items = $('viz-lines').children;
+        for (var i = 0; i < items.length; i++) items[i].className = i + 1 === line ? 'on' : '';
+        var on = $('viz-lines').querySelector('.on');
+        if (on && on.scrollIntoView) on.scrollIntoView({ block: 'nearest' });
+    }
+    function render() {
+        var s = steps[at];
+        if (!s) return;
+        markLine(s.line);
+        $('viz-count').textContent = (at + 1) + ' / ' + steps.length + ' · ' + (s.phase === 'sync' ? 'تنفيذ متزامن' : s.phase === 'microtask' ? 'ميكروتاسك' : s.phase === 'macrotask' ? 'ماكروتاسك' : 'خلص');
+        $('viz-note').textContent = s.note || '';
+        $('viz-stack').innerHTML = s.stack.length
+            ? s.stack.slice().reverse().map(function (f) { return '<li><b>' + esc(f.name) + '</b> <span>سطر ' + f.line + '</span></li>'; }).join('')
+            : '<li class="viz-empty">فاضي</li>';
+        $('viz-scopes').innerHTML = s.scopes.map(function (sc) {
+            var vars = sc.vars.length
+                ? sc.vars.map(function (v) { return '<li><code>' + esc(v.name) + '</code> <span class="viz-kind">' + esc(v.kind) + '</span> = <b>' + esc(v.value) + '</b></li>'; }).join('')
+                : '<li class="viz-empty">مفيش متغيّرات</li>';
+            return '<div class="viz-scope"><h3>' + esc(sc.name) + '</h3><ul>' + vars + '</ul></div>';
+        }).join('');
+        $('viz-queues').innerHTML =
+            '<div class="viz-q"><h3>microtask</h3>' + (s.micro.length ? '<ul>' + s.micro.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>' : '<p class="viz-empty">فاضي</p>') + '</div>' +
+            '<div class="viz-q"><h3>macrotask</h3>' + (s.macro.length ? '<ul>' + s.macro.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>' : '<p class="viz-empty">فاضي</p>') + '</div>';
+        $('viz-out').textContent = s.output.join('\n') || '(مفيش)';
+    }
+    function run() {
+        stopPlay();
+        var code = $('viz-code').value;
+        codeLines = code.split('\n');
+        drawCode();
+        var res = window.BurhanViz.runSteps(code);
+        steps = res.steps || [];
+        at = 0;
+        var err = $('viz-err');
+        if (res.error) { err.hidden = false; err.textContent = 'وقفت عند: ' + res.error; } else { err.hidden = true; err.textContent = ''; }
+        if (!steps.length) { $('viz-note').textContent = 'مفيش خطوات.'; return; }
+        render();
+    }
+    function stopPlay() { if (timer) { clearInterval(timer); timer = null; $('viz-play').textContent = 'تشغيل تلقائي'; } }
+    function play() {
+        if (timer) { stopPlay(); return; }
+        $('viz-play').textContent = 'وقّف';
+        timer = setInterval(function () { if (at < steps.length - 1) { at++; render(); } else stopPlay(); }, 700);
+    }
+    document.addEventListener('DOMContentLoaded', function () {
+        if (!window.BurhanViz) return;
+        $('viz-code').value = EX.loop;
+        $('viz-examples').addEventListener('click', function (e) {
+            var b = e.target.closest('button[data-ex]');
+            if (!b) return;
+            $('viz-code').value = EX[b.getAttribute('data-ex')];
+            run();
+        });
+        $('viz-run').addEventListener('click', run);
+        $('viz-next').addEventListener('click', function () { stopPlay(); if (at < steps.length - 1) { at++; render(); } });
+        $('viz-prev').addEventListener('click', function () { stopPlay(); if (at > 0) { at--; render(); } });
+        $('viz-play').addEventListener('click', play);
+        document.addEventListener('keydown', function (e) {
+            if (e.target && e.target.tagName === 'TEXTAREA') return;
+            if (e.key === 'ArrowLeft') { if (at < steps.length - 1) { at++; render(); } }
+            if (e.key === 'ArrowRight') { if (at > 0) { at--; render(); } }
+        });
+        run();
+    });
+})();
