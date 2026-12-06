@@ -58,8 +58,10 @@
         $('viz-play').textContent = 'وقّف';
         timer = setInterval(function () { if (at < steps.length - 1) { at++; render(); } else stopPlay(); }, 700);
     }
-    document.addEventListener('DOMContentLoaded', function () {
-        if (!window.BurhanViz) return;
+    function init() {
+        if (!window.BurhanViz || !document.getElementById('viz-code')) return false;
+        if (window.__vizInit) return true;
+        window.__vizInit = true;
         $('viz-code').value = EX.loop;
         $('viz-examples').addEventListener('click', function (e) {
             var b = e.target.closest('button[data-ex]');
@@ -77,5 +79,12 @@
             if (e.key === 'ArrowRight') { if (at > 0) { at--; render(); } }
         });
         run();
-    });
+        return true;
+    }
+    if (!init()) {
+        document.addEventListener('DOMContentLoaded', init);
+        window.addEventListener('load', init);
+        var tries = 0;
+        var t = setInterval(function () { if (init() || ++tries > 40) clearInterval(t); }, 150);
+    }
 })();
