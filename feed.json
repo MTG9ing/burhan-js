@@ -6,6 +6,27 @@
  "language": "ar",
  "items": [
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/object-entries-array/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/object-entries-array/",
+   "title": "Object.entries على مصفوفة بترجّع فهارس نصية",
+   "summary": "`Object.entries` على مصفوفة بترجّع أزواج `[فهرس, قيمة]`، والفهرس نص مش رقم. و`Object.fromEntries` بترجّعها كائن.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/array-from-length/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/array-from-length/",
+   "title": "new Array(3) فيها فراغات مش عناصر",
+   "summary": "`new Array(3)` بتعمل مصفوفة بطول 3 فيها فراغات، و`map` عليها مش بتشتغل. `Array.from({ length: 3 }, fn)` بتبني عناصر حقيقية.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/at-negative-index/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/at-negative-index/",
+   "title": "الفهرس السالب مش موجود",
+   "summary": "`arr[-1]` بترجّع `undefined`، و`arr.at(-1)` بترجّع آخر عنصر. و`at` بتشتغل على النصوص كمان.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/sort-boolean-comparator/",
    "url": "https://mtg9ing.github.io/burhan-js/js/sort-boolean-comparator/",
    "title": "مقارن sort لازم يرجّع رقم",
@@ -262,27 +283,6 @@
    "url": "https://mtg9ing.github.io/burhan-js/js/string-emoji/",
    "title": "length بيعدّ وحدات مش حروف",
    "summary": "`length` بتعدّ وحدات UTF-16، والإيموجي بيتاخد وحدتين. `[...s]` بتعدّ الحروف المركّبة صح.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/try-catch-async/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/try-catch-async/",
-   "title": "try/catch مبتلمسش وعد مش مستني عليه",
-   "summary": "`try/catch` بتمسك الأخطاء اللي بتحصل في نفس اللحظة. وعد فاشل مش مستني عليه بيفلت منها ويروح لمستمع الرفض.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/json-bigint/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/json-bigint/",
-   "title": "JSON.stringify بترمي مع BigInt",
-   "summary": "`JSON.stringify` مبتعرفش `BigInt` وبتطلع خطأ، والتاريخ بيتحوّل لنص. الحل: حوّل القيم بنفسك قبل التحويل.",
-   "date_modified": "2026-12-06T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/map-parseint/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/map-parseint/",
-   "title": "map(parseInt) بتقرا الفهرس كأساس",
-   "summary": "`map` بتبعت للدالة تلات وسايط: العنصر والفهرس والمصفوفة. `parseInt` بتاخد الوسيط التاني كأساس، فبتحسب بأساس الفهرس.",
    "date_modified": "2026-12-06T00:00:00Z"
   }
  ]

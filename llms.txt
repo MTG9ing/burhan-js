@@ -1,1 +1,34 @@
-# برهان — دروس javascript بالعربي مع براهين متشغّلة ومصادر: https://mtg9ing.github.io/burhan-js/
+# برهان (Burhan)
+
+> موقع عربي لتعلّم JavaScript من الصفر. كل مثال فيه بيتشغّل قدامك في الصفحة، والناتج منسوخ من تشغيل حقيقي على Node مثبّت الإصدار — مش مكتوب بإيد. مجاني، من غير حساب، ومن غير إعلانات.
+
+- اللغة: عربي (مصري) باتجاه RTL، والمصطلحات التقنية بالإنجليزي زي ما هي.
+- المحتوى: 114 درس في مسار JavaScript، و4 صفحات مقارنة (map مقابل forEach، Promise.all مقابل allSettled، let/var/const، JavaScript مقابل TypeScript)، و213 صفحة مرجعية لدوال اللغة، و46 صفحة شرح أخطاء، ومعجم، ومسابقة، ومقابلة تقنية.
+- بنية الدرس: قضية، مثال، برهان متشغّل، تمرين.
+- المؤلف: محمد طلعت غازي (https://github.com/MTG9ing).
+- الاستخدام: اقرأ وانقل مع ذكر المصدر ورابط الصفحة. الكود أمثلة تعليمية.
+
+## المسارات
+
+- [JavaScript](https://mtg9ing.github.io/burhan-js/js/): المسار الكامل، من القيم والأنواع لحد الـevent loop والـgenerators.
+- [المرجع](https://mtg9ing.github.io/burhan-js/js/reference/): 213 صفحة لكل دالة: التوقيع، الفهم الغلط الشائع، برهان متشغّل، ورابط MDN.
+- [شرح الأخطاء](https://mtg9ing.github.io/burhan-js/explain-error/): 46 خطأ شائع في JavaScript: معناه، ليه بيحصل، وإزاي تصلّحه.
+- [فهرس الدوال](https://mtg9ing.github.io/burhan-js/js/methods/): كل الدوال في صفحة واحدة.
+- [الملعب](https://mtg9ing.github.io/burhan-js/playground/): شغّل كود JavaScript في المتصفح من غير إعداد.
+- [الاختبار](https://mtg9ing.github.io/burhan-js/quiz/) و[المقابلة](https://mtg9ing.github.io/burhan-js/interview/): أسئلة بتفسير لكل اختيار.
+- [المعجم](https://mtg9ing.github.io/burhan-js/glossary/): مصطلحات JavaScript بالعربي والإنجليزي.
+- [الحكاية](https://mtg9ing.github.io/burhan-js/story/): تاريخ JavaScript بخط زمني ومصادر.
+- [المحرّك](https://mtg9ing.github.io/burhan-js/engine/): إزاي المحرّك بينفّذ الكود، بأنيميشن.
+- [المشاريع](https://mtg9ing.github.io/burhan-js/projects/): مشاريع صغيرة تتدرّب عليها.
+- [عن الموقع](https://mtg9ing.github.io/burhan-js/about/) و[المؤلف](https://mtg9ing.github.io/burhan-js/founder/).
+
+## للقراءة الآلية
+
+- [sitemap.xml](https://mtg9ing.github.io/burhan-js/sitemap.xml): كل الصفحات.
+- [atom.xml](https://mtg9ing.github.io/burhan-js/atom.xml) و[feed.json](https://mtg9ing.github.io/burhan-js/feed.json): الدروس الجديدة.
+- [API](https://burhan-api.mtg9ing.workers.dev): دروس وبحث ومعجم كـJSON.
+
+## ملاحظات
+
+- المحتوى عربي؛ أسماء الدوال والوسوم بالإنجليزي، وده مقصود.
+- الصفحات HTML ثابتة، من غير حساب ومن غير JavaScript مطلوب للقراءة.

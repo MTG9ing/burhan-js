@@ -8,6 +8,27 @@
   <updated>2026-12-06T00:00:00Z</updated>
   <author><name>برهان</name></author>
   <entry>
+    <title>Object.entries على مصفوفة بترجّع فهارس نصية</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/object-entries-array/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/object-entries-array/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`Object.entries` على مصفوفة بترجّع أزواج `[فهرس, قيمة]`، والفهرس نص مش رقم. و`Object.fromEntries` بترجّعها كائن.</summary>
+  </entry>
+  <entry>
+    <title>new Array(3) فيها فراغات مش عناصر</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/array-from-length/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/array-from-length/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`new Array(3)` بتعمل مصفوفة بطول 3 فيها فراغات، و`map` عليها مش بتشتغل. `Array.from({ length: 3 }, fn)` بتبني عناصر حقيقية.</summary>
+  </entry>
+  <entry>
+    <title>الفهرس السالب مش موجود</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/at-negative-index/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/at-negative-index/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`arr[-1]` بترجّع `undefined`، و`arr.at(-1)` بترجّع آخر عنصر. و`at` بتشتغل على النصوص كمان.</summary>
+  </entry>
+  <entry>
     <title>مقارن sort لازم يرجّع رقم</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/sort-boolean-comparator/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/sort-boolean-comparator/</id>
@@ -265,26 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/string-emoji/</id>
     <updated>2026-12-06T00:00:00Z</updated>
     <summary>`length` بتعدّ وحدات UTF-16، والإيموجي بيتاخد وحدتين. `[...s]` بتعدّ الحروف المركّبة صح.</summary>
-  </entry>
-  <entry>
-    <title>try/catch مبتلمسش وعد مش مستني عليه</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/try-catch-async/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/try-catch-async/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`try/catch` بتمسك الأخطاء اللي بتحصل في نفس اللحظة. وعد فاشل مش مستني عليه بيفلت منها ويروح لمستمع الرفض.</summary>
-  </entry>
-  <entry>
-    <title>JSON.stringify بترمي مع BigInt</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/json-bigint/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/json-bigint/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`JSON.stringify` مبتعرفش `BigInt` وبتطلع خطأ، والتاريخ بيتحوّل لنص. الحل: حوّل القيم بنفسك قبل التحويل.</summary>
-  </entry>
-  <entry>
-    <title>map(parseInt) بتقرا الفهرس كأساس</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/map-parseint/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/map-parseint/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`map` بتبعت للدالة تلات وسايط: العنصر والفهرس والمصفوفة. `parseInt` بتاخد الوسيط التاني كأساس، فبتحسب بأساس الفهرس.</summary>
   </entry>
 </feed>

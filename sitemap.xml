@@ -59,12 +59,14 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/accessors/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/array-fill-reference/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/array-from-length/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/array-includes-nan/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/array-methods/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/arrays/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/async-in-loop/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/async-patterns/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/async/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/at-negative-index/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/classes/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/</loc><lastmod>2026-12-06</lastmod></url>
@@ -136,6 +138,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/number-isfinite-coerce/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/number-parse/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/numbers/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/object-entries-array/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/object-spread-order/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/objects/</loc><lastmod>2026-12-06</lastmod></url>
