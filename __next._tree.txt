@@ -1,4 +1,4 @@
 :HL["/burhan-js/_next/static/chunks/2jv_cbuh9ofbv.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"sRd2zDGM-rhSNlf9sWEdJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"sQf1ChqlRCGxiPLHGEpL7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
