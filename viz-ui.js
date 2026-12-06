@@ -8,6 +8,13 @@
     var steps = [], at = 0, timer = null, codeLines = [];
 
     function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+    function mix(s) {
+        var t = String(s);
+        if (!/[\u0600-\u06FF]/.test(t)) return '<bdi dir="ltr">' + esc(t) + '</bdi>';
+        return t.split(/([A-Za-z0-9_$][A-Za-z0-9_$.:()\[\]{}+=<>!%'"\/\-]*(?: [A-Za-z0-9_$][A-Za-z0-9_$.:()\[\]{}+=<>!%'"\/\-]*)*)/).map(function (part, i) {
+            return i % 2 ? '<bdi dir="ltr">' + esc(part) + '</bdi>' : esc(part);
+        }).join('');
+    }
 
     function drawCode() {
         var ol = $('viz-lines');
@@ -24,19 +31,19 @@
         if (!s) return;
         markLine(s.line);
         $('viz-count').textContent = (at + 1) + ' / ' + steps.length + ' · ' + (s.phase === 'sync' ? 'تنفيذ متزامن' : s.phase === 'microtask' ? 'ميكروتاسك' : s.phase === 'macrotask' ? 'ماكروتاسك' : 'خلص');
-        $('viz-note').textContent = s.note || '';
+        $('viz-note').innerHTML = mix(s.note || '');
         $('viz-stack').innerHTML = s.stack.length
-            ? s.stack.slice().reverse().map(function (f) { return '<li><b>' + esc(f.name) + '</b> <span>سطر ' + f.line + '</span></li>'; }).join('')
+            ? s.stack.slice().reverse().map(function (f) { return '<li><bdi dir="ltr">' + esc(f.name) + '</bdi> <span>سطر ' + f.line + '</span></li>'; }).join('')
             : '<li class="viz-empty">فاضي</li>';
         $('viz-scopes').innerHTML = s.scopes.map(function (sc) {
             var vars = sc.vars.length
-                ? sc.vars.map(function (v) { return '<li><code>' + esc(v.name) + '</code> <span class="viz-kind">' + esc(v.kind) + '</span> = <b>' + esc(v.value) + '</b></li>'; }).join('')
+                ? sc.vars.map(function (v) { return '<li><bdi dir="ltr">' + esc(v.name) + '</bdi> <span class="viz-kind">' + esc(v.kind) + '</span> = <bdi dir="ltr"><b>' + esc(v.value) + '</b></bdi></li>'; }).join('')
                 : '<li class="viz-empty">مفيش متغيّرات</li>';
-            return '<div class="viz-scope"><h3>' + esc(sc.name) + '</h3><ul>' + vars + '</ul></div>';
+            return '<div class="viz-scope"><h3>' + mix(sc.name) + '</h3><ul>' + vars + '</ul></div>';
         }).join('');
         $('viz-queues').innerHTML =
-            '<div class="viz-q"><h3>microtask</h3>' + (s.micro.length ? '<ul>' + s.micro.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>' : '<p class="viz-empty">فاضي</p>') + '</div>' +
-            '<div class="viz-q"><h3>macrotask</h3>' + (s.macro.length ? '<ul>' + s.macro.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul>' : '<p class="viz-empty">فاضي</p>') + '</div>';
+            '<div class="viz-q"><h3>ميكروتاسك <bdi dir="ltr">microtask</bdi></h3>' + (s.micro.length ? '<ul>' + s.micro.map(function (m) { return '<li><bdi dir="ltr">' + esc(m) + '</bdi></li>'; }).join('') + '</ul>' : '<p class="viz-empty">فاضي</p>') + '</div>' +
+            '<div class="viz-q"><h3>ماكروتاسك <bdi dir="ltr">macrotask</bdi></h3>' + (s.macro.length ? '<ul>' + s.macro.map(function (m) { return '<li><bdi dir="ltr">' + esc(m) + '</bdi></li>'; }).join('') + '</ul>' : '<p class="viz-empty">فاضي</p>') + '</div>';
         $('viz-out').textContent = s.output.join('\n') || '(مفيش)';
     }
     function run() {

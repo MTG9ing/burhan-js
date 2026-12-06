@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>متتبع تنفيذ الكود خطوة بخطوة | برهان</title>
 <meta name="description" content="الصق أي كود وشوفه بيتنفّذ خطوة بخطوة: السطر الحالي، الـcall stack، الـscope chain، قيم المتغيّرات، وطوابير الميكروتاسك والماكروتاسك. كله في المتصفح من غير سيرفر." />
+<link rel="icon" href="/burhan-js/favicon.ico" />
 <link rel="canonical" href="https://mtg9ing.github.io/burhan-js/viz/" />
 <meta property="og:title" content="متتبع تنفيذ الكود خطوة بخطوة | برهان" />
 <meta property="og:type" content="article" />
@@ -42,6 +43,7 @@ h1{font-size:30px;line-height:1.35;margin:0 0 10px}
 .viz-queues{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .viz-out{margin:0;direction:ltr;text-align:left;font-size:13px;line-height:1.8;white-space:pre-wrap;min-height:24px}
 .viz-empty{opacity:.45;font-size:13px;margin:0}
+bdi{unicode-bidi:isolate}
 .viz-note{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:var(--hi);font-size:14px;line-height:1.8}
 </style>
 <script type="application/ld+json" data-burhan-seo="1">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mtg9ing.github.io/burhan-js/#org","name":"برهان","alternateName":"Burhan","url":"https://mtg9ing.github.io/burhan-js/","description":"موقع عربي لتعلّم JavaScript من الصفر، كل مثال فيه بيتشغّل والناتج مكتوب من التشغيل نفسه.","founder":{"@id":"https://mtg9ing.github.io/burhan-js/#person"},"sameAs":["https://github.com/MTG9ing/burhan-js"]},{"@type":"Person","@id":"https://mtg9ing.github.io/burhan-js/#person","name":"محمد طلعت غازي","alternateName":"Mohammed Talaat Ghazy","url":"https://github.com/MTG9ing","sameAs":["https://github.com/MTG9ing"]},{"@type":"WebSite","@id":"https://mtg9ing.github.io/burhan-js/#website","name":"برهان","alternateName":"Burhan","url":"https://mtg9ing.github.io/burhan-js/","inLanguage":"ar","publisher":{"@id":"https://mtg9ing.github.io/burhan-js/#org"},"author":{"@id":"https://mtg9ing.github.io/burhan-js/#person"}},{"@type":"WebPage","@id":"https://mtg9ing.github.io/burhan-js/viz/#webpage","url":"https://mtg9ing.github.io/burhan-js/viz/","name":"متتبع تنفيذ الكود خطوة بخطوة | برهان","description":"الصق أي كود وشوفه بيتنفّذ خطوة بخطوة: السطر الحالي، الـcall stack، الـscope chain، قيم المتغيّرات، وطوابير الميكروتاسك والماكروتاسك. كله في المتصفح من غير سيرفر.","inLanguage":"ar","isPartOf":{"@id":"https://mtg9ing.github.io/burhan-js/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://mtg9ing.github.io/burhan-js/og/home.png"}},{"@type":"BreadcrumbList","@id":"https://mtg9ing.github.io/burhan-js/viz/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"برهان","item":"https://mtg9ing.github.io/burhan-js/"},{"@type":"ListItem","position":2,"name":"متتبع تنفيذ الكود","item":"https://mtg9ing.github.io/burhan-js/viz/"}]}]}</script></head>
@@ -49,7 +51,7 @@ h1{font-size:30px;line-height:1.35;margin:0 0 10px}
 <div class="viz-wrap">
   <p class="viz-kicker">أداة</p>
   <h1>متتبع تنفيذ الكود</h1>
-  <p class="viz-lede">الصق كود، واضغط تشغيل، وامشي خطوة خطوة: السطر اللي بيتنفّذ، الـcall stack، الـscope chain، وقيم المتغيّرات، وطوابير الـmicrotask والـmacrotask. التنفيذ كله في المتصفح، مفيش سيرفر.</p>
+  <p class="viz-lede">الصق كود، واضغط تشغيل، وامشي خطوة خطوة: السطر اللي بيتنفّذ، الـcall stack، الـscope chain، وقيم المتغيّرات، وطوابير <bdi dir="ltr">microtask</bdi> و<bdi dir="ltr">macrotask</bdi>. التنفيذ كله في المتصفح، مفيش سيرفر.</p>
   <div class="viz-examples" id="viz-examples">
     <button type="button" data-ex="loop">حلقة بتجمع</button>
     <button type="button" data-ex="recur">دالة بتنده نفسها</button>
@@ -70,10 +72,10 @@ h1{font-size:30px;line-height:1.35;margin:0 0 10px}
       <ol id="viz-lines" class="viz-lines"></ol>
     </div>
     <div class="viz-side">
-      <div class="viz-panel"><h2>الـcall stack</h2><ol id="viz-stack" class="viz-stack"></ol></div>
-      <div class="viz-panel"><h2>الـscope chain</h2><div id="viz-scopes" class="viz-scopes"></div></div>
+      <div class="viz-panel"><h2>مكدّس الاستدعاء <bdi dir="ltr">call stack</bdi></h2><ol id="viz-stack" class="viz-stack"></ol></div>
+      <div class="viz-panel"><h2>سلسلة النطاقات <bdi dir="ltr">scope chain</bdi></h2><div id="viz-scopes" class="viz-scopes"></div></div>
       <div class="viz-panel"><h2>الطوابير</h2><div id="viz-queues" class="viz-queues"></div></div>
-      <div class="viz-panel"><h2>الـconsole</h2><pre id="viz-out" class="viz-out"></pre></div>
+      <div class="viz-panel"><h2>المخرجات <bdi dir="ltr">console</bdi></h2><pre id="viz-out" class="viz-out"></pre></div>
     </div>
   </div>
   <p id="viz-note" class="viz-note"></p>
