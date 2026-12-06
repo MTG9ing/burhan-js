@@ -3,6 +3,22 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/about/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/engine/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/assignment-to-constant/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/bigint-too-big/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/cannot-mix-bigint/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/circular-json/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/invalid-array-length/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/invalid-regexp-group/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/invalid-time-value/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/maximum-call-stack/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/not-a-function/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/not-extensible/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/not-iterable/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/read-property-of-null/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/read-property-of-undefined/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/tdz-access/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/errors/uri-malformed/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/abort-error/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/explain-error/await-outside-async/</loc><lastmod>2026-12-06</lastmod></url>
