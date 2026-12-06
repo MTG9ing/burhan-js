@@ -8,6 +8,160 @@
   <updated>2026-12-06T00:00:00Z</updated>
   <author><name>برهان</name></author>
   <entry>
+    <title>الرفع بيشمل التعريفات مش القيم</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/function-hoisting/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/function-hoisting/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>تعريفات `function` و`var` بتترفع لفوق النطاق، لكن القيم والـ`let` و`const` لأ. الرفع بيحرّك الإعلان، مش التخصيص.</summary>
+  </entry>
+  <entry>
+    <title>this بيتحدد وقت النداء</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/this-in-methods/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/this-in-methods/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`this` جوه method بتشاور على الـobject اللي اتنادت منه. لو فصلت الدالة عن الـobject، `this` بتضيع.</summary>
+  </entry>
+  <entry>
+    <title>rest بتجمع الباقي في مصفوفة حقيقية</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/rest-params-basic/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/rest-params-basic/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`...nums` بتجمع الوسائط الزيادة في مصفوفة، والفرق المهم إنها مصفوفة حقيقية فيها `map` و`reduce`، مش object زي `arguments`.</summary>
+  </entry>
+  <entry>
+    <title>القيمة الافتراضية بتشتغل مع undefined بس</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/default-params-basic/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/default-params-basic/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>القيمة الافتراضية بتتفعّل لما الوسيط يبقى `undefined`، مش لما يكون `null` أو `0` أو `''`. والوسيط اللي قبلها ممكن يشارك في حسابها.</summary>
+  </entry>
+  <entry>
+    <title>السهم بياخد this من مكان كتابته</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/arrow-functions/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/arrow-functions/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>الدالة السهمية مبتملكش `this` خاص بيها، وبتاخده من النطاق اللي اتكتبت فيه. وده اللي بيخليها مناسبة للـcallbacks، وغير مناسبة كـmethod.</summary>
+  </entry>
+  <entry>
+    <title>declaration بتترفع، expression لأ</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/function-declaration-vs-expression/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/function-declaration-vs-expression/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>تعريف `function name() {}` بيتشال لفوق فيبقى متاح قبل سطره. التعبير `const f = function () {}` بيتنفذ في مكانه، فمبيتحطش قبلها.</summary>
+  </entry>
+  <entry>
+    <title>break بيخرج و continue بيتخطى</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/break-continue/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/break-continue/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`break` بيوقف اللفة كلها، و`continue` بيتخطى اللفة الحالية ويكمّل. والاتنين بيشتغلوا على أقرب لوب بس، إلا لو استخدمت label.</summary>
+  </entry>
+  <entry>
+    <title>while و do...while</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/while-loop/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/while-loop/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`while` بتفحص قبل ما تنفّذ، و`do...while` بتنفّذ مرة على الأقل بعدين تفحص. الفرق بيبان لما الشرط كاذب من الأول.</summary>
+  </entry>
+  <entry>
+    <title>for...of بتلف على القيم</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/for-of/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/for-of/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`for...of` بتقرا القيم من أي حاجة قابلة للتكرار: array ونص وMap وSet وأي إيتريتور. وهي مش بتشتغل على object عادي.</summary>
+  </entry>
+  <entry>
+    <title>for لما تعرف عدد اللفات</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/for-loop/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/for-loop/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`for (بداية; شرط; خطوة)` بتلف لحد ما الشرط يبقى كاذب. العداد معرّف بـ`let` جوه الـfor عشان ميسرّبش.</summary>
+  </entry>
+  <entry>
+    <title>if و else if بيقروا من فوق لتحت</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/if-else-chain/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/if-else-chain/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>أول شرط صحيح بيتنفذ، والباقي بيتخطى. ترتيب الشروط هو المنطق، مش تفصيلة.</summary>
+  </entry>
+  <entry>
+    <title>?: للتعبير البسيط بس</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/ternary-basic/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/ternary-basic/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`condition ? a : b` بترجّع واحدة من قيمتين. مناسبة للتعبير القصير، ومتسللة بتبقى صعبة القراءة.</summary>
+  </entry>
+  <entry>
+    <title>??= و</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/logical-assignment-operators/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/logical-assignment-operators/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`a ??= b` بتسند لو `a` كانت `null` أو `undefined`. `a ||= b` بتسند لو `a` كاذبة. `a &amp;&amp;= b` بتسند لو `a` صحيحة.</summary>
+  </entry>
+  <entry>
+    <title>?.() بتنادي بس لو الدالة موجودة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/optional-chaining-call/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/optional-chaining-call/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`obj.fn?.()` بتنادي `fn` لو كانت دالة، وبترجّع `undefined` لو مش موجودة. لكن لو الخاصية موجودة ومش دالة، بترمي `TypeError`.</summary>
+  </entry>
+  <entry>
+    <title>?. بتوقف عند null بدل ما ترمي</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/optional-chaining-basic/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/optional-chaining-basic/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`obj.a?.b` بترجّع `undefined` لو `obj.a` كانت `null` أو `undefined`، وبتكمّل عادي لو موجودة. الوصول من غير `?.` بيرمي `TypeError`.</summary>
+  </entry>
+  <entry>
+    <title>&amp;&amp; و</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/logical-returns-operand/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/logical-returns-operand/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`a || b` بترجّع `a` لو كانت صحيحة، وإلا `b`. و`a &amp;&amp; b` بترجّع `a` لو كانت كاذبة، وإلا `b`. النتيجة قيمة من الطرفين مش `true`/`false`.</summary>
+  </entry>
+  <entry>
+    <title>** أُسّ، ومينفعش تبدأ بأحادي سالب</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/exponent-operator/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/exponent-operator/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`**` بترفع لقوة، وبتتجمّع من اليمين للشمال. وكتابة `-2 ** 2` خطأ نحوي لأن الأحادي السالب مبيمشيش قبلها.</summary>
+  </entry>
+  <entry>
+    <title>% بترجّع الباقي مش النسبة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/modulo-remainder/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/modulo-remainder/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`%` هي باقي القسمة، وإشارتها بتتبع المقسوم (الشمال) مش المقسوم عليه. `-7 % 3` بتساوي `-1`.</summary>
+  </entry>
+  <entry>
+    <title>الـobject بيتقارن بمرجعه مش بمحتواه</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/reference-equality/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/reference-equality/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>كائنين بنفس المحتوى مش متساويين. المقارنة بتقع على المرجع في الذاكرة، إلا لو كانوا نفس الـobject.</summary>
+  </entry>
+  <entry>
+    <title>ثماني قيم بس كاذبة</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/falsy-eight/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/falsy-eight/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>القيم الكاذبة ثمانية: false و0 و-0 و0n و'' وnull وundefined وNaN. كل ما سواها صحيح، حتى النص `'0'` والمصفوفة الفاضية.</summary>
+  </entry>
+  <entry>
+    <title>null == undefined بس</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/null-undefined-loose/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/null-undefined-loose/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`null` و`undefined` بيساووا بعض بـ`==` وبس. مع أي قيمة تانية، `null ==` بترجّع `false`.</summary>
+  </entry>
+  <entry>
+    <title>=== بيقارن النوع، == بيحوّل</title>
+    <link href="https://mtg9ing.github.io/burhan-js/js/strict-vs-loose/"/>
+    <id>https://mtg9ing.github.io/burhan-js/js/strict-vs-loose/</id>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>`===` بتقارن النوع والقيمة مع بعض. `==` بتحوّل الطرفين الأول، والتحويل هو مصدر معظم المفاجآت.</summary>
+  </entry>
+  <entry>
     <title>كل قيمة بتبقى true إلا الثمانية الكاذبة</title>
     <link href="https://mtg9ing.github.io/burhan-js/js/boolean-conversion/"/>
     <id>https://mtg9ing.github.io/burhan-js/js/boolean-conversion/</id>
@@ -132,159 +286,5 @@
     <id>https://mtg9ing.github.io/burhan-js/js/flat-depth/</id>
     <updated>2026-12-06T00:00:00Z</updated>
     <summary>`flat()` من غير رقم بتفك مستوى واحد بس. ولازم `flat(Infinity)` لو عايز تفك كل المستويات. و`flatMap` بتفك مستوى واحد بعد الـmap.</summary>
-  </entry>
-  <entry>
-    <title>every على مصفوفة فاضية بترجّع true</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/every-empty-true/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/every-empty-true/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`every` على مصفوفة فاضية بترجّع `true`، و`some` بترجّع `false`. مفيش عنصر يفشل الشرط، فالحكم بيمشي في صالح الشرط.</summary>
-  </entry>
-  <entry>
-    <title>مقارنة النصوص بالكود مش بالطول</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/string-compare/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/string-compare/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>النصين بيتقارنوا حرف حرف بكود الحرف، فـ`'10' &lt; '9'` بترجّع `true`. والأحرف الكبيرة بتيجي قبل الصغيرة.</summary>
-  </entry>
-  <entry>
-    <title>split على نص فاضي بترجّع عنصر واحد</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/string-split-empty/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/string-split-empty/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`''.split(',')` بترجّع مصفوفة فيها نص فاضي واحد، مش مصفوفة فاضية. وطولها `1`، فأي فحص على الطول هيتصرف غلط.</summary>
-  </entry>
-  <entry>
-    <title>includes بتلاقي NaN و indexOf لأ</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/array-includes-nan/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/array-includes-nan/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`includes` بتلاقي `NaN` جوه المصفوفة، و`indexOf` بترجّع `-1`. والاتنين بيقارنوا الكائنات بالمرجع مش بالشكل.</summary>
-  </entry>
-  <entry>
-    <title>?? مش زي</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/nullish-vs-or/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/nullish-vs-or/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`||` بترجّع البديل مع أي قيمة بتعتبرها فاضية زي `0` و`''` و`NaN`، و`??` بترجّعه مع `null` و`undefined` بس.</summary>
-  </entry>
-  <entry>
-    <title>الشهر في Date بيبدأ من صفر</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/date-month-zero/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/date-month-zero/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>الشهر في `Date` بيبدأ من `0`، فـ`new Date(2026, 0, 1)` هو أول يناير. وشهر `12` بينقل التاريخ للسنة اللي بعدها بدل ما يرمي خطأ.</summary>
-  </entry>
-  <entry>
-    <title>sort بتحط undefined في الآخر</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/sort-undefined-last/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/sort-undefined-last/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`sort` بتحط `undefined` في آخر المصفوفة دايمًا، و`NaN` بتتعامل معاها كأنها صفر في المقارنة. الترتيب رقمي مش مضمون غير بمقارن.</summary>
-  </entry>
-  <entry>
-    <title>reduce على الفاضي من غير مبدئي بترمي</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/reduce-empty-throws/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/reduce-empty-throws/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`reduce` على مصفوفة فاضية من غير قيمة ابتدائية بترمي `TypeError`، لأنها ملقيتش أول عنصر تبدأ بيه.</summary>
-  </entry>
-  <entry>
-    <title>أرقام فوق 2^53 - 1 بتفقد دقة</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/max-safe-integer/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/max-safe-integer/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>أكبر عدد صحيح آمن في JS هو `Number.MAX_SAFE_INTEGER` (`9007199254740991`). فوق كده، رقمين مختلفين ممكن يبقوا نفس القيمة.</summary>
-  </entry>
-  <entry>
-    <title>الأقواس بتقطع سلسلة ?.</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/optional-chain-paren/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/optional-chain-paren/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`user?.profile.name` بترجّع `undefined` لو `user` فاضي، لكن `(user?.profile).name` بترمي `TypeError` لأن الأقواس قفلت الحماية.</summary>
-  </entry>
-  <entry>
-    <title>الحذف بـsplice جوّه لوب بيفوّت اللي بعده</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/splice-loop-skip/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/splice-loop-skip/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>لما بتحذف عنصر بـ`splice` وانت بتلف لفوق، اللي بعده بياخد مكانه والعدّاد بيعدّيه. اللف من الآخر لتحت أو `filter` بيمنعوها.</summary>
-  </entry>
-  <entry>
-    <title>switch بتقارن بـ===</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/switch-strict/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/switch-strict/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`switch` بتقارن بـ`===` مش بـ`==`، فـ`1` مش هتطابق `'1'`. ولو النوع جاي من input أو JSON، الحالة هتقع في `default`.</summary>
-  </entry>
-  <entry>
-    <title>Map بمفاتيح كائنات بتقارن بالمرجع</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/map-object-key/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/map-object-key/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`Map` و`Set` بيقارنوا مفاتيح الكائنات بالمرجع مش بالشكل، فكائنين فيهم نفس البيانات بيبقوا مفتاحين مختلفين.</summary>
-  </entry>
-  <entry>
-    <title>نص التاريخ بيتقرا بتوقيتين مختلفين</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/date-string-zones/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/date-string-zones/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>نص التاريخ اللي فيه يوم بس بيتقرا كـUTC، ونص فيه وقت من غير `Z` بيتقرا بتوقيت الجهاز. الاتنين ممكن يدّوك لحظتين مختلفتين.</summary>
-  </entry>
-  <entry>
-    <title>+ على المصفوفات بيلزق نصوص</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/plus-concat/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/plus-concat/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`+` على المصفوفات بيحوّلهم نصوص ويلزقهم، فـ`[1,2] + [3,4]` بتطلع `&quot;1,23,4&quot;`. والطرح والضرب بيحوّلوا لرقم دايمًا، وده اللي بيخلي الخطأ يعدّي.</summary>
-  </entry>
-  <entry>
-    <title>Math.round مع السالب: -1.5 بتبقى -1</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/math-round-negative/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/math-round-negative/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`Math.round` بتقرّب لأنصاف ناحية `+∞`، فالسالب بيمشي عكس اللي متوقعه: `-1.5` بتبقى `-1`، و`-0.4` بترجّع `-0`.</summary>
-  </entry>
-  <entry>
-    <title>toFixed بترجّع نص والتقريب مش اللي متوقعه</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/tofixed-string/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/tofixed-string/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`toFixed` بترجّع نص مش رقم، والتقريب بيشتغل على القيمة الثنائية الحقيقية، فـ`(1.005).toFixed(2)` بتطلع `&quot;1.00&quot;` مش `&quot;1.01&quot;`.</summary>
-  </entry>
-  <entry>
-    <title>JSON.stringify على كائن دائري بترمي خطأ</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/json-circular/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/json-circular/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>الكائن اللي بيشير لنفسه بيمنع `JSON.stringify` من إنها تخلص، فبترمي `TypeError`. ولو حميت التسلسل من أي مرجع متكرر، هتقطع نسخ مش دائرة.</summary>
-  </entry>
-  <entry>
-    <title>ترتيب Object.keys: الأرقام الأول</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/keys-order/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/keys-order/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>ترتيب مفاتيح الكائن مش ترتيب الإدخال. المفاتيح اللي شكلها رقم صحيح بتطلع الأول ومترتبة تصاعدي، والباقي بيطلع بترتيب الإدخال.</summary>
-  </entry>
-  <entry>
-    <title>for...in بتعدّي على المفاتيح الموروثة</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/for-in-inherited/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/for-in-inherited/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>`for...in` بتمشي على كل المفاتيح القابلة للعد، مش ملك الكائن بس. المفاتيح اللي جاية من الـprototype بتظهر معاها، و`Object.keys` بترجّع ملك الكائن بس.</summary>
-  </entry>
-  <entry>
-    <title>finally بتغلب return</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/try-finally-return/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/try-finally-return/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>الكود في `finally` بينفّذ في كل الحالات، ولو فيه `return` هو اللي بيرجع. والخطأ بيفضل ماشي لو الـ`finally` مفيش فيها `return`.</summary>
-  </entry>
-  <entry>
-    <title>new Boolean(false) بتنجح في الشرط</title>
-    <link href="https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/"/>
-    <id>https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/</id>
-    <updated>2026-12-06T00:00:00Z</updated>
-    <summary>أي كائن في شرط بيعتبر صحيح، حتى لو جواه `false`. `new Boolean(false)` كائن، وده اللي بيوقّع الناس.</summary>
   </entry>
 </feed>

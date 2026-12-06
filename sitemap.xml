@@ -63,6 +63,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/array-methods/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/array-sort-steps-23-1-3-30/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/arrays/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/arrow-functions/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/async-in-loop/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/async-patterns/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/async/</loc><lastmod>2026-12-06</lastmod></url>
@@ -70,6 +71,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/block-scope/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/boolean-conversion/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/break-continue/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/classes/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/const-not-frozen/</loc><lastmod>2026-12-06</lastmod></url>
@@ -77,6 +79,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/date-month-zero/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/date-string-zones/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/dates-intl/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/default-params-basic/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/default-rest-spread/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/destructuring/</loc><lastmod>2026-12-06</lastmod></url>
@@ -86,10 +89,16 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/event-loop/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/events/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/every-empty-true/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/exponent-operator/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/falsy-eight/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/fetch/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/flat-depth/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/float-money/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/for-in-inherited/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/for-loop/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/for-of/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/function-declaration-vs-expression/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/function-hoisting/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/functions/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/gem-abort/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/gem-asynciterator/</loc><lastmod>2026-12-06</lastmod></url>
@@ -120,6 +129,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/glossary/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/higher-order/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/how-code-runs/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/if-else-chain/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/immutability/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/iterators/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/json-bigint/</loc><lastmod>2026-12-06</lastmod></url>
@@ -127,6 +137,8 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/json/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/keys-order/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/let-const-var/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/logical-assignment-operators/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/logical-returns-operand/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/loop-closure/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/loops/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/loose-equal-7-2-14/</loc><lastmod>2026-12-06</lastmod></url>
@@ -138,7 +150,9 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/max-safe-integer/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/methods/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/modules/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/modulo-remainder/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/nan-check/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/null-undefined-loose/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/nullish-vs-or/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/number-conversion/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/number-isfinite-coerce/</loc><lastmod>2026-12-06</lastmod></url>
@@ -150,6 +164,8 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/objects/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/operators/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/optional-chain-paren/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/optional-chaining-basic/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/optional-chaining-call/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/parseint-radix/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/performance/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/playground/</loc><lastmod>2026-12-06</lastmod></url>
@@ -159,6 +175,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/recursion/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/redeclare-let-error/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/reduce-empty-throws/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/reference-equality/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/reference/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/reference/array-at/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/reference/array-concat/</loc><lastmod>2026-12-06</lastmod></url>
@@ -375,6 +392,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/reference/structured-clone/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/regex-lastindex/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/regex/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/rest-params-basic/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/scope-closures/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/seven-primitives/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/sort-boolean-comparator/</loc><lastmod>2026-12-06</lastmod></url>
@@ -391,6 +409,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/start/values/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/start/what/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/strict-mode/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/strict-vs-loose/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/string-compare/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/string-emoji/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/string-replace-first/</loc><lastmod>2026-12-06</lastmod></url>
@@ -399,7 +418,9 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/strings/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/switch-strict/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/template-literals/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/ternary-basic/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/testing/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/this-in-methods/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/this-lost/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/this/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/to-primitive-7-1-1/</loc><lastmod>2026-12-06</lastmod></url>
@@ -410,6 +431,7 @@
   <url><loc>https://mtg9ing.github.io/burhan-js/js/types/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/values/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/js/var-hoisting/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://mtg9ing.github.io/burhan-js/js/while-loop/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/let-var-const/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/map-vs-foreach/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://mtg9ing.github.io/burhan-js/playground/</loc><lastmod>2026-12-06</lastmod></url>
