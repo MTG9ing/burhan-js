@@ -772,7 +772,7 @@ function runSteps(src) {
     const globalEnv = { vars: new Map(), parent: null, label: 'global' };
     const it = new Interp(globalEnv);
     try {
-        it.rec(1, 'بداية التنفيذ: الكود كله بيتنفّذ على الـcall stack');
+        it.rec(1, 'بداية التنفيذ: الكود كله بيتنفّذ على مكدّس الاستدعاء (call stack)');
         it.execBlock(ast);
         /* event loop */
         let tick = 0;

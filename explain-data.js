@@ -1,7 +1,7 @@
 window.BURHAN_ERRORS = [
  {
   "slug": "maximum-call-stack",
-  "title": "تجاوز حجم الـstack: التكرار بلا شرط توقف",
+  "title": "تجاوز حجم المكدّس (stack): التكرار بلا شرط توقف",
   "cls": "RangeError",
   "out": "RangeError: Maximum call stack size exceeded",
   "line": "أي دالة بتستدعي نفسها بلا شرط توقف بترمي RangeError، والصفحة بتقف عند السطر اللي وقف عنده المحرك مش عند سبب المشكلة",
