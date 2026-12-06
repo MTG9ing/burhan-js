@@ -6,284 +6,284 @@
  "language": "ar",
  "items": [
   {
+   "id": "https://mtg9ing.github.io/burhan-js/js/sort-boolean-comparator/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/sort-boolean-comparator/",
+   "title": "مقارن sort لازم يرجّع رقم",
+   "summary": "المقارن في `sort` لازم يرجّع رقم سالب أو صفر أو موجب. لو رجّع `true`/`false`، بيتحوّلوا لـ`1` و`0`، والترتيب بيطلع غلط من غير أي خطأ.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/number-isfinite-coerce/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/number-isfinite-coerce/",
+   "title": "isFinite بتحوّل، Number.isFinite لأ",
+   "summary": "`isFinite('12')` بترجّع `true` لأنها بتحوّل النص لرقم، و`Number.isFinite('12')` بترجّع `false` لأنها بتقبل الأرقام بس.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
+   "id": "https://mtg9ing.github.io/burhan-js/js/math-min-empty/",
+   "url": "https://mtg9ing.github.io/burhan-js/js/math-min-empty/",
+   "title": "Math.min من غير أرقام بترجّع Infinity",
+   "summary": "`Math.min()` من غير وسائط بترجّع `Infinity`، و`Math.max()` بترجّع `-Infinity`. والـ`reduce` على مصفوفة فاضية من غير مبدئي بترمي `TypeError`.",
+   "date_modified": "2026-12-06T00:00:00Z"
+  },
+  {
    "id": "https://mtg9ing.github.io/burhan-js/js/flat-depth/",
    "url": "https://mtg9ing.github.io/burhan-js/js/flat-depth/",
    "title": "flat بتحتاج عمق، والافتراضي مستوى واحد",
    "summary": "`flat()` من غير رقم بتفك مستوى واحد بس. ولازم `flat(Infinity)` لو عايز تفك كل المستويات. و`flatMap` بتفك مستوى واحد بعد الـmap.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/every-empty-true/",
    "url": "https://mtg9ing.github.io/burhan-js/js/every-empty-true/",
    "title": "every على مصفوفة فاضية بترجّع true",
    "summary": "`every` على مصفوفة فاضية بترجّع `true`، و`some` بترجّع `false`. مفيش عنصر يفشل الشرط، فالحكم بيمشي في صالح الشرط.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/string-compare/",
    "url": "https://mtg9ing.github.io/burhan-js/js/string-compare/",
    "title": "مقارنة النصوص بالكود مش بالطول",
    "summary": "النصين بيتقارنوا حرف حرف بكود الحرف، فـ`'10' < '9'` بترجّع `true`. والأحرف الكبيرة بتيجي قبل الصغيرة.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/string-split-empty/",
    "url": "https://mtg9ing.github.io/burhan-js/js/string-split-empty/",
    "title": "split على نص فاضي بترجّع عنصر واحد",
    "summary": "`''.split(',')` بترجّع مصفوفة فيها نص فاضي واحد، مش مصفوفة فاضية. وطولها `1`، فأي فحص على الطول هيتصرف غلط.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/array-includes-nan/",
    "url": "https://mtg9ing.github.io/burhan-js/js/array-includes-nan/",
    "title": "includes بتلاقي NaN و indexOf لأ",
    "summary": "`includes` بتلاقي `NaN` جوه المصفوفة، و`indexOf` بترجّع `-1`. والاتنين بيقارنوا الكائنات بالمرجع مش بالشكل.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/nullish-vs-or/",
    "url": "https://mtg9ing.github.io/burhan-js/js/nullish-vs-or/",
    "title": "?? مش زي",
    "summary": "`||` بترجّع البديل مع أي قيمة بتعتبرها فاضية زي `0` و`''` و`NaN`، و`??` بترجّعه مع `null` و`undefined` بس.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/date-month-zero/",
    "url": "https://mtg9ing.github.io/burhan-js/js/date-month-zero/",
    "title": "الشهر في Date بيبدأ من صفر",
    "summary": "الشهر في `Date` بيبدأ من `0`، فـ`new Date(2026, 0, 1)` هو أول يناير. وشهر `12` بينقل التاريخ للسنة اللي بعدها بدل ما يرمي خطأ.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/sort-undefined-last/",
    "url": "https://mtg9ing.github.io/burhan-js/js/sort-undefined-last/",
    "title": "sort بتحط undefined في الآخر",
    "summary": "`sort` بتحط `undefined` في آخر المصفوفة دايمًا، و`NaN` بتتعامل معاها كأنها صفر في المقارنة. الترتيب رقمي مش مضمون غير بمقارن.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/reduce-empty-throws/",
    "url": "https://mtg9ing.github.io/burhan-js/js/reduce-empty-throws/",
    "title": "reduce على الفاضي من غير مبدئي بترمي",
    "summary": "`reduce` على مصفوفة فاضية من غير قيمة ابتدائية بترمي `TypeError`، لأنها ملقيتش أول عنصر تبدأ بيه.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/max-safe-integer/",
    "url": "https://mtg9ing.github.io/burhan-js/js/max-safe-integer/",
    "title": "أرقام فوق 2^53 - 1 بتفقد دقة",
    "summary": "أكبر عدد صحيح آمن في JS هو `Number.MAX_SAFE_INTEGER` (`9007199254740991`). فوق كده، رقمين مختلفين ممكن يبقوا نفس القيمة.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/optional-chain-paren/",
    "url": "https://mtg9ing.github.io/burhan-js/js/optional-chain-paren/",
    "title": "الأقواس بتقطع سلسلة ?.",
    "summary": "`user?.profile.name` بترجّع `undefined` لو `user` فاضي، لكن `(user?.profile).name` بترمي `TypeError` لأن الأقواس قفلت الحماية.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/splice-loop-skip/",
    "url": "https://mtg9ing.github.io/burhan-js/js/splice-loop-skip/",
    "title": "الحذف بـsplice جوّه لوب بيفوّت اللي بعده",
    "summary": "لما بتحذف عنصر بـ`splice` وانت بتلف لفوق، اللي بعده بياخد مكانه والعدّاد بيعدّيه. اللف من الآخر لتحت أو `filter` بيمنعوها.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/switch-strict/",
    "url": "https://mtg9ing.github.io/burhan-js/js/switch-strict/",
    "title": "switch بتقارن بـ===",
    "summary": "`switch` بتقارن بـ`===` مش بـ`==`، فـ`1` مش هتطابق `'1'`. ولو النوع جاي من input أو JSON، الحالة هتقع في `default`.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/map-object-key/",
    "url": "https://mtg9ing.github.io/burhan-js/js/map-object-key/",
    "title": "Map بمفاتيح كائنات بتقارن بالمرجع",
    "summary": "`Map` و`Set` بيقارنوا مفاتيح الكائنات بالمرجع مش بالشكل، فكائنين فيهم نفس البيانات بيبقوا مفتاحين مختلفين.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/date-string-zones/",
    "url": "https://mtg9ing.github.io/burhan-js/js/date-string-zones/",
    "title": "نص التاريخ بيتقرا بتوقيتين مختلفين",
    "summary": "نص التاريخ اللي فيه يوم بس بيتقرا كـUTC، ونص فيه وقت من غير `Z` بيتقرا بتوقيت الجهاز. الاتنين ممكن يدّوك لحظتين مختلفتين.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/plus-concat/",
    "url": "https://mtg9ing.github.io/burhan-js/js/plus-concat/",
    "title": "+ على المصفوفات بيلزق نصوص",
    "summary": "`+` على المصفوفات بيحوّلهم نصوص ويلزقهم، فـ`[1,2] + [3,4]` بتطلع `\"1,23,4\"`. والطرح والضرب بيحوّلوا لرقم دايمًا، وده اللي بيخلي الخطأ يعدّي.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/math-round-negative/",
    "url": "https://mtg9ing.github.io/burhan-js/js/math-round-negative/",
    "title": "Math.round مع السالب: -1.5 بتبقى -1",
    "summary": "`Math.round` بتقرّب لأنصاف ناحية `+∞`، فالسالب بيمشي عكس اللي متوقعه: `-1.5` بتبقى `-1`، و`-0.4` بترجّع `-0`.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/tofixed-string/",
    "url": "https://mtg9ing.github.io/burhan-js/js/tofixed-string/",
    "title": "toFixed بترجّع نص والتقريب مش اللي متوقعه",
    "summary": "`toFixed` بترجّع نص مش رقم، والتقريب بيشتغل على القيمة الثنائية الحقيقية، فـ`(1.005).toFixed(2)` بتطلع `\"1.00\"` مش `\"1.01\"`.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/json-circular/",
    "url": "https://mtg9ing.github.io/burhan-js/js/json-circular/",
    "title": "JSON.stringify على كائن دائري بترمي خطأ",
    "summary": "الكائن اللي بيشير لنفسه بيمنع `JSON.stringify` من إنها تخلص، فبترمي `TypeError`. ولو حميت التسلسل من أي مرجع متكرر، هتقطع نسخ مش دائرة.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/keys-order/",
    "url": "https://mtg9ing.github.io/burhan-js/js/keys-order/",
    "title": "ترتيب Object.keys: الأرقام الأول",
    "summary": "ترتيب مفاتيح الكائن مش ترتيب الإدخال. المفاتيح اللي شكلها رقم صحيح بتطلع الأول ومترتبة تصاعدي، والباقي بيطلع بترتيب الإدخال.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/for-in-inherited/",
    "url": "https://mtg9ing.github.io/burhan-js/js/for-in-inherited/",
    "title": "for...in بتعدّي على المفاتيح الموروثة",
    "summary": "`for...in` بتمشي على كل المفاتيح القابلة للعد، مش ملك الكائن بس. المفاتيح اللي جاية من الـprototype بتظهر معاها، و`Object.keys` بترجّع ملك الكائن بس.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/try-finally-return/",
    "url": "https://mtg9ing.github.io/burhan-js/js/try-finally-return/",
    "title": "finally بتغلب return",
    "summary": "الكود في `finally` بينفّذ في كل الحالات، ولو فيه `return` هو اللي بيرجع. والخطأ بيفضل ماشي لو الـ`finally` مفيش فيها `return`.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/",
    "url": "https://mtg9ing.github.io/burhan-js/js/boolean-object-truthy/",
    "title": "new Boolean(false) بتنجح في الشرط",
    "summary": "أي كائن في شرط بيعتبر صحيح، حتى لو جواه `false`. `new Boolean(false)` كائن، وده اللي بيوقّع الناس.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/",
    "url": "https://mtg9ing.github.io/burhan-js/js/object-freeze-shallow/",
    "title": "Object.freeze بتجمّد المستوى الأول بس",
    "summary": "`Object.freeze` بتمنع تعديل مفاتيح الكائن نفسه، لكن الكائنات اللي جوه بتفضل قابلة للتعديل. والكتابة على مجمّد بترمي خطأ في الوضع الصارم.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/",
    "url": "https://mtg9ing.github.io/burhan-js/js/delete-vs-undefined/",
    "title": "delete بتشيل المفتاح، undefined بتسيبه",
    "summary": "`delete` بتشيل الخاصية خالص، والإسناد لـ`undefined` بيسيب المفتاح موجود بقيمة فاضية. الفرق بيبان في `in` وفي `JSON.stringify`.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/getters-in-spread/",
    "url": "https://mtg9ing.github.io/burhan-js/js/getters-in-spread/",
    "title": "الدمج بينادي الـgetters",
    "summary": "`{ ...obj }` بتقرا القيم، وده بينادي أي getter. النسخة بتاخد القيمة مش الـgetter، والحساب بيحصل مرة واحدة وقت الدمج.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/nan-check/",
    "url": "https://mtg9ing.github.io/burhan-js/js/nan-check/",
    "title": "NaN مش بتساوي نفسها",
    "summary": "`NaN === NaN` بترجّع `false`. والفحص الصح `Number.isNaN`، لأن `isNaN` القديمة بتحوّل النص الأول.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/object-spread-order/",
    "url": "https://mtg9ing.github.io/burhan-js/js/object-spread-order/",
    "title": "الدمج بالترتيب: الأخير بيكسب",
    "summary": "في `{ ...a, ...b }` المفاتيح اللي في `b` بتغلب اللي في `a`. الترتيب هو اللي بيحدد النتيجة، مش الأسماء.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/string-replace-first/",
    "url": "https://mtg9ing.github.io/burhan-js/js/string-replace-first/",
    "title": "replace بتبدّل أول مرة بس",
    "summary": "`replace` بنص بتبدّل أول تطابق بس. لكل التطابقات استخدم `replaceAll` أو regex فيه `g`.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/array-fill-reference/",
    "url": "https://mtg9ing.github.io/burhan-js/js/array-fill-reference/",
    "title": "fill بكائن بتحط نفس المرجع في كل خانة",
    "summary": "`Array(3).fill(obj)` بتحط نفس الكائن في التلات خانات. تعديل خانة بيعدّل الباقي، لأنهم كلهم نفس المرجع.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/regex-lastindex/",
    "url": "https://mtg9ing.github.io/burhan-js/js/regex-lastindex/",
    "title": "الـregex بـg بيفضل فاكر مكانه",
    "summary": "الـregex اللي فيه `g` بيحتفظ بـ`lastIndex` بين النداءات، فـ`test` بترجّع نتايج مختلفة على نفس النص.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/",
    "url": "https://mtg9ing.github.io/burhan-js/js/clone-shallow-deep/",
    "title": "النسخة السطحية بتشارك الكائنات",
    "summary": "`{ ...obj }` بتنسخ المستوى الأول بس. الكائنات اللي جوه بتفضل مشتركة، والتعديل فيها بيبان في الأصل.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/number-parse/",
    "url": "https://mtg9ing.github.io/burhan-js/js/number-parse/",
    "title": "Number وparseInt مش زي بعض",
    "summary": "`Number` بتحوّل النص كله أو تفشل، و`parseInt` بتقرا أول رقم وتسيب الباقي. والنص الفاضي بيتحوّل لصفر مع `Number`.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/string-emoji/",
    "url": "https://mtg9ing.github.io/burhan-js/js/string-emoji/",
    "title": "length بيعدّ وحدات مش حروف",
    "summary": "`length` بتعدّ وحدات UTF-16، والإيموجي بيتاخد وحدتين. `[...s]` بتعدّ الحروف المركّبة صح.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/try-catch-async/",
    "url": "https://mtg9ing.github.io/burhan-js/js/try-catch-async/",
    "title": "try/catch مبتلمسش وعد مش مستني عليه",
    "summary": "`try/catch` بتمسك الأخطاء اللي بتحصل في نفس اللحظة. وعد فاشل مش مستني عليه بيفلت منها ويروح لمستمع الرفض.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/json-bigint/",
    "url": "https://mtg9ing.github.io/burhan-js/js/json-bigint/",
    "title": "JSON.stringify بترمي مع BigInt",
    "summary": "`JSON.stringify` مبتعرفش `BigInt` وبتطلع خطأ، والتاريخ بيتحوّل لنص. الحل: حوّل القيم بنفسك قبل التحويل.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   },
   {
    "id": "https://mtg9ing.github.io/burhan-js/js/map-parseint/",
    "url": "https://mtg9ing.github.io/burhan-js/js/map-parseint/",
    "title": "map(parseInt) بتقرا الفهرس كأساس",
    "summary": "`map` بتبعت للدالة تلات وسايط: العنصر والفهرس والمصفوفة. `parseInt` بتاخد الوسيط التاني كأساس، فبتحسب بأساس الفهرس.",
-   "date_modified": "2026-12-05T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/async-in-loop/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/async-in-loop/",
-   "title": "forEach مبتستناش الـasync",
-   "summary": "`forEach` بتبعت الدالة على كل عنصر وترجع على طول، فمفيش انتظار. `for...of` مع `await` بتستنى كل لفة قبل اللي بعدها.",
-   "date_modified": "2026-12-05T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/this-lost/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/this-lost/",
-   "title": "this بيضيع لما تفصل الدالة عن الكائن",
-   "summary": "الدالة اللي جوّه object بتعرف `this` من طريقة النداء، مش من مكان كتابتها. لو خدت الدالة لوحدها، `this` بيضيع.",
-   "date_modified": "2026-12-05T00:00:00Z"
-  },
-  {
-   "id": "https://mtg9ing.github.io/burhan-js/js/float-money/",
-   "url": "https://mtg9ing.github.io/burhan-js/js/float-money/",
-   "title": "0.1 + 0.2 والفكة",
-   "summary": "الأرقام العشرية مش دقيقة في جافاسكريبت، فمقارنة الفلوس بيها بتفشل. الحل: احسب بالقروش (أعداد صحيحة) وحوّل في الآخر.",
-   "date_modified": "2026-12-05T00:00:00Z"
+   "date_modified": "2026-12-06T00:00:00Z"
   }
  ]
 }
