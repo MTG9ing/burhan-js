@@ -30,14 +30,14 @@
         var s = steps[at];
         if (!s) return;
         markLine(s.line);
-        $('viz-count').textContent = (at + 1) + ' / ' + steps.length + ' · ' + (s.phase === 'sync' ? 'تنفيذ متزامن' : s.phase === 'microtask' ? 'ميكروتاسك' : s.phase === 'macrotask' ? 'ماكروتاسك' : 'خلص');
+        $('viz-count').innerHTML = '<bdi dir="ltr">' + (at + 1) + ' / ' + steps.length + '</bdi> · ' + (s.phase === 'sync' ? 'تنفيذ متزامن' : s.phase === 'microtask' ? 'ميكروتاسك' : s.phase === 'macrotask' ? 'ماكروتاسك' : 'خلص');
         $('viz-note').innerHTML = mix(s.note || '');
         $('viz-stack').innerHTML = s.stack.length
             ? s.stack.slice().reverse().map(function (f) { return '<li><bdi dir="ltr">' + esc(f.name) + '</bdi> <span>سطر ' + f.line + '</span></li>'; }).join('')
             : '<li class="viz-empty">فاضي</li>';
         $('viz-scopes').innerHTML = s.scopes.map(function (sc) {
             var vars = sc.vars.length
-                ? sc.vars.map(function (v) { return '<li><bdi dir="ltr">' + esc(v.name) + '</bdi> <span class="viz-kind">' + esc(v.kind) + '</span> = <bdi dir="ltr"><b>' + esc(v.value) + '</b></bdi></li>'; }).join('')
+                ? sc.vars.map(function (v) { return '<li><bdi dir="ltr">' + esc(v.name) + ' = ' + esc(v.value) + '</bdi> <span class="viz-kind">' + esc(v.kind) + '</span></li>'; }).join('')
                 : '<li class="viz-empty">مفيش متغيّرات</li>';
             return '<div class="viz-scope"><h3>' + mix(sc.name) + '</h3><ul>' + vars + '</ul></div>';
         }).join('');
