@@ -237,52 +237,52 @@
    "date_modified": "2026-12-07T00:00:00Z"
   },
   {
-   "id": "https://burhan.mtg9ing.com/js/object-entries-array/",
-   "url": "https://burhan.mtg9ing.com/js/object-entries-array/",
-   "title": "Object.entries على مصفوفة بترجّع فهارس نصية",
-   "summary": "`Object.entries` على مصفوفة بترجّع أزواج `[فهرس, قيمة]`، والفهرس نص مش رقم. و`Object.fromEntries` بترجّعها كائن.",
+   "id": "https://burhan.mtg9ing.com/js/temporal-duration-round/",
+   "url": "https://burhan.mtg9ing.com/js/temporal-duration-round/",
+   "title": "Duration و round: 36 ساعة مش دايمًا يوم ونص",
+   "summary": "الـDuration مدة منفصلة عن أي تاريخ. عشان تحوّلها لأيام أو شهور، لازم تحدد الوحدة الكبيرة، والنتيجة بتعتمد على التقويم.",
    "date_modified": "2026-12-07T00:00:00Z"
   },
   {
-   "id": "https://burhan.mtg9ing.com/js/array-from-length/",
-   "url": "https://burhan.mtg9ing.com/js/array-from-length/",
-   "title": "new Array(3) فيها فراغات مش عناصر",
-   "summary": "`new Array(3)` بتعمل مصفوفة بطول 3 فيها فراغات، و`map` عليها مش بتشتغل. `Array.from({ length: 3 }, fn)` بتبني عناصر حقيقية.",
+   "id": "https://burhan.mtg9ing.com/js/temporal-zoned-dst/",
+   "url": "https://burhan.mtg9ing.com/js/temporal-zoned-dst/",
+   "title": "Temporal.ZonedDateTime: الساعة اللي بتتكرر وبتنط",
+   "summary": "في يوم تغيير التوقيت فيه ساعة مش موجودة وساعة بتتكرر. الـZonedDateTime بتتعامل مع الاتنين بقواعد واضحة، والـDate القديمة كانت بتخبّي المشكلة.",
    "date_modified": "2026-12-07T00:00:00Z"
   },
   {
-   "id": "https://burhan.mtg9ing.com/js/at-negative-index/",
-   "url": "https://burhan.mtg9ing.com/js/at-negative-index/",
-   "title": "الفهرس السالب مش موجود",
-   "summary": "`arr[-1]` بترجّع `undefined`، و`arr.at(-1)` بترجّع آخر عنصر. و`at` بتشتغل على النصوص كمان.",
+   "id": "https://burhan.mtg9ing.com/js/temporal-instant/",
+   "url": "https://burhan.mtg9ing.com/js/temporal-instant/",
+   "title": "Temporal.Instant: اللحظة من غير timezone",
+   "summary": "الـInstant هو لحظة على خط الزمن، ومفيش فيه تاريخ ولا ساعة ولا timezone. عشان تشوف ساعة أو يوم، بتحوّله لـZonedDateTime.",
    "date_modified": "2026-12-07T00:00:00Z"
   },
   {
-   "id": "https://burhan.mtg9ing.com/js/sort-boolean-comparator/",
-   "url": "https://burhan.mtg9ing.com/js/sort-boolean-comparator/",
-   "title": "مقارن sort لازم يرجّع رقم",
-   "summary": "المقارن في `sort` لازم يرجّع رقم سالب أو صفر أو موجب. لو رجّع `true`/`false`، بيتحوّلوا لـ`1` و`0`، والترتيب بيطلع غلط من غير أي خطأ.",
+   "id": "https://burhan.mtg9ing.com/js/closure-state-privacy/",
+   "url": "https://burhan.mtg9ing.com/js/closure-state-privacy/",
+   "title": "closure كحالة خاصة: counter و WeakMap",
+   "summary": "الـclosure بيحفظ متغير مش ظاهر من بره. ده أرخص طريقة تعمل حالة خاصة في JavaScript: مفيش `private` ومفيش مجال للوصول من الخارج.",
    "date_modified": "2026-12-07T00:00:00Z"
   },
   {
-   "id": "https://burhan.mtg9ing.com/js/number-isfinite-coerce/",
-   "url": "https://burhan.mtg9ing.com/js/number-isfinite-coerce/",
-   "title": "isFinite بتحوّل، Number.isFinite لأ",
-   "summary": "`isFinite('12')` بترجّع `true` لأنها بتحوّل النص لرقم، و`Number.isFinite('12')` بترجّع `false` لأنها بتقبل الأرقام بس.",
+   "id": "https://burhan.mtg9ing.com/js/scope-closure-traps/",
+   "url": "https://burhan.mtg9ing.com/js/scope-closure-traps/",
+   "title": "فخاخ الـscope: let في loop و TDZ",
+   "summary": "`let` في `for` بتعمل binding جديد لكل لفة، و`var` بتعمل واحد للكل. والاسم قبل سطره بيرمي `ReferenceError` مش بيرجّع `undefined`.",
    "date_modified": "2026-12-07T00:00:00Z"
   },
   {
-   "id": "https://burhan.mtg9ing.com/js/math-min-empty/",
-   "url": "https://burhan.mtg9ing.com/js/math-min-empty/",
-   "title": "Math.min من غير أرقام بترجّع Infinity",
-   "summary": "`Math.min()` من غير وسائط بترجّع `Infinity`، و`Math.max()` بترجّع `-Infinity`. والـ`reduce` على مصفوفة فاضية من غير مبدئي بترمي `TypeError`.",
+   "id": "https://burhan.mtg9ing.com/js/scheduler-chunking/",
+   "url": "https://burhan.mtg9ing.com/js/scheduler-chunking/",
+   "title": "تقسيم الشغل: سيب الـevent loop يتنفس",
+   "summary": "الشغل المتزامن بيمنع أي timer أو I/O من التنفيذ لحد ما يخلص. لو الشغل طويل، قسّمه وحط `await` بين الأجزاء عشان الـevent loop ياخد لفة.",
    "date_modified": "2026-12-07T00:00:00Z"
   },
   {
-   "id": "https://burhan.mtg9ing.com/js/flat-depth/",
-   "url": "https://burhan.mtg9ing.com/js/flat-depth/",
-   "title": "flat بتحتاج عمق، والافتراضي مستوى واحد",
-   "summary": "`flat()` من غير رقم بتفك مستوى واحد بس. ولازم `flat(Infinity)` لو عايز تفك كل المستويات. و`flatMap` بتفك مستوى واحد بعد الـmap.",
+   "id": "https://burhan.mtg9ing.com/js/microtask-ordering/",
+   "url": "https://burhan.mtg9ing.com/js/microtask-ordering/",
+   "title": "ترتيب المهام: nextTick و microtask و timer",
+   "summary": "الكود المتزامن بيخلص الأول، وبعده الـmicrotasks كلها، وبعدها الـtimers. `process.nextTick` بتتنفذ قبل الـpromise microtasks، والـ`setImmediate` ليه دوره بعد مرحلة الـpoll، فجوه I/O بيسبق أي timer.",
    "date_modified": "2026-12-07T00:00:00Z"
   }
  ]
