@@ -1,26 +1,26 @@
 User-agent: *
-Allow: /burhan-js/
+Allow: /
 
 # بوتات المساعدين: مسموح لها بالقراءة عن قصد
 User-agent: GPTBot
-Allow: /burhan-js/
+Allow: /
 
 User-agent: OAI-SearchBot
-Allow: /burhan-js/
+Allow: /
 
 User-agent: ChatGPT-User
-Allow: /burhan-js/
+Allow: /
 
 User-agent: ClaudeBot
-Allow: /burhan-js/
+Allow: /
 
 User-agent: Claude-SearchBot
-Allow: /burhan-js/
+Allow: /
 
 User-agent: PerplexityBot
-Allow: /burhan-js/
+Allow: /
 
 User-agent: Google-Extended
-Allow: /burhan-js/
+Allow: /
 
 Sitemap: https://burhan.mtg9ing.com/sitemap.xml
