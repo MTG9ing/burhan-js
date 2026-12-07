@@ -3,4 +3,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"ts-api-params","s":["methods","reference","start"]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"track","t":"d","k":"ts","s":["about","api-docs","coverage","engine","errors","explain-error","founder","game","glossary","interview","javascript-vs-typescript","let-var-const","map-vs-foreach","playground","preview","privacy","projects","promise-all-race","quiz","reference","search","story","tasks","viz"]},"h":393312,"c":"$Q2"}]]
-0:{"b":"IiJiuAwnNq8EcFsraXrP4","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"5B0kTU3j0nSYmQynEnXIY","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
