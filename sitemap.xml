@@ -654,16 +654,20 @@
   <url><loc>https://burhan.mtg9ing.com/ts/ts-api-response-union/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-api-version-migration/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-asserts-function/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-augment-module/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-branded-types/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-cache-invalidation/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-cache-key/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-catch-unknown/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-children-types/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-component-props/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-conditional-return/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-conditional-types/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-config-error-blind/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-config-shape/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-const-type-param/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-date-parsing/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-date-timezone/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-db-nullability/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-declaration-emit/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-declare-module/</loc><lastmod>2026-12-07</lastmod></url>
@@ -676,11 +680,25 @@
   <url><loc>https://burhan.mtg9ing.com/ts/ts-di-token/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-discriminated-union/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-distributive-conditional/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-dom-element-generics/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-dom-event-target/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-dom-queryselector/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-dom-tag-narrowing/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-dts-authoring/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-dts-package/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-env-parse/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-env-validation/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-erasable/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-err-18046/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-err-2307/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-err-2322/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-err-2339/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-err-2345/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-err-2589/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-err-2741/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-err-2769/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-err-7006/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-err-7053/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-error-boundary/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-error-codes/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-error-envelope/</loc><lastmod>2026-12-07</lastmod></url>
@@ -691,6 +709,7 @@
   <url><loc>https://burhan.mtg9ing.com/ts/ts-exports-map/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-express-chain/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-express-middleware/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-fake-timers/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-feature-flag/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-flag-evaluation/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-generic-basics/</loc><lastmod>2026-12-07</lastmod></url>
@@ -700,6 +719,7 @@
   <url><loc>https://burhan.mtg9ing.com/ts/ts-i18n-locales/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-i18n-params/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-in-operator/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-indexeddb-schema/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-infer/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-interface-merging/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-jsdoc-contract/</loc><lastmod>2026-12-07</lastmod></url>
@@ -709,6 +729,7 @@
   <url><loc>https://burhan.mtg9ing.com/ts/ts-keyof-indexed/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-legacy-boundary/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-library-public-surface/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-localstorage-schema/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-log-fields/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-mapped-types/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-mapper-boundary/</loc><lastmod>2026-12-07</lastmod></url>
@@ -717,6 +738,7 @@
   <url><loc>https://burhan.mtg9ing.com/ts/ts-migrate-express-file/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-migrate-js-to-ts/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-migrate-react-file/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-mock-interface/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-module-augmentation/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-module-resolution/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-never/</loc><lastmod>2026-12-07</lastmod></url>
@@ -754,13 +776,17 @@
   <url><loc>https://burhan.mtg9ing.com/ts/ts-satisfies/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-schema-inference/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-span-attributes/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-sse-events/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-storage-migration/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-stream-chunks/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-strict-family/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-strict-null/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-template-literals/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-template-parsing/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-temporal-boundary/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-test-doubles/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-test-fixtures/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-test-matchers/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-this-typing/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-type-perf-measure/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-type-perf/</loc><lastmod>2026-12-07</lastmod></url>
@@ -776,6 +802,11 @@
   <url><loc>https://burhan.mtg9ing.com/ts/ts-variance-directions/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-webhook-payload/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts-webhook-signature/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-window-augment/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-worker-protocol/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-worker-transferables/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-ws-close-codes/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/ts/ts-ws-messages/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts7-compiler/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/ts7-migration/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/ts/tsconfig-index-flags/</loc><lastmod>2026-12-07</lastmod></url>
