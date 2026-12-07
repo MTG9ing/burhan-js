@@ -484,16 +484,24 @@
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-worker-isolation/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/engine-hermes/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/engine-jsc/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/engine-llrt/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/engine-quickjs/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/engine-spidermonkey/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/engine-v8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/events-sync-emit/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/exit-vs-exitcode/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/gc-observe/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/heap-usage/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-bun/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/host-capacitor/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-deno/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/host-electron/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/host-fastly/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-lambda/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-node/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/host-react-native/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/host-tauri/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/host-vercel-edge/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-workers/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/http-sync-handler/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/journey-of-a-line/</loc><lastmod>2026-12-07</lastmod></url>
