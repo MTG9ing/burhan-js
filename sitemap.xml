@@ -468,11 +468,14 @@
   <url><loc>https://burhan.mtg9ing.com/runtime/child-process/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-browser-host/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-cancellation/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/concept-compat-data/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-edge-host/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-embedded-js/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/concept-error-model/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-mobile-js/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-module-resolution/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-narrowing/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/concept-observability/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-package-boundary/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-permissions-model/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-runtime-vs-language/</loc><lastmod>2026-12-07</lastmod></url>
@@ -480,7 +483,10 @@
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-spec-first/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-streams/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-ts-erasure/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/concept-ts-execution/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/concept-versioning/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-wasm-boundary/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/concept-wintercg/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/concept-worker-isolation/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/engine-hermes/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/engine-jsc/</loc><lastmod>2026-12-07</lastmod></url>
@@ -494,6 +500,7 @@
   <url><loc>https://burhan.mtg9ing.com/runtime/heap-usage/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-bun/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-capacitor/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/host-deno-deploy/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-deno/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-electron/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-fastly/</loc><lastmod>2026-12-07</lastmod></url>
@@ -502,6 +509,7 @@
   <url><loc>https://burhan.mtg9ing.com/runtime/host-react-native/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-tauri/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-vercel-edge/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/runtime/host-workerd/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/host-workers/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/http-sync-handler/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/runtime/journey-of-a-line/</loc><lastmod>2026-12-07</lastmod></url>

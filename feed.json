@@ -6,284 +6,284 @@
  "language": "ar",
  "items": [
   {
-   "id": "https://burhan.mtg9ing.com/js/array-sort-steps-23-1-3-30/",
-   "url": "https://burhan.mtg9ing.com/js/array-sort-steps-23-1-3-30/",
-   "title": "ترتيب sort: القسم 23.1.3.30 وثبات الترتيب",
-   "summary": "`sort` بتقارن بـSortCompare: المقارن بيرجّع رقم، والقيم الفاضية بتتبعت لآخر المصفوفة، والترتيب بقى مضمون إنه ثابت من ES2019.",
-   "date_modified": "2026-12-07T00:00:00Z"
-  },
-  {
-   "id": "https://burhan.mtg9ing.com/js/loose-equal-7-2-14/",
-   "url": "https://burhan.mtg9ing.com/js/loose-equal-7-2-14/",
-   "title": "IsLooselyEqual: القسم 7.2.14 خطوة بخطوة",
-   "summary": "`==` مش فوضى: القسم 7.2.14 بيقول بالترتيب إمتى يقارن مباشرة، وإمتى يحوّل نص لرقم، وإمتى ينادي ToPrimitive.",
-   "date_modified": "2026-12-07T00:00:00Z"
-  },
-  {
-   "id": "https://burhan.mtg9ing.com/js/to-primitive-7-1-1/",
-   "url": "https://burhan.mtg9ing.com/js/to-primitive-7-1-1/",
-   "title": "ToPrimitive: القسم 7.1.1 اللي بيحوّل أي قيمة لقيمة أولية",
-   "summary": "لما عملية تحتاج قيمة أولية وانت مديها object، المحرك بينادي `Symbol.toPrimitive`، وبعده `valueOf`، وبعده `toString`. القسم 7.1.1 في ECMA-262 هو اللي بيرتّب النداءات دي.",
-   "date_modified": "2026-12-07T00:00:00Z"
-  },
-  {
    "id": "https://burhan.mtg9ing.com/js/function-hoisting/",
    "url": "https://burhan.mtg9ing.com/js/function-hoisting/",
    "title": "الرفع بيشمل التعريفات مش القيم",
    "summary": "تعريفات `function` و`var` بتترفع لفوق النطاق، لكن القيم والـ`let` و`const` لأ. الرفع بيحرّك الإعلان، مش التخصيص.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/this-in-methods/",
    "url": "https://burhan.mtg9ing.com/js/this-in-methods/",
    "title": "this بيتحدد وقت النداء",
    "summary": "`this` جوه method بتشاور على الـobject اللي اتنادت منه. لو فصلت الدالة عن الـobject، `this` بتضيع.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/rest-params-basic/",
    "url": "https://burhan.mtg9ing.com/js/rest-params-basic/",
    "title": "rest بتجمع الباقي في مصفوفة حقيقية",
    "summary": "`...nums` بتجمع الوسائط الزيادة في مصفوفة، والفرق المهم إنها مصفوفة حقيقية فيها `map` و`reduce`، مش object زي `arguments`.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/default-params-basic/",
    "url": "https://burhan.mtg9ing.com/js/default-params-basic/",
    "title": "القيمة الافتراضية بتشتغل مع undefined بس",
    "summary": "القيمة الافتراضية بتتفعّل لما الوسيط يبقى `undefined`، مش لما يكون `null` أو `0` أو `''`. والوسيط اللي قبلها ممكن يشارك في حسابها.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/arrow-functions/",
    "url": "https://burhan.mtg9ing.com/js/arrow-functions/",
    "title": "السهم بياخد this من مكان كتابته",
    "summary": "الدالة السهمية مبتملكش `this` خاص بيها، وبتاخده من النطاق اللي اتكتبت فيه. وده اللي بيخليها مناسبة للـcallbacks، وغير مناسبة كـmethod.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/function-declaration-vs-expression/",
    "url": "https://burhan.mtg9ing.com/js/function-declaration-vs-expression/",
    "title": "declaration بتترفع، expression لأ",
    "summary": "تعريف `function name() {}` بيتشال لفوق فيبقى متاح قبل سطره. التعبير `const f = function () {}` بيتنفذ في مكانه، فمبيتحطش قبلها.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/break-continue/",
    "url": "https://burhan.mtg9ing.com/js/break-continue/",
    "title": "break بيخرج و continue بيتخطى",
    "summary": "`break` بيوقف اللفة كلها، و`continue` بيتخطى اللفة الحالية ويكمّل. والاتنين بيشتغلوا على أقرب لوب بس، إلا لو استخدمت label.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/while-loop/",
    "url": "https://burhan.mtg9ing.com/js/while-loop/",
    "title": "while و do...while",
    "summary": "`while` بتفحص قبل ما تنفّذ، و`do...while` بتنفّذ مرة على الأقل بعدين تفحص. الفرق بيبان لما الشرط كاذب من الأول.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/for-of/",
    "url": "https://burhan.mtg9ing.com/js/for-of/",
    "title": "for...of بتلف على القيم",
    "summary": "`for...of` بتقرا القيم من أي حاجة قابلة للتكرار: array ونص وMap وSet وأي إيتريتور. وهي مش بتشتغل على object عادي.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/for-loop/",
    "url": "https://burhan.mtg9ing.com/js/for-loop/",
    "title": "for لما تعرف عدد اللفات",
    "summary": "`for (بداية; شرط; خطوة)` بتلف لحد ما الشرط يبقى كاذب. العداد معرّف بـ`let` جوه الـfor عشان ميسرّبش.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/if-else-chain/",
    "url": "https://burhan.mtg9ing.com/js/if-else-chain/",
    "title": "if و else if بيقروا من فوق لتحت",
    "summary": "أول شرط صحيح بيتنفذ، والباقي بيتخطى. ترتيب الشروط هو المنطق، مش تفصيلة.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/ternary-basic/",
    "url": "https://burhan.mtg9ing.com/js/ternary-basic/",
    "title": "?: للتعبير البسيط بس",
    "summary": "`condition ? a : b` بترجّع واحدة من قيمتين. مناسبة للتعبير القصير، ومتسللة بتبقى صعبة القراءة.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/logical-assignment-operators/",
    "url": "https://burhan.mtg9ing.com/js/logical-assignment-operators/",
    "title": "??= و ||= و &&= بيسندوا بشرط",
    "summary": "`a ??= b` بتسند لو `a` كانت `null` أو `undefined`. `a ||= b` بتسند لو `a` كاذبة. `a &&= b` بتسند لو `a` صحيحة.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/optional-chaining-call/",
    "url": "https://burhan.mtg9ing.com/js/optional-chaining-call/",
    "title": "?.() بتنادي بس لو الدالة موجودة",
    "summary": "`obj.fn?.()` بتنادي `fn` لو كانت دالة، وبترجّع `undefined` لو مش موجودة. لكن لو الخاصية موجودة ومش دالة، بترمي `TypeError`.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/optional-chaining-basic/",
    "url": "https://burhan.mtg9ing.com/js/optional-chaining-basic/",
    "title": "?. بتوقف عند null بدل ما ترمي",
    "summary": "`obj.a?.b` بترجّع `undefined` لو `obj.a` كانت `null` أو `undefined`، وبتكمّل عادي لو موجودة. الوصول من غير `?.` بيرمي `TypeError`.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/logical-returns-operand/",
    "url": "https://burhan.mtg9ing.com/js/logical-returns-operand/",
    "title": "&& و || بيرجّعوا قيمة مش boolean",
    "summary": "`a || b` بترجّع `a` لو كانت صحيحة، وإلا `b`. و`a && b` بترجّع `a` لو كانت كاذبة، وإلا `b`. النتيجة قيمة من الطرفين مش `true`/`false`.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/exponent-operator/",
    "url": "https://burhan.mtg9ing.com/js/exponent-operator/",
    "title": "** أُسّ، ومينفعش تبدأ بأحادي سالب",
    "summary": "`**` بترفع لقوة، وبتتجمّع من اليمين للشمال. وكتابة `-2 ** 2` خطأ نحوي لأن الأحادي السالب مبيمشيش قبلها.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/modulo-remainder/",
    "url": "https://burhan.mtg9ing.com/js/modulo-remainder/",
    "title": "% بترجّع الباقي مش النسبة",
    "summary": "`%` هي باقي القسمة، وإشارتها بتتبع المقسوم (الشمال) مش المقسوم عليه. `-7 % 3` بتساوي `-1`.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/reference-equality/",
    "url": "https://burhan.mtg9ing.com/js/reference-equality/",
    "title": "الـobject بيتقارن بمرجعه مش بمحتواه",
    "summary": "كائنين بنفس المحتوى مش متساويين. المقارنة بتقع على المرجع في الذاكرة، إلا لو كانوا نفس الـobject.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/falsy-eight/",
    "url": "https://burhan.mtg9ing.com/js/falsy-eight/",
    "title": "ثماني قيم بس كاذبة",
    "summary": "القيم الكاذبة ثمانية: false و0 و-0 و0n و'' وnull وundefined وNaN. كل ما سواها صحيح، حتى النص `'0'` والمصفوفة الفاضية.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/null-undefined-loose/",
    "url": "https://burhan.mtg9ing.com/js/null-undefined-loose/",
    "title": "null == undefined بس",
    "summary": "`null` و`undefined` بيساووا بعض بـ`==` وبس. مع أي قيمة تانية، `null ==` بترجّع `false`.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/strict-vs-loose/",
    "url": "https://burhan.mtg9ing.com/js/strict-vs-loose/",
    "title": "=== بيقارن النوع، == بيحوّل",
    "summary": "`===` بتقارن النوع والقيمة مع بعض. `==` بتحوّل الطرفين الأول، والتحويل هو مصدر معظم المفاجآت.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/boolean-conversion/",
    "url": "https://burhan.mtg9ing.com/js/boolean-conversion/",
    "title": "كل قيمة بتبقى true إلا الثمانية الكاذبة",
    "summary": "ثماني قيم بس بتتحوّل لـ`false`: false و0 و-0 و0n و'' وnull وundefined وNaN. وكل حاجة تانية `true`، حتى `'0'` و`'false'` و`[]`.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/parseint-radix/",
    "url": "https://burhan.mtg9ing.com/js/parseint-radix/",
    "title": "parseInt محتاجة radix",
    "summary": "`parseInt` بتفهم النص حسب الأساس اللي بتحدده، وبلا أساس بتحاول تخمّنه، و`map(parseInt)` بتمرّر الفهرس كأساس.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/string-to-number/",
    "url": "https://burhan.mtg9ing.com/js/string-to-number/",
    "title": "Number بترفض، و parseInt بتقتطع",
    "summary": "`Number` بتحوّل النص كله أو ترجّع `NaN`، و`parseInt` بتقرأ من الأول وتوقف عند أول حرف غريب.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/number-conversion/",
    "url": "https://burhan.mtg9ing.com/js/number-conversion/",
    "title": "تحويل القيم لأرقام بقواعد مش بديهية",
    "summary": "النص الفاضي و`null` والـarray الفاضية بيتحوّلوا لصفر، و`undefined` والـobject بيتحوّلوا لـ`NaN`.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/typeof-null/",
    "url": "https://burhan.mtg9ing.com/js/typeof-null/",
    "title": "typeof null بترجّع object",
    "summary": "`typeof null` بترجّع `'object'`، ففحص `null` بـ`typeof` مش شغال، والفحص الصح `x === null`.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/seven-primitives/",
    "url": "https://burhan.mtg9ing.com/js/seven-primitives/",
    "title": "سبعة أنواع أولية وكل حاجة تانية object",
    "summary": "الأنواع الأولية سبعة: string و number و boolean و null و undefined و symbol و bigint. وكل حاجة تانية object.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/redeclare-let-error/",
    "url": "https://burhan.mtg9ing.com/js/redeclare-let-error/",
    "title": "إعادة تعريف نفس الاسم بـ let SyntaxError",
    "summary": "`let` و`const` بيرفضوا تعريف نفس الاسم مرتين في نفس النطاق، و`var` كانت بتسمح.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/var-hoisting/",
    "url": "https://burhan.mtg9ing.com/js/var-hoisting/",
-   "title": "var بيتشال لفوق وبيسرّب بره البلوك",
+   "title": "var بيتشال لفوق وبيسرّب بره الـblock",
    "summary": "`var` بيتعمله hoisting على مستوى الـfunction، فبيبان قبل سطره وبيسرّب من البلوكات.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/block-scope/",
    "url": "https://burhan.mtg9ing.com/js/block-scope/",
-   "title": "الاسم بيعيش جوه البلوك اللي اتكتب فيه",
+   "title": "الاسم بيعيش جوه الـblock اللي اتكتب فيه",
    "summary": "`let` و`const` محدودين بالبلوك `{ }`، والاسم اللي جوه بلوك مش بيبان بره.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/const-not-frozen/",
    "url": "https://burhan.mtg9ing.com/js/const-not-frozen/",
    "title": "const مبيمنعش تعديل المحتوى",
    "summary": "object أو array معرّفين بـ`const` تقدر تعدّل جواهم، و`Object.freeze` هي اللي بتقفل التعديل.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
    "id": "https://burhan.mtg9ing.com/js/let-const-var/",
    "url": "https://burhan.mtg9ing.com/js/let-const-var/",
    "title": "ابدأ بـ const وغيّرها لـ let لما تحتاج",
    "summary": "`const` بيمنع إعادة الإسناد، و`let` بيسمح بيها، و`var` فاضل من نسخة قديمة من اللغة.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
-   "id": "https://burhan.mtg9ing.com/js/gem-at-flatmap/",
-   "url": "https://burhan.mtg9ing.com/js/gem-at-flatmap/",
-   "title": "at() و flatMap",
-   "summary": "`list.at(-1)` بترجّع آخر عنصر من غير حساب طول، و`flatMap` بتعمل map و flatten في لفة واحدة.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "id": "https://burhan.mtg9ing.com/js/object-entries-array/",
+   "url": "https://burhan.mtg9ing.com/js/object-entries-array/",
+   "title": "Object.entries على مصفوفة بترجّع فهارس نصية",
+   "summary": "`Object.entries` على مصفوفة بترجّع أزواج `[فهرس, قيمة]`، والفهرس نص مش رقم. و`Object.fromEntries` بترجّعها كائن.",
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
-   "id": "https://burhan.mtg9ing.com/js/gem-chaining-edge/",
-   "url": "https://burhan.mtg9ing.com/js/gem-chaining-edge/",
-   "title": "حدود الـchaining والـnullish",
-   "summary": "`?.` بيقصّ السلسلة كلها مش الجزء اللي بعده بس، و`??=` بتكتب بس لو القيمة `null` أو `undefined` — حتى لو `0` أو `''`.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "id": "https://burhan.mtg9ing.com/js/array-from-length/",
+   "url": "https://burhan.mtg9ing.com/js/array-from-length/",
+   "title": "new Array(3) فيها فراغات مش عناصر",
+   "summary": "`new Array(3)` بتعمل مصفوفة بطول 3 فيها فراغات، و`map` عليها مش بتشتغل. `Array.from({ length: 3 }, fn)` بتبني عناصر حقيقية.",
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
-   "id": "https://burhan.mtg9ing.com/js/gem-randomuuid/",
-   "url": "https://burhan.mtg9ing.com/js/gem-randomuuid/",
-   "title": "crypto.randomUUID",
-   "summary": "معرّف عشوائي فريد بسطر: `crypto.randomUUID()` بترجّع UUID v4 جاهز، بدل مكتبات الـid.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "id": "https://burhan.mtg9ing.com/js/at-negative-index/",
+   "url": "https://burhan.mtg9ing.com/js/at-negative-index/",
+   "title": "الفهرس السالب مش موجود",
+   "summary": "`arr[-1]` بترجّع `undefined`، و`arr.at(-1)` بترجّع آخر عنصر. و`at` بتشتغل على النصوص كمان.",
+   "date_modified": "2026-12-07T00:00:00Z"
   },
   {
-   "id": "https://burhan.mtg9ing.com/js/gem-abort/",
-   "url": "https://burhan.mtg9ing.com/js/gem-abort/",
-   "title": "AbortController و AbortSignal.timeout",
-   "summary": "إلغاء موحّد للعمليات: `AbortController` بيلغي fetch وتيّارات ومستمعين، و`AbortSignal.timeout` بيعمل مهلة في سطر.",
-   "date_modified": "2026-12-06T00:00:00Z"
+   "id": "https://burhan.mtg9ing.com/js/sort-boolean-comparator/",
+   "url": "https://burhan.mtg9ing.com/js/sort-boolean-comparator/",
+   "title": "مقارن sort لازم يرجّع رقم",
+   "summary": "المقارن في `sort` لازم يرجّع رقم سالب أو صفر أو موجب. لو رجّع `true`/`false`، بيتحوّلوا لـ`1` و`0`، والترتيب بيطلع غلط من غير أي خطأ.",
+   "date_modified": "2026-12-07T00:00:00Z"
+  },
+  {
+   "id": "https://burhan.mtg9ing.com/js/number-isfinite-coerce/",
+   "url": "https://burhan.mtg9ing.com/js/number-isfinite-coerce/",
+   "title": "isFinite بتحوّل، Number.isFinite لأ",
+   "summary": "`isFinite('12')` بترجّع `true` لأنها بتحوّل النص لرقم، و`Number.isFinite('12')` بترجّع `false` لأنها بتقبل الأرقام بس.",
+   "date_modified": "2026-12-07T00:00:00Z"
+  },
+  {
+   "id": "https://burhan.mtg9ing.com/js/math-min-empty/",
+   "url": "https://burhan.mtg9ing.com/js/math-min-empty/",
+   "title": "Math.min من غير أرقام بترجّع Infinity",
+   "summary": "`Math.min()` من غير وسائط بترجّع `Infinity`، و`Math.max()` بترجّع `-Infinity`. والـ`reduce` على مصفوفة فاضية من غير مبدئي بترمي `TypeError`.",
+   "date_modified": "2026-12-07T00:00:00Z"
+  },
+  {
+   "id": "https://burhan.mtg9ing.com/js/flat-depth/",
+   "url": "https://burhan.mtg9ing.com/js/flat-depth/",
+   "title": "flat بتحتاج عمق، والافتراضي مستوى واحد",
+   "summary": "`flat()` من غير رقم بتفك مستوى واحد بس. ولازم `flat(Infinity)` لو عايز تفك كل المستويات. و`flatMap` بتفك مستوى واحد بعد الـmap.",
+   "date_modified": "2026-12-07T00:00:00Z"
   }
  ]
 }
