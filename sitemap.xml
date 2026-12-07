@@ -20,6 +20,7 @@
   <url><loc>https://burhan.mtg9ing.com/drill/clone-shallow-deep/deep-copy/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/const-not-frozen/try-set/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/control-flow/days-in/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/date-string-zones/day-start/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/dates-intl/iso-date/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/dates-intl/month-name/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/default-rest-spread/merge-all/</loc><lastmod>2026-12-07</lastmod></url>
@@ -33,6 +34,7 @@
   <url><loc>https://burhan.mtg9ing.com/drill/event-loop/schedule/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/fetch/get-json/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/float-money/cents-total/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/for-in-inherited/inherited-keys/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/for-loop/sum-range/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/for-of/collect-values/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/function-declaration-vs-expression/hoist-check/</loc><lastmod>2026-12-07</lastmod></url>
@@ -42,13 +44,17 @@
   <url><loc>https://burhan.mtg9ing.com/drill/immutability/deep-freeze/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/iterators/range-iterable/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/json-bigint/json-with-ids/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/json-circular/safe-json/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/json/clone-config/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/json/revive-dates/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/keys-order/ordered-keys/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/let-const-var/rebind-report/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/logical-assignment-operators/fill-default/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/loops/own-keys/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/map-object-key/key-by-identity/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/map-parseint/parse-list/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/map-set/count-by/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/math-round-negative/round-away/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/number-conversion/number-or-null/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/number-parse/parse-csv-numbers/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/numbers/add-money/</loc><lastmod>2026-12-07</lastmod></url>
@@ -56,6 +62,7 @@
   <url><loc>https://burhan.mtg9ing.com/drill/operators/mod/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/package-exports-conditions/pick-export/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/parseint-radix/parse-base/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/plus-concat/numeric-sum/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/prototypes/box-class/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/proxy-reflect/invoke/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/proxy-reflect/logged/</loc><lastmod>2026-12-07</lastmod></url>
@@ -66,15 +73,18 @@
   <url><loc>https://burhan.mtg9ing.com/drill/scope-closures/counters/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/seven-primitives/is-primitive/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/sort-mutates/sorted-numbers/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/splice-loop-skip/remove-large/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/strict-mode/strict-fn/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/string-emoji/count-chars/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/string-to-number/whole-number/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/strings/reverse-text/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/switch-strict/bucket-strict/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/template-literals/label/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/ternary-basic/grade-label/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/testing/run-test/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/this-lost/bound-method/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/this/detach/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/tofixed-string/fixed-two/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/try-catch-async/retry-once/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/typed-array-views/window-of/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/typeof-null/describe-value/</loc><lastmod>2026-12-07</lastmod></url>
