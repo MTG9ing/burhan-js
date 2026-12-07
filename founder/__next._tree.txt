@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/13knrk_eikn1i.css","style"]
+:HL["/_next/static/chunks/1n34jwg4ct7lh.css","style"]
 :HC["/",""]
 :HL["/founder/founder-cut-400.webp","image",{"imageSrcSet":"/founder/founder-cut-400.webp 400w, /founder/founder-cut-800.webp 800w","imageSizes":"(max-width: 700px) 450px, 700px"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"founder","h":96,"c":"$Q2"}]]
-0:{"b":"Tk1_Gu8zh6eVpkTyHuJf_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"GR7gjKpI8Zy9MDhOLZ2Pk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

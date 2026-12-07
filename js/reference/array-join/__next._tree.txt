@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/13knrk_eikn1i.css","style"]
+:HL["/_next/static/chunks/1n34jwg4ct7lh.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"method","t":"d","k":"array-join","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"reference","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"track","t":"d","k":"js","s":["about","api-docs","coverage","engine","errors","explain-error","founder","game","glossary","interview","javascript-vs-typescript","let-var-const","map-vs-foreach","playground","preview","privacy","projects","promise-all-race","quiz","reference","search","story","tasks","viz"]},"h":393312,"c":"$Q2"}]]
-0:{"b":"Tk1_Gu8zh6eVpkTyHuJf_","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"GR7gjKpI8Zy9MDhOLZ2Pk","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
