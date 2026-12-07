@@ -1,0 +1,15 @@
+{
+  "name": "برهان — مرجع جافاسكريبت بالعربي",
+  "short_name": "برهان",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7F2E6",
+  "theme_color": "#9E3B2C",
+  "description": "شرح جافاسكريبت وTypeScript بالعربي، وكل برهان في الدروس اتشغّل فعلًا.",
+  "icons": [
+    { "src": "/og.png", "sizes": "1200x630", "type": "image/png", "purpose": "any" }
+  ]
+}
