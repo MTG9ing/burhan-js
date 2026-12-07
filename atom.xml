@@ -239,6 +239,34 @@
     <summary>`const` بيمنع إعادة الإسناد، و`let` بيسمح بيها، و`var` فاضل من نسخة قديمة من اللغة.</summary>
   </entry>
   <entry>
+    <title>كل test في عالمه</title>
+    <link href="https://burhan.mtg9ing.com/js/test-isolation/"/>
+    <id>https://burhan.mtg9ing.com/js/test-isolation/</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>الـmodule بيتحمّل مرة واحدة ويفضل في الكاش. أي state على مستوى الملف بيتسرب بين الاختبارات، والاختبار اللي بيعدّي لوحده بيفشل في الطابور.</summary>
+  </entry>
+  <entry>
+    <title>إزاي تقرا profile</title>
+    <link href="https://burhan.mtg9ing.com/js/profile-reading/"/>
+    <id>https://burhan.mtg9ing.com/js/profile-reading/</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>الـprofile بيديك `hitCount` لكل دالة، وهو عدد المرات اللي الـCPU كان فيها جوه الدالة. أعلى رقم هو المكان اللي تبدأ منه، مش بالضرورة المكان اللي تصلحه.</summary>
+  </entry>
+  <entry>
+    <title>assert اللي بيوقّف الباج</title>
+    <link href="https://burhan.mtg9ing.com/js/assertions-worth-writing/"/>
+    <id>https://burhan.mtg9ing.com/js/assertions-worth-writing/</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>`strictEqual` بتقارن المرجع، و`deepStrictEqual` بتقارن المحتوى والأنواع. استخدام الغلط بينهم بيدي اختبار بيعدّي وهو غلط.</summary>
+  </entry>
+  <entry>
+    <title>fake timers: الوقت اللي بتمتلكه</title>
+    <link href="https://burhan.mtg9ing.com/js/fake-timers/"/>
+    <id>https://burhan.mtg9ing.com/js/fake-timers/</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>الـfake timers بتستبدل `setTimeout` بساعة إنت اللي تقدّمها. الاختبار بيبقى فوري ومحدد، ومش معتمد على سرعة الجهاز.</summary>
+  </entry>
+  <entry>
     <title>Duration و round: 36 ساعة مش دايمًا يوم ونص</title>
     <link href="https://burhan.mtg9ing.com/js/temporal-duration-round/"/>
     <id>https://burhan.mtg9ing.com/js/temporal-duration-round/</id>
@@ -258,33 +286,5 @@
     <id>https://burhan.mtg9ing.com/js/temporal-instant/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>الـInstant هو لحظة على خط الزمن، ومفيش فيه تاريخ ولا ساعة ولا timezone. عشان تشوف ساعة أو يوم، بتحوّله لـZonedDateTime.</summary>
-  </entry>
-  <entry>
-    <title>closure كحالة خاصة: counter و WeakMap</title>
-    <link href="https://burhan.mtg9ing.com/js/closure-state-privacy/"/>
-    <id>https://burhan.mtg9ing.com/js/closure-state-privacy/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>الـclosure بيحفظ متغير مش ظاهر من بره. ده أرخص طريقة تعمل حالة خاصة في JavaScript: مفيش `private` ومفيش مجال للوصول من الخارج.</summary>
-  </entry>
-  <entry>
-    <title>فخاخ الـscope: let في loop و TDZ</title>
-    <link href="https://burhan.mtg9ing.com/js/scope-closure-traps/"/>
-    <id>https://burhan.mtg9ing.com/js/scope-closure-traps/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>`let` في `for` بتعمل binding جديد لكل لفة، و`var` بتعمل واحد للكل. والاسم قبل سطره بيرمي `ReferenceError` مش بيرجّع `undefined`.</summary>
-  </entry>
-  <entry>
-    <title>تقسيم الشغل: سيب الـevent loop يتنفس</title>
-    <link href="https://burhan.mtg9ing.com/js/scheduler-chunking/"/>
-    <id>https://burhan.mtg9ing.com/js/scheduler-chunking/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>الشغل المتزامن بيمنع أي timer أو I/O من التنفيذ لحد ما يخلص. لو الشغل طويل، قسّمه وحط `await` بين الأجزاء عشان الـevent loop ياخد لفة.</summary>
-  </entry>
-  <entry>
-    <title>ترتيب المهام: nextTick و microtask و timer</title>
-    <link href="https://burhan.mtg9ing.com/js/microtask-ordering/"/>
-    <id>https://burhan.mtg9ing.com/js/microtask-ordering/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>الكود المتزامن بيخلص الأول، وبعده الـmicrotasks كلها، وبعدها الـtimers. `process.nextTick` بتتنفذ قبل الـpromise microtasks، والـ`setImmediate` ليه دوره بعد مرحلة الـpoll، فجوه I/O بيسبق أي timer.</summary>
   </entry>
 </feed>

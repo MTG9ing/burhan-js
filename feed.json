@@ -237,6 +237,34 @@
    "date_modified": "2026-12-07T00:00:00Z"
   },
   {
+   "id": "https://burhan.mtg9ing.com/js/test-isolation/",
+   "url": "https://burhan.mtg9ing.com/js/test-isolation/",
+   "title": "كل test في عالمه",
+   "summary": "الـmodule بيتحمّل مرة واحدة ويفضل في الكاش. أي state على مستوى الملف بيتسرب بين الاختبارات، والاختبار اللي بيعدّي لوحده بيفشل في الطابور.",
+   "date_modified": "2026-12-07T00:00:00Z"
+  },
+  {
+   "id": "https://burhan.mtg9ing.com/js/profile-reading/",
+   "url": "https://burhan.mtg9ing.com/js/profile-reading/",
+   "title": "إزاي تقرا profile",
+   "summary": "الـprofile بيديك `hitCount` لكل دالة، وهو عدد المرات اللي الـCPU كان فيها جوه الدالة. أعلى رقم هو المكان اللي تبدأ منه، مش بالضرورة المكان اللي تصلحه.",
+   "date_modified": "2026-12-07T00:00:00Z"
+  },
+  {
+   "id": "https://burhan.mtg9ing.com/js/assertions-worth-writing/",
+   "url": "https://burhan.mtg9ing.com/js/assertions-worth-writing/",
+   "title": "assert اللي بيوقّف الباج",
+   "summary": "`strictEqual` بتقارن المرجع، و`deepStrictEqual` بتقارن المحتوى والأنواع. استخدام الغلط بينهم بيدي اختبار بيعدّي وهو غلط.",
+   "date_modified": "2026-12-07T00:00:00Z"
+  },
+  {
+   "id": "https://burhan.mtg9ing.com/js/fake-timers/",
+   "url": "https://burhan.mtg9ing.com/js/fake-timers/",
+   "title": "fake timers: الوقت اللي بتمتلكه",
+   "summary": "الـfake timers بتستبدل `setTimeout` بساعة إنت اللي تقدّمها. الاختبار بيبقى فوري ومحدد، ومش معتمد على سرعة الجهاز.",
+   "date_modified": "2026-12-07T00:00:00Z"
+  },
+  {
    "id": "https://burhan.mtg9ing.com/js/temporal-duration-round/",
    "url": "https://burhan.mtg9ing.com/js/temporal-duration-round/",
    "title": "Duration و round: 36 ساعة مش دايمًا يوم ونص",
@@ -255,34 +283,6 @@
    "url": "https://burhan.mtg9ing.com/js/temporal-instant/",
    "title": "Temporal.Instant: اللحظة من غير timezone",
    "summary": "الـInstant هو لحظة على خط الزمن، ومفيش فيه تاريخ ولا ساعة ولا timezone. عشان تشوف ساعة أو يوم، بتحوّله لـZonedDateTime.",
-   "date_modified": "2026-12-07T00:00:00Z"
-  },
-  {
-   "id": "https://burhan.mtg9ing.com/js/closure-state-privacy/",
-   "url": "https://burhan.mtg9ing.com/js/closure-state-privacy/",
-   "title": "closure كحالة خاصة: counter و WeakMap",
-   "summary": "الـclosure بيحفظ متغير مش ظاهر من بره. ده أرخص طريقة تعمل حالة خاصة في JavaScript: مفيش `private` ومفيش مجال للوصول من الخارج.",
-   "date_modified": "2026-12-07T00:00:00Z"
-  },
-  {
-   "id": "https://burhan.mtg9ing.com/js/scope-closure-traps/",
-   "url": "https://burhan.mtg9ing.com/js/scope-closure-traps/",
-   "title": "فخاخ الـscope: let في loop و TDZ",
-   "summary": "`let` في `for` بتعمل binding جديد لكل لفة، و`var` بتعمل واحد للكل. والاسم قبل سطره بيرمي `ReferenceError` مش بيرجّع `undefined`.",
-   "date_modified": "2026-12-07T00:00:00Z"
-  },
-  {
-   "id": "https://burhan.mtg9ing.com/js/scheduler-chunking/",
-   "url": "https://burhan.mtg9ing.com/js/scheduler-chunking/",
-   "title": "تقسيم الشغل: سيب الـevent loop يتنفس",
-   "summary": "الشغل المتزامن بيمنع أي timer أو I/O من التنفيذ لحد ما يخلص. لو الشغل طويل، قسّمه وحط `await` بين الأجزاء عشان الـevent loop ياخد لفة.",
-   "date_modified": "2026-12-07T00:00:00Z"
-  },
-  {
-   "id": "https://burhan.mtg9ing.com/js/microtask-ordering/",
-   "url": "https://burhan.mtg9ing.com/js/microtask-ordering/",
-   "title": "ترتيب المهام: nextTick و microtask و timer",
-   "summary": "الكود المتزامن بيخلص الأول، وبعده الـmicrotasks كلها، وبعدها الـtimers. `process.nextTick` بتتنفذ قبل الـpromise microtasks، والـ`setImmediate` ليه دوره بعد مرحلة الـpoll، فجوه I/O بيسبق أي timer.",
    "date_modified": "2026-12-07T00:00:00Z"
   }
  ]
