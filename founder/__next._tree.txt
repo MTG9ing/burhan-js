@@ -1,6 +1,6 @@
-:HL["/burhan-js/_next/static/chunks/2jv_cbuh9ofbv.css","style"]
+:HL["/_next/static/chunks/1szcyf7d86-8t.css","style"]
 :HC["/",""]
-:HL["/burhan-js/founder/founder-cut-400.webp","image",{"imageSrcSet":"/burhan-js/founder/founder-cut-400.webp 400w, /burhan-js/founder/founder-cut-800.webp 800w","imageSizes":"(max-width: 700px) 450px, 700px"}]
+:HL["/founder/founder-cut-400.webp","image",{"imageSrcSet":"/founder/founder-cut-400.webp 400w, /founder/founder-cut-800.webp 800w","imageSizes":"(max-width: 700px) 450px, 700px"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"founder","h":96,"c":"$Q2"}]]
-0:{"b":"QseebeYoUEPZuepVf1bZe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3sZgtRG5CN8z6lLFvl0nD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

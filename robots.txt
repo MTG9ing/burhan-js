@@ -23,4 +23,4 @@ Allow: /burhan-js/
 User-agent: Google-Extended
 Allow: /burhan-js/
 
-Sitemap: https://mtg9ing.github.io/burhan-js/sitemap.xml
+Sitemap: https://burhan.mtg9ing.com/sitemap.xml

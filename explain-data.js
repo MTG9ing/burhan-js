@@ -82,8 +82,8 @@ window.BURHAN_ERRORS = [
  {
   "slug": "not-extensible",
   "title": "إضافة خاصية لكائن مجمّد",
-  "cls": "TypeError",
-  "out": "TypeError: Cannot add property b, object is not extensible",
+  "cls": "",
+  "out": "",
   "line": "Cannot add property x, object is not extensible بعد Object",
   "lesson": "object-freeze-shallow"
  },

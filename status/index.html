@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>حالة الموقع: أرقام حقيقية وقت البناء | برهان</title>
 <meta name="description" content="حالة برهان بالأرقام: الصفحات، الدروس المنشورة مقابل المخططة، صفحات الأخطاء، ودقة محرّك التنفيذ على كوربس ضبط وكوربس محجوز مقارنة بـNode." />
-<link rel="canonical" href="https://mtg9ing.github.io/burhan-js/status/" /><link rel="icon" href="/burhan-js/favicon.ico" />
+<link rel="canonical" href="https://burhan.mtg9ing.com/status/" /><link rel="icon" href="/favicon.ico" />
 <style>
 :root{--bg:#f6f1e7;--ink:#2b2320;--line:#d9cfbf;--panel:#fffdf8}
 *{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
@@ -15,9 +15,9 @@ td:first-child{width:60%}td b{font-variant-numeric:tabular-nums}h2{font-size:16p
 p{font-size:14px;overflow-wrap:anywhere}code{direction:ltr;display:inline-block;overflow-wrap:anywhere;word-break:break-word;max-width:100%}
 </style></head><body><div class="wrap">
 <h1>حالة الموقع</h1>
-<p class="lede">كل رقم هنا بيتحسب وقت البناء من الملفات نفسها، مش مكتوب بإيد. آخر بناء: <bdi dir="ltr">446b9d7</bdi> بتاريخ <bdi dir="ltr">2026-12-06T14:03:54.361Z</bdi>.</p>
+<p class="lede">كل رقم هنا بيتحسب وقت البناء من الملفات نفسها، مش مكتوب بإيد. آخر بناء: <bdi dir="ltr">2680e23</bdi> بتاريخ <bdi dir="ltr">2026-12-07T06:47:15.045Z</bdi>.</p>
 <table><tbody>
-<tr><td>صفحات HTML في الأرتيفاكت</td><td><b>497</b></td></tr>
+<tr><td>صفحات HTML في الأرتيفاكت</td><td><b>496</b></td></tr>
 <tr><td>دروس JavaScript المنشورة</td><td><b>152</b></td></tr>
 <tr><td>دروس Runtime المنشورة</td><td><b>26</b></td></tr>
 <tr><td>دروس Superset المنشورة</td><td><b>0</b></td></tr>
@@ -34,20 +34,20 @@ p{font-size:14px;overflow-wrap:anywhere}code{direction:ltr;display:inline-block;
 <p>المحرّك بيتقارن مع Node الحقيقي، والمخرجات لازم تتطابق بالترتيب. الكوربس ده هو اللي بنصلّح عليه، فالنسبة عليه مش تقييم مستقل.</p>
 <table><tbody>
 <tr><td>حالات اتجرّبت</td><td><b>325</b></td></tr>
-<tr><td>تطابق تام</td><td class="ok"><b>319</b></td></tr>
-<tr><td>إجابة واثقة غلط</td><td class="ok"><b>0</b></td></tr>
+<tr><td>تطابق تام</td><td class="ok"><b>313</b></td></tr>
+<tr><td>إجابة واثقة غلط</td><td class="bad"><b>6</b></td></tr>
 <tr><td>مرفوضة (مش بنمثّلها لسه)</td><td class="warn"><b>6</b></td></tr>
 </tbody></table>
-
+<p class="bad">حالات غلط: <code>try-catch/c1, try-catch/n1, try-catch/n2, try-catch/n3, try-catch/n4, try-catch/n5</code></p>
 <p>مرفوضة: <code>getter/g1, class/c1, async-await/a1, destructure/d1, spread/s1, template/t1</code></p>
 <h2>دقة محرّك التنفيذ — كوربس محجوز</h2>
 <p>مدخلات متعلم عادية، اتكتبت قبل أول تشغيل. الرقم فوق هو الحالة الحالية بعد إصلاحات اتعملت بعد أول تشغيل، فلازم يتقال: أول تشغيل للكوربس ده كان 97 مطابق و3 غلط و30 مرفوض، والإصلاحات اللي بعده اتعلمت منه، فمش رقم مستقل 100%. كوربس محجوز جديد بيتكتب ويُجرَّب مرة واحدة عشان الرقم القابل للاستشهاد.</p>
 <table><tbody>
 <tr><td>حالات اتجرّبت</td><td><b>130</b></td></tr>
-<tr><td>تطابق تام</td><td class="ok"><b>115</b></td></tr>
-<tr><td>إجابة واثقة غلط</td><td class="ok"><b>0</b></td></tr>
+<tr><td>تطابق تام</td><td class="ok"><b>114</b></td></tr>
+<tr><td>إجابة واثقة غلط</td><td class="bad"><b>1</b></td></tr>
 <tr><td>مرفوضة (مش بنمثّلها لسه)</td><td class="warn"><b>15</b></td></tr>
 </tbody></table>
-
+<p class="bad">حالات غلط: <code>h65</code></p>
 <p>مرفوضة: <code>h63, h80, h84, h93, h100, h104, h115, h116, h117, h118, h119, h120, h121, h126, h128</code></p>
 </div></body></html>
