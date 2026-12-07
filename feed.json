@@ -237,6 +237,34 @@
    "date_modified": "2026-12-07T00:00:00Z"
   },
   {
+   "id": "https://burhan.mtg9ing.com/js/servers/",
+   "url": "https://burhan.mtg9ing.com/js/servers/",
+   "title": "الـserver في Node",
+   "summary": "الـserver في Node كائن بيسمع على منفذ، وكل طلب بيوصله كحدث بيتعامل معاه في الـevent loop.",
+   "date_modified": "2026-12-07T00:00:00Z"
+  },
+  {
+   "id": "https://burhan.mtg9ing.com/js/promises/",
+   "url": "https://burhan.mtg9ing.com/js/promises/",
+   "title": "الـPromise",
+   "summary": "الـPromise غلاف لقيمة لسه مجتش، وله ثلاث حالات، والـ`then` بيرجّع Promise جديد فتقدر تسلسل.",
+   "date_modified": "2026-12-07T00:00:00Z"
+  },
+  {
+   "id": "https://burhan.mtg9ing.com/js/parameters/",
+   "url": "https://burhan.mtg9ing.com/js/parameters/",
+   "title": "الـparameters والـarguments",
+   "summary": "الparameters هي الأسماء في تعريف الدالة، والـarguments هي القيم اللي وصلت فعلًا، والفرق بينهم بيظهر مع القيم الافتراضية والـrest.",
+   "date_modified": "2026-12-07T00:00:00Z"
+  },
+  {
+   "id": "https://burhan.mtg9ing.com/js/methods-basics/",
+   "url": "https://burhan.mtg9ing.com/js/methods-basics/",
+   "title": "الـmethods",
+   "summary": "الـmethod دالة متخزّنة في خاصية، و`this` جوّاها بيتحدّد بالكائن اللي قبل النقطة وقت الاستدعاء.",
+   "date_modified": "2026-12-07T00:00:00Z"
+  },
+  {
    "id": "https://burhan.mtg9ing.com/js/test-isolation/",
    "url": "https://burhan.mtg9ing.com/js/test-isolation/",
    "title": "كل test في عالمه",
@@ -255,34 +283,6 @@
    "url": "https://burhan.mtg9ing.com/js/assertions-worth-writing/",
    "title": "assert اللي بيوقّف الباج",
    "summary": "`strictEqual` بتقارن المرجع، و`deepStrictEqual` بتقارن المحتوى والأنواع. استخدام الغلط بينهم بيدي اختبار بيعدّي وهو غلط.",
-   "date_modified": "2026-12-07T00:00:00Z"
-  },
-  {
-   "id": "https://burhan.mtg9ing.com/js/fake-timers/",
-   "url": "https://burhan.mtg9ing.com/js/fake-timers/",
-   "title": "fake timers: الوقت اللي بتمتلكه",
-   "summary": "الـfake timers بتستبدل `setTimeout` بساعة إنت اللي تقدّمها. الاختبار بيبقى فوري ومحدد، ومش معتمد على سرعة الجهاز.",
-   "date_modified": "2026-12-07T00:00:00Z"
-  },
-  {
-   "id": "https://burhan.mtg9ing.com/js/temporal-duration-round/",
-   "url": "https://burhan.mtg9ing.com/js/temporal-duration-round/",
-   "title": "Duration و round: 36 ساعة مش دايمًا يوم ونص",
-   "summary": "الـDuration مدة منفصلة عن أي تاريخ. عشان تحوّلها لأيام أو شهور، لازم تحدد الوحدة الكبيرة، والنتيجة بتعتمد على التقويم.",
-   "date_modified": "2026-12-07T00:00:00Z"
-  },
-  {
-   "id": "https://burhan.mtg9ing.com/js/temporal-zoned-dst/",
-   "url": "https://burhan.mtg9ing.com/js/temporal-zoned-dst/",
-   "title": "Temporal.ZonedDateTime: الساعة اللي بتتكرر وبتنط",
-   "summary": "في يوم تغيير التوقيت فيه ساعة مش موجودة وساعة بتتكرر. الـZonedDateTime بتتعامل مع الاتنين بقواعد واضحة، والـDate القديمة كانت بتخبّي المشكلة.",
-   "date_modified": "2026-12-07T00:00:00Z"
-  },
-  {
-   "id": "https://burhan.mtg9ing.com/js/temporal-instant/",
-   "url": "https://burhan.mtg9ing.com/js/temporal-instant/",
-   "title": "Temporal.Instant: اللحظة من غير timezone",
-   "summary": "الـInstant هو لحظة على خط الزمن، ومفيش فيه تاريخ ولا ساعة ولا timezone. عشان تشوف ساعة أو يوم، بتحوّله لـZonedDateTime.",
    "date_modified": "2026-12-07T00:00:00Z"
   }
  ]

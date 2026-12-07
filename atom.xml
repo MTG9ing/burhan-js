@@ -239,6 +239,34 @@
     <summary>`const` بيمنع إعادة الإسناد، و`let` بيسمح بيها، و`var` فاضل من نسخة قديمة من اللغة.</summary>
   </entry>
   <entry>
+    <title>الـserver في Node</title>
+    <link href="https://burhan.mtg9ing.com/js/servers/"/>
+    <id>https://burhan.mtg9ing.com/js/servers/</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>الـserver في Node كائن بيسمع على منفذ، وكل طلب بيوصله كحدث بيتعامل معاه في الـevent loop.</summary>
+  </entry>
+  <entry>
+    <title>الـPromise</title>
+    <link href="https://burhan.mtg9ing.com/js/promises/"/>
+    <id>https://burhan.mtg9ing.com/js/promises/</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>الـPromise غلاف لقيمة لسه مجتش، وله ثلاث حالات، والـ`then` بيرجّع Promise جديد فتقدر تسلسل.</summary>
+  </entry>
+  <entry>
+    <title>الـparameters والـarguments</title>
+    <link href="https://burhan.mtg9ing.com/js/parameters/"/>
+    <id>https://burhan.mtg9ing.com/js/parameters/</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>الparameters هي الأسماء في تعريف الدالة، والـarguments هي القيم اللي وصلت فعلًا، والفرق بينهم بيظهر مع القيم الافتراضية والـrest.</summary>
+  </entry>
+  <entry>
+    <title>الـmethods</title>
+    <link href="https://burhan.mtg9ing.com/js/methods-basics/"/>
+    <id>https://burhan.mtg9ing.com/js/methods-basics/</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>الـmethod دالة متخزّنة في خاصية، و`this` جوّاها بيتحدّد بالكائن اللي قبل النقطة وقت الاستدعاء.</summary>
+  </entry>
+  <entry>
     <title>كل test في عالمه</title>
     <link href="https://burhan.mtg9ing.com/js/test-isolation/"/>
     <id>https://burhan.mtg9ing.com/js/test-isolation/</id>
@@ -258,33 +286,5 @@
     <id>https://burhan.mtg9ing.com/js/assertions-worth-writing/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`strictEqual` بتقارن المرجع، و`deepStrictEqual` بتقارن المحتوى والأنواع. استخدام الغلط بينهم بيدي اختبار بيعدّي وهو غلط.</summary>
-  </entry>
-  <entry>
-    <title>fake timers: الوقت اللي بتمتلكه</title>
-    <link href="https://burhan.mtg9ing.com/js/fake-timers/"/>
-    <id>https://burhan.mtg9ing.com/js/fake-timers/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>الـfake timers بتستبدل `setTimeout` بساعة إنت اللي تقدّمها. الاختبار بيبقى فوري ومحدد، ومش معتمد على سرعة الجهاز.</summary>
-  </entry>
-  <entry>
-    <title>Duration و round: 36 ساعة مش دايمًا يوم ونص</title>
-    <link href="https://burhan.mtg9ing.com/js/temporal-duration-round/"/>
-    <id>https://burhan.mtg9ing.com/js/temporal-duration-round/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>الـDuration مدة منفصلة عن أي تاريخ. عشان تحوّلها لأيام أو شهور، لازم تحدد الوحدة الكبيرة، والنتيجة بتعتمد على التقويم.</summary>
-  </entry>
-  <entry>
-    <title>Temporal.ZonedDateTime: الساعة اللي بتتكرر وبتنط</title>
-    <link href="https://burhan.mtg9ing.com/js/temporal-zoned-dst/"/>
-    <id>https://burhan.mtg9ing.com/js/temporal-zoned-dst/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>في يوم تغيير التوقيت فيه ساعة مش موجودة وساعة بتتكرر. الـZonedDateTime بتتعامل مع الاتنين بقواعد واضحة، والـDate القديمة كانت بتخبّي المشكلة.</summary>
-  </entry>
-  <entry>
-    <title>Temporal.Instant: اللحظة من غير timezone</title>
-    <link href="https://burhan.mtg9ing.com/js/temporal-instant/"/>
-    <id>https://burhan.mtg9ing.com/js/temporal-instant/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>الـInstant هو لحظة على خط الزمن، ومفيش فيه تاريخ ولا ساعة ولا timezone. عشان تشوف ساعة أو يوم، بتحوّله لـZonedDateTime.</summary>
   </entry>
 </feed>

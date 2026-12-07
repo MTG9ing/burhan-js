@@ -346,6 +346,7 @@
   <url><loc>https://burhan.mtg9ing.com/js/math-round-negative/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/max-safe-integer/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/memory-observe-apis/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/js/methods-basics/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/methods/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/microtask-ordering/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/microtask-starvation/</loc><lastmod>2026-12-07</lastmod></url>
@@ -372,6 +373,7 @@
   <url><loc>https://burhan.mtg9ing.com/js/optional-chaining-basic/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/optional-chaining-call/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/package-exports-conditions/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/js/parameters/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/parseint-radix/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/path-url-edges/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/performance/</loc><lastmod>2026-12-07</lastmod></url>
@@ -384,6 +386,7 @@
   <url><loc>https://burhan.mtg9ing.com/js/promise-losers/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/promise-then-order/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/promise-withresolvers/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/js/promises/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/property-descriptors/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/prototype-chain-lookup/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/prototypes/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1046,6 +1049,7 @@
   <url><loc>https://burhan.mtg9ing.com/js/scheduler-chunking/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/scope-closure-traps/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/scope-closures/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/js/servers/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/seven-primitives/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/shape-dictionary-mode/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/js/sharedarraybuffer-atomics/</loc><lastmod>2026-12-07</lastmod></url>
