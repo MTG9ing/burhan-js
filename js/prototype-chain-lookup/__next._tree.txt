@@ -3,4 +3,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"prototype-chain-lookup","s":["methods","reference","start"]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"track","t":"d","k":"js","s":["about","api-docs","coverage","engine","errors","explain-error","founder","game","glossary","interview","javascript-vs-typescript","let-var-const","map-vs-foreach","playground","preview","privacy","projects","promise-all-race","quiz","reference","search","story","tasks","viz"]},"h":393312,"c":"$Q2"}]]
-0:{"b":"BFKVknbNH_BgWOGFc5QYQ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"IiJiuAwnNq8EcFsraXrP4","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
