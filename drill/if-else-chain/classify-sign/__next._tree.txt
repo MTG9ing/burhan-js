@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/154_uvkqj79bw.css","style"]
+:HC["/",""]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"id","t":"d","k":"classify-sign","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":{"n":"lesson","t":"d","k":"if-else-chain","s":[]},"h":393312,"c":"$Q3"}]]
+1:[["children",{"s":"drill","h":262240,"c":"$Q2"}]]
+0:{"b":"enHeWRd__ltFkflxCjZzt","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
