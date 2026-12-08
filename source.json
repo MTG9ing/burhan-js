@@ -1,10 +1,10 @@
 {
- "commit": "15d1972506290e79186cba61d6060a60ff16a493",
+ "commit": "45b2a3def932d9ef1c3a73976020c83d45a2b877",
  "branch": "master",
  "dirty": false,
  "node": "v22.23.5",
- "at": "2026-12-08T10:24:16.220Z",
- "buildCommit": "15d1972506290e79186cba61d6060a60ff16a493",
+ "at": "2026-12-08T10:33:24.306Z",
+ "buildCommit": "45b2a3def932d9ef1c3a73976020c83d45a2b877",
  "buildNode": "v22.23.5",
- "builtAt": "2026-12-08T10:24:11.141Z"
+ "builtAt": "2026-12-08T10:33:14.103Z"
 }
