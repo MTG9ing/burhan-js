@@ -3,17 +3,17 @@
 > موقع عربي لتعلّم JavaScript من الصفر. كل مثال فيه بيتشغّل قدامك في الصفحة، والناتج منسوخ من تشغيل حقيقي على Node مثبّت الإصدار — مش مكتوب بإيد. مجاني، من غير حساب، ومن غير إعلانات.
 
 - اللغة: عربي (مصري) باتجاه RTL، والمصطلحات التقنية بالإنجليزي زي ما هي.
-- المحتوى: 283 درس في مسار JavaScript، و4 صفحات مقارنة (map مقابل forEach، Promise.all مقابل allSettled، let/var/const، JavaScript مقابل TypeScript)، و639 صفحة مرجعية لدوال اللغة، و46 صفحة شرح أخطاء، ومعجم، ومسابقة، ومقابلة تقنية.
+- المحتوى: 0 درس في مسار JavaScript، و0 صفحات مقارنة (map مقابل forEach، Promise.all مقابل allSettled، let/var/const، JavaScript مقابل TypeScript)، و0 صفحة مرجعية لدوال اللغة، و46 صفحة شرح أخطاء، ومعجم، ومسابقة، ومقابلة تقنية.
 - بنية الدرس: قضية، مثال، برهان متشغّل، تمرين.
 - المؤلف: محمد طلعت غازي (https://github.com/MTG9ing).
 - الاستخدام: اقرأ وانقل مع ذكر المصدر ورابط الصفحة. الكود أمثلة تعليمية.
 
 ## المسارات
 
-- [JavaScript](https://burhan.mtg9ing.com/js/): المسار الكامل، من القيم والأنواع لحد الـevent loop والـgenerators.
-- [المرجع](https://burhan.mtg9ing.com/js/reference/): 639 صفحة لكل دالة: التوقيع، الفهم الغلط الشائع، برهان متشغّل، ورابط MDN.
+- [JavaScript](https://burhan.mtg9ing.com/language/): المسار الكامل، من القيم والأنواع لحد الـevent loop والـgenerators.
+- [المرجع](https://burhan.mtg9ing.com/language/reference/): 0 صفحة لكل دالة: التوقيع، الفهم الغلط الشائع، برهان متشغّل، ورابط MDN.
 - [شرح الأخطاء](https://burhan.mtg9ing.com/explain-error/): 46 خطأ شائع في JavaScript: معناه، ليه بيحصل، وإزاي تصلّحه.
-- [فهرس الدوال](https://burhan.mtg9ing.com/js/methods/): كل الدوال في صفحة واحدة.
+- [فهرس الدوال](https://burhan.mtg9ing.com/language/methods/): كل الدوال في صفحة واحدة.
 - [الملعب](https://burhan.mtg9ing.com/playground/): شغّل كود JavaScript في المتصفح من غير إعداد.
 - [الاختبار](https://burhan.mtg9ing.com/quiz/) و[المقابلة](https://burhan.mtg9ing.com/interview/): أسئلة بتفسير لكل اختيار.
 - [المعجم](https://burhan.mtg9ing.com/glossary/): مصطلحات JavaScript بالعربي والإنجليزي.

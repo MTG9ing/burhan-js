@@ -9,281 +9,281 @@
   <author><name>برهان</name></author>
   <entry>
     <title>ArrayBuffer اللي بيتغيّر طوله: maxByteLength و resize</title>
-    <link href="https://burhan.mtg9ing.com/js/resizable-arraybuffer/"/>
-    <id>https://burhan.mtg9ing.com/js/resizable-arraybuffer/</id>
+    <link href="https://burhan.mtg9ing.com/language/resizable-arraybuffer/"/>
+    <id>https://burhan.mtg9ing.com/language/resizable-arraybuffer/</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>الـArrayBuffer العادي طوله ثابت. لو عملته بسقف `maxByteLength`، `resize` بتغيّر طوله في نفس الذاكرة، والـview اللي من غير طول بتتبع الطول الجديد لوحدها، والبايتات الجديدة بتتصفّر.</summary>
   </entry>
   <entry>
     <title>SharedArrayBuffer و Atomics: ذاكرة بين threads</title>
-    <link href="https://burhan.mtg9ing.com/js/sharedarraybuffer-atomics/"/>
-    <id>https://burhan.mtg9ing.com/js/sharedarraybuffer-atomics/</id>
+    <link href="https://burhan.mtg9ing.com/language/sharedarraybuffer-atomics/"/>
+    <id>https://burhan.mtg9ing.com/language/sharedarraybuffer-atomics/</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>الـSharedArrayBuffer منطقة bytes مشتركة بين threads. والـAtomics بتعمل عمليات مقفولة عليها، فقراءة وكتابة من threadين مش بتضيع.</summary>
   </entry>
   <entry>
     <title>subarray و slice: مشاركة ولا نسخة</title>
-    <link href="https://burhan.mtg9ing.com/js/typed-array-views/"/>
-    <id>https://burhan.mtg9ing.com/js/typed-array-views/</id>
+    <link href="https://burhan.mtg9ing.com/language/typed-array-views/"/>
+    <id>https://burhan.mtg9ing.com/language/typed-array-views/</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>`subarray` بتعمل view على نفس الذاكرة، و`slice` بتنقل نسخة لـbuffer جديد. التعديل على subarray بيظهر في الأصل، والتعديل على slice لأ.</summary>
   </entry>
   <entry>
     <title>الخانات بتقف عند الحد من غير error</title>
-    <link href="https://burhan.mtg9ing.com/js/typed-array-ranges/"/>
-    <id>https://burhan.mtg9ing.com/js/typed-array-ranges/</id>
+    <link href="https://burhan.mtg9ing.com/language/typed-array-ranges/"/>
+    <id>https://burhan.mtg9ing.com/language/typed-array-ranges/</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>كل typed array عنده مدى ثابت. رقم أكبر من المدى بيتقص أو بيتلف، والكتابة بره الطول بتضيع، ومفيش exception في أي واحدة منهم.</summary>
   </entry>
   <entry>
     <title>Uint8Array و النص: bytes مش حروف</title>
-    <link href="https://burhan.mtg9ing.com/js/uint8array-text-bytes/"/>
-    <id>https://burhan.mtg9ing.com/js/uint8array-text-bytes/</id>
+    <link href="https://burhan.mtg9ing.com/language/uint8array-text-bytes/"/>
+    <id>https://burhan.mtg9ing.com/language/uint8array-text-bytes/</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>النص العربي في UTF-8 بياخد byteين لكل حرف. `length` على النص بتعد الحروف، ومفيش `byteLength` على النص: عشان تعرف عدد الـbytes الحقيقي محتاج `TextEncoder`.</summary>
   </entry>
   <entry>
     <title>ArrayBuffer: نفس الـbytes بأكتر من طريقة قراءة</title>
-    <link href="https://burhan.mtg9ing.com/js/arraybuffer-typed-arrays/"/>
-    <id>https://burhan.mtg9ing.com/js/arraybuffer-typed-arrays/</id>
+    <link href="https://burhan.mtg9ing.com/language/arraybuffer-typed-arrays/"/>
+    <id>https://burhan.mtg9ing.com/language/arraybuffer-typed-arrays/</id>
     <updated>2026-12-08T00:00:00Z</updated>
     <summary>الـArrayBuffer منطقة bytes خام، والـtyped array view عليها مش نسخة منها. تقرا نفس الـ8 bytes كـ8 خانات أو كـ4 خانات، والقيمة بتتغيّر معاك.</summary>
   </entry>
   <entry>
     <title>الرفع بيشمل التعريفات مش القيم</title>
-    <link href="https://burhan.mtg9ing.com/js/function-hoisting/"/>
-    <id>https://burhan.mtg9ing.com/js/function-hoisting/</id>
+    <link href="https://burhan.mtg9ing.com/language/function-hoisting/"/>
+    <id>https://burhan.mtg9ing.com/language/function-hoisting/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>تعريفات `function` و`var` بتترفع لفوق النطاق، لكن القيم والـ`let` و`const` لأ. الرفع بيحرّك الإعلان، مش التخصيص.</summary>
   </entry>
   <entry>
     <title>this بيتحدد وقت النداء</title>
-    <link href="https://burhan.mtg9ing.com/js/this-in-methods/"/>
-    <id>https://burhan.mtg9ing.com/js/this-in-methods/</id>
+    <link href="https://burhan.mtg9ing.com/language/this-in-methods/"/>
+    <id>https://burhan.mtg9ing.com/language/this-in-methods/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`this` جوه method بتشاور على الـobject اللي اتنادت منه. لو فصلت الدالة عن الـobject، `this` بتضيع.</summary>
   </entry>
   <entry>
     <title>rest بتجمع الباقي في مصفوفة حقيقية</title>
-    <link href="https://burhan.mtg9ing.com/js/rest-params-basic/"/>
-    <id>https://burhan.mtg9ing.com/js/rest-params-basic/</id>
+    <link href="https://burhan.mtg9ing.com/language/rest-params-basic/"/>
+    <id>https://burhan.mtg9ing.com/language/rest-params-basic/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`...nums` بتجمع الوسائط الزيادة في مصفوفة، والفرق المهم إنها مصفوفة حقيقية فيها `map` و`reduce`، مش object زي `arguments`.</summary>
   </entry>
   <entry>
     <title>القيمة الافتراضية بتشتغل مع undefined بس</title>
-    <link href="https://burhan.mtg9ing.com/js/default-params-basic/"/>
-    <id>https://burhan.mtg9ing.com/js/default-params-basic/</id>
+    <link href="https://burhan.mtg9ing.com/language/default-params-basic/"/>
+    <id>https://burhan.mtg9ing.com/language/default-params-basic/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>القيمة الافتراضية بتتفعّل لما الوسيط يبقى `undefined`، مش لما يكون `null` أو `0` أو `''`. والوسيط اللي قبلها ممكن يشارك في حسابها.</summary>
   </entry>
   <entry>
     <title>السهم بياخد this من مكان كتابته</title>
-    <link href="https://burhan.mtg9ing.com/js/arrow-functions/"/>
-    <id>https://burhan.mtg9ing.com/js/arrow-functions/</id>
+    <link href="https://burhan.mtg9ing.com/language/arrow-functions/"/>
+    <id>https://burhan.mtg9ing.com/language/arrow-functions/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>الدالة السهمية مبتملكش `this` خاص بيها، وبتاخده من النطاق اللي اتكتبت فيه. وده اللي بيخليها مناسبة للـcallbacks، وغير مناسبة كـmethod.</summary>
   </entry>
   <entry>
     <title>declaration بتترفع، expression لأ</title>
-    <link href="https://burhan.mtg9ing.com/js/function-declaration-vs-expression/"/>
-    <id>https://burhan.mtg9ing.com/js/function-declaration-vs-expression/</id>
+    <link href="https://burhan.mtg9ing.com/language/function-declaration-vs-expression/"/>
+    <id>https://burhan.mtg9ing.com/language/function-declaration-vs-expression/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>تعريف `function name() {}` بيتشال لفوق فيبقى متاح قبل سطره. التعبير `const f = function () {}` بيتنفذ في مكانه، فمبيتحطش قبلها.</summary>
   </entry>
   <entry>
     <title>break بيخرج و continue بيتخطى</title>
-    <link href="https://burhan.mtg9ing.com/js/break-continue/"/>
-    <id>https://burhan.mtg9ing.com/js/break-continue/</id>
+    <link href="https://burhan.mtg9ing.com/language/break-continue/"/>
+    <id>https://burhan.mtg9ing.com/language/break-continue/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`break` بيوقف اللفة كلها، و`continue` بيتخطى اللفة الحالية ويكمّل. والاتنين بيشتغلوا على أقرب لوب بس، إلا لو استخدمت label.</summary>
   </entry>
   <entry>
     <title>while و do...while</title>
-    <link href="https://burhan.mtg9ing.com/js/while-loop/"/>
-    <id>https://burhan.mtg9ing.com/js/while-loop/</id>
+    <link href="https://burhan.mtg9ing.com/language/while-loop/"/>
+    <id>https://burhan.mtg9ing.com/language/while-loop/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`while` بتفحص قبل ما تنفّذ، و`do...while` بتنفّذ مرة على الأقل بعدين تفحص. الفرق بيبان لما الشرط كاذب من الأول.</summary>
   </entry>
   <entry>
     <title>for...of بتلف على القيم</title>
-    <link href="https://burhan.mtg9ing.com/js/for-of/"/>
-    <id>https://burhan.mtg9ing.com/js/for-of/</id>
+    <link href="https://burhan.mtg9ing.com/language/for-of/"/>
+    <id>https://burhan.mtg9ing.com/language/for-of/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`for...of` بتقرا القيم من أي حاجة قابلة للتكرار: array ونص وMap وSet وأي إيتريتور. وهي مش بتشتغل على object عادي.</summary>
   </entry>
   <entry>
     <title>for لما تعرف عدد اللفات</title>
-    <link href="https://burhan.mtg9ing.com/js/for-loop/"/>
-    <id>https://burhan.mtg9ing.com/js/for-loop/</id>
+    <link href="https://burhan.mtg9ing.com/language/for-loop/"/>
+    <id>https://burhan.mtg9ing.com/language/for-loop/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`for (بداية; شرط; خطوة)` بتلف لحد ما الشرط يبقى كاذب. العداد معرّف بـ`let` جوه الـfor عشان ميسرّبش.</summary>
   </entry>
   <entry>
     <title>if و else if بيقروا من فوق لتحت</title>
-    <link href="https://burhan.mtg9ing.com/js/if-else-chain/"/>
-    <id>https://burhan.mtg9ing.com/js/if-else-chain/</id>
+    <link href="https://burhan.mtg9ing.com/language/if-else-chain/"/>
+    <id>https://burhan.mtg9ing.com/language/if-else-chain/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>أول شرط صحيح بيتنفذ، والباقي بيتخطى. ترتيب الشروط هو المنطق، مش تفصيلة.</summary>
   </entry>
   <entry>
     <title>?: للتعبير البسيط بس</title>
-    <link href="https://burhan.mtg9ing.com/js/ternary-basic/"/>
-    <id>https://burhan.mtg9ing.com/js/ternary-basic/</id>
+    <link href="https://burhan.mtg9ing.com/language/ternary-basic/"/>
+    <id>https://burhan.mtg9ing.com/language/ternary-basic/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`condition ? a : b` بترجّع واحدة من قيمتين. مناسبة للتعبير القصير، ومتسللة بتبقى صعبة القراءة.</summary>
   </entry>
   <entry>
     <title>??= و ||= و &amp;&amp;= بيسندوا بشرط</title>
-    <link href="https://burhan.mtg9ing.com/js/logical-assignment-operators/"/>
-    <id>https://burhan.mtg9ing.com/js/logical-assignment-operators/</id>
+    <link href="https://burhan.mtg9ing.com/language/logical-assignment-operators/"/>
+    <id>https://burhan.mtg9ing.com/language/logical-assignment-operators/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`a ??= b` بتسند لو `a` كانت `null` أو `undefined`. `a ||= b` بتسند لو `a` كاذبة. `a &amp;&amp;= b` بتسند لو `a` صحيحة.</summary>
   </entry>
   <entry>
     <title>?.() بتنادي بس لو الدالة موجودة</title>
-    <link href="https://burhan.mtg9ing.com/js/optional-chaining-call/"/>
-    <id>https://burhan.mtg9ing.com/js/optional-chaining-call/</id>
+    <link href="https://burhan.mtg9ing.com/language/optional-chaining-call/"/>
+    <id>https://burhan.mtg9ing.com/language/optional-chaining-call/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`obj.fn?.()` بتنادي `fn` لو كانت دالة، وبترجّع `undefined` لو مش موجودة. لكن لو الخاصية موجودة ومش دالة، بترمي `TypeError`.</summary>
   </entry>
   <entry>
     <title>?. بتوقف عند null بدل ما ترمي</title>
-    <link href="https://burhan.mtg9ing.com/js/optional-chaining-basic/"/>
-    <id>https://burhan.mtg9ing.com/js/optional-chaining-basic/</id>
+    <link href="https://burhan.mtg9ing.com/language/optional-chaining-basic/"/>
+    <id>https://burhan.mtg9ing.com/language/optional-chaining-basic/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`obj.a?.b` بترجّع `undefined` لو `obj.a` كانت `null` أو `undefined`، وبتكمّل عادي لو موجودة. الوصول من غير `?.` بيرمي `TypeError`.</summary>
   </entry>
   <entry>
     <title>&amp;&amp; و || بيرجّعوا قيمة مش boolean</title>
-    <link href="https://burhan.mtg9ing.com/js/logical-returns-operand/"/>
-    <id>https://burhan.mtg9ing.com/js/logical-returns-operand/</id>
+    <link href="https://burhan.mtg9ing.com/language/logical-returns-operand/"/>
+    <id>https://burhan.mtg9ing.com/language/logical-returns-operand/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`a || b` بترجّع `a` لو كانت صحيحة، وإلا `b`. و`a &amp;&amp; b` بترجّع `a` لو كانت كاذبة، وإلا `b`. النتيجة قيمة من الطرفين مش `true`/`false`.</summary>
   </entry>
   <entry>
     <title>** أُسّ، ومينفعش تبدأ بأحادي سالب</title>
-    <link href="https://burhan.mtg9ing.com/js/exponent-operator/"/>
-    <id>https://burhan.mtg9ing.com/js/exponent-operator/</id>
+    <link href="https://burhan.mtg9ing.com/language/exponent-operator/"/>
+    <id>https://burhan.mtg9ing.com/language/exponent-operator/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`**` بترفع لقوة، وبتتجمّع من اليمين للشمال. وكتابة `-2 ** 2` خطأ نحوي لأن الأحادي السالب مبيمشيش قبلها.</summary>
   </entry>
   <entry>
     <title>% بترجّع الباقي مش النسبة</title>
-    <link href="https://burhan.mtg9ing.com/js/modulo-remainder/"/>
-    <id>https://burhan.mtg9ing.com/js/modulo-remainder/</id>
+    <link href="https://burhan.mtg9ing.com/language/modulo-remainder/"/>
+    <id>https://burhan.mtg9ing.com/language/modulo-remainder/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`%` هي باقي القسمة، وإشارتها بتتبع المقسوم (الشمال) مش المقسوم عليه. `-7 % 3` بتساوي `-1`.</summary>
   </entry>
   <entry>
     <title>الـobject بيتقارن بمرجعه مش بمحتواه</title>
-    <link href="https://burhan.mtg9ing.com/js/reference-equality/"/>
-    <id>https://burhan.mtg9ing.com/js/reference-equality/</id>
+    <link href="https://burhan.mtg9ing.com/language/reference-equality/"/>
+    <id>https://burhan.mtg9ing.com/language/reference-equality/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>كائنين بنفس المحتوى مش متساويين. المقارنة بتقع على المرجع في الذاكرة، إلا لو كانوا نفس الـobject.</summary>
   </entry>
   <entry>
     <title>ثماني قيم بس كاذبة</title>
-    <link href="https://burhan.mtg9ing.com/js/falsy-eight/"/>
-    <id>https://burhan.mtg9ing.com/js/falsy-eight/</id>
+    <link href="https://burhan.mtg9ing.com/language/falsy-eight/"/>
+    <id>https://burhan.mtg9ing.com/language/falsy-eight/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>القيم الكاذبة ثمانية: false و0 و-0 و0n و'' وnull وundefined وNaN. كل ما سواها صحيح، حتى النص `'0'` والمصفوفة الفاضية.</summary>
   </entry>
   <entry>
     <title>null == undefined بس</title>
-    <link href="https://burhan.mtg9ing.com/js/null-undefined-loose/"/>
-    <id>https://burhan.mtg9ing.com/js/null-undefined-loose/</id>
+    <link href="https://burhan.mtg9ing.com/language/null-undefined-loose/"/>
+    <id>https://burhan.mtg9ing.com/language/null-undefined-loose/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`null` و`undefined` بيساووا بعض بـ`==` وبس. مع أي قيمة تانية، `null ==` بترجّع `false`.</summary>
   </entry>
   <entry>
     <title>=== بيقارن النوع، == بيحوّل</title>
-    <link href="https://burhan.mtg9ing.com/js/strict-vs-loose/"/>
-    <id>https://burhan.mtg9ing.com/js/strict-vs-loose/</id>
+    <link href="https://burhan.mtg9ing.com/language/strict-vs-loose/"/>
+    <id>https://burhan.mtg9ing.com/language/strict-vs-loose/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`===` بتقارن النوع والقيمة مع بعض. `==` بتحوّل الطرفين الأول، والتحويل هو مصدر معظم المفاجآت.</summary>
   </entry>
   <entry>
     <title>كل قيمة بتبقى true إلا الثمانية الكاذبة</title>
-    <link href="https://burhan.mtg9ing.com/js/boolean-conversion/"/>
-    <id>https://burhan.mtg9ing.com/js/boolean-conversion/</id>
+    <link href="https://burhan.mtg9ing.com/language/boolean-conversion/"/>
+    <id>https://burhan.mtg9ing.com/language/boolean-conversion/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>ثماني قيم بس بتتحوّل لـ`false`: false و0 و-0 و0n و'' وnull وundefined وNaN. وكل حاجة تانية `true`، حتى `'0'` و`'false'` و`[]`.</summary>
   </entry>
   <entry>
     <title>parseInt محتاجة radix</title>
-    <link href="https://burhan.mtg9ing.com/js/parseint-radix/"/>
-    <id>https://burhan.mtg9ing.com/js/parseint-radix/</id>
+    <link href="https://burhan.mtg9ing.com/language/parseint-radix/"/>
+    <id>https://burhan.mtg9ing.com/language/parseint-radix/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`parseInt` بتفهم النص حسب الأساس اللي بتحدده، وبلا أساس بتحاول تخمّنه، و`map(parseInt)` بتمرّر الفهرس كأساس.</summary>
   </entry>
   <entry>
     <title>Number بترفض، و parseInt بتقتطع</title>
-    <link href="https://burhan.mtg9ing.com/js/string-to-number/"/>
-    <id>https://burhan.mtg9ing.com/js/string-to-number/</id>
+    <link href="https://burhan.mtg9ing.com/language/string-to-number/"/>
+    <id>https://burhan.mtg9ing.com/language/string-to-number/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`Number` بتحوّل النص كله أو ترجّع `NaN`، و`parseInt` بتقرأ من الأول وتوقف عند أول حرف غريب.</summary>
   </entry>
   <entry>
     <title>تحويل القيم لأرقام بقواعد مش بديهية</title>
-    <link href="https://burhan.mtg9ing.com/js/number-conversion/"/>
-    <id>https://burhan.mtg9ing.com/js/number-conversion/</id>
+    <link href="https://burhan.mtg9ing.com/language/number-conversion/"/>
+    <id>https://burhan.mtg9ing.com/language/number-conversion/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>النص الفاضي و`null` والـarray الفاضية بيتحوّلوا لصفر، و`undefined` والـobject بيتحوّلوا لـ`NaN`.</summary>
   </entry>
   <entry>
     <title>typeof null بترجّع object</title>
-    <link href="https://burhan.mtg9ing.com/js/typeof-null/"/>
-    <id>https://burhan.mtg9ing.com/js/typeof-null/</id>
+    <link href="https://burhan.mtg9ing.com/language/typeof-null/"/>
+    <id>https://burhan.mtg9ing.com/language/typeof-null/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`typeof null` بترجّع `'object'`، ففحص `null` بـ`typeof` مش شغال، والفحص الصح `x === null`.</summary>
   </entry>
   <entry>
     <title>سبعة أنواع أولية وكل حاجة تانية object</title>
-    <link href="https://burhan.mtg9ing.com/js/seven-primitives/"/>
-    <id>https://burhan.mtg9ing.com/js/seven-primitives/</id>
+    <link href="https://burhan.mtg9ing.com/language/seven-primitives/"/>
+    <id>https://burhan.mtg9ing.com/language/seven-primitives/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>الأنواع الأولية سبعة: string و number و boolean و null و undefined و symbol و bigint. وكل حاجة تانية object.</summary>
   </entry>
   <entry>
     <title>إعادة تعريف نفس الاسم بـ let SyntaxError</title>
-    <link href="https://burhan.mtg9ing.com/js/redeclare-let-error/"/>
-    <id>https://burhan.mtg9ing.com/js/redeclare-let-error/</id>
+    <link href="https://burhan.mtg9ing.com/language/redeclare-let-error/"/>
+    <id>https://burhan.mtg9ing.com/language/redeclare-let-error/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`let` و`const` بيرفضوا تعريف نفس الاسم مرتين في نفس النطاق، و`var` كانت بتسمح.</summary>
   </entry>
   <entry>
     <title>var بيتشال لفوق وبيسرّب بره الـblock</title>
-    <link href="https://burhan.mtg9ing.com/js/var-hoisting/"/>
-    <id>https://burhan.mtg9ing.com/js/var-hoisting/</id>
+    <link href="https://burhan.mtg9ing.com/language/var-hoisting/"/>
+    <id>https://burhan.mtg9ing.com/language/var-hoisting/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`var` بيتعمله hoisting على مستوى الـfunction، فبيبان قبل سطره وبيسرّب من البلوكات.</summary>
   </entry>
   <entry>
     <title>الاسم بيعيش جوه الـblock اللي اتكتب فيه</title>
-    <link href="https://burhan.mtg9ing.com/js/block-scope/"/>
-    <id>https://burhan.mtg9ing.com/js/block-scope/</id>
+    <link href="https://burhan.mtg9ing.com/language/block-scope/"/>
+    <id>https://burhan.mtg9ing.com/language/block-scope/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`let` و`const` محدودين بالبلوك `{ }`، والاسم اللي جوه بلوك مش بيبان بره.</summary>
   </entry>
   <entry>
     <title>const مبيمنعش تعديل المحتوى</title>
-    <link href="https://burhan.mtg9ing.com/js/const-not-frozen/"/>
-    <id>https://burhan.mtg9ing.com/js/const-not-frozen/</id>
+    <link href="https://burhan.mtg9ing.com/language/const-not-frozen/"/>
+    <id>https://burhan.mtg9ing.com/language/const-not-frozen/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>object أو array معرّفين بـ`const` تقدر تعدّل جواهم، و`Object.freeze` هي اللي بتقفل التعديل.</summary>
   </entry>
   <entry>
     <title>ابدأ بـ const وغيّرها لـ let لما تحتاج</title>
-    <link href="https://burhan.mtg9ing.com/js/let-const-var/"/>
-    <id>https://burhan.mtg9ing.com/js/let-const-var/</id>
+    <link href="https://burhan.mtg9ing.com/language/let-const-var/"/>
+    <id>https://burhan.mtg9ing.com/language/let-const-var/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>`const` بيمنع إعادة الإسناد، و`let` بيسمح بيها، و`var` فاضل من نسخة قديمة من اللغة.</summary>
   </entry>
   <entry>
     <title>الـserver في Node</title>
-    <link href="https://burhan.mtg9ing.com/js/servers/"/>
-    <id>https://burhan.mtg9ing.com/js/servers/</id>
+    <link href="https://burhan.mtg9ing.com/language/servers/"/>
+    <id>https://burhan.mtg9ing.com/language/servers/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>الـserver في Node كائن بيسمع على منفذ، وكل طلب بيوصله كحدث بيتعامل معاه في الـevent loop.</summary>
   </entry>
