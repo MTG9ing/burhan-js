@@ -78,14 +78,29 @@
   <url><loc>https://burhan.mtg9ing.com/drill/function-declaration-vs-expression/hoist-check/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/function-hoisting/hoist-facts/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/functions/function-forms/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-abort/abort-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-asynciterator/asynciterator-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-at-flatmap/at-flatmap-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-chaining-edge/chaining-facts/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/gem-error-cause/cause-facts/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/gem-fromasync/fromasync-facts/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/gem-groupby/groupby-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-intl/intl-facts/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/gem-iterator-helpers/iterator-helper-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-labels-comma-void/label-facts/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/gem-promise-combos/combos-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-proxy-traps/proxy-trap-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-queuemicrotask/queue-micro-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-randomuuid/uuid-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-reflect/reflect-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-regex/named-group-facts/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/gem-set-methods/set-facts/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/gem-structuredclone/clone-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-tagged-templates/tagged-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-toprimitive/toprimitive-facts/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/gem-using/using-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-weak-collections/weakmap-facts/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://burhan.mtg9ing.com/drill/gem-weakref/weakref-facts/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/gem-withresolvers/withresolvers-facts/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/generator-lazy-sequences/nth-from/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://burhan.mtg9ing.com/drill/generator-two-way/two-way-next/</loc><lastmod>2026-12-08</lastmod></url>
