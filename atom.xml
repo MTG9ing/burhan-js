@@ -5,8 +5,50 @@
   <link href="https://burhan.mtg9ing.com/atom.xml" rel="self"/>
   <link href="https://burhan.mtg9ing.com/"/>
   <id>https://burhan.mtg9ing.com/</id>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-08T00:00:00Z</updated>
   <author><name>برهان</name></author>
+  <entry>
+    <title>ArrayBuffer اللي بيتغيّر طوله: maxByteLength و resize</title>
+    <link href="https://burhan.mtg9ing.com/js/resizable-arraybuffer/"/>
+    <id>https://burhan.mtg9ing.com/js/resizable-arraybuffer/</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>الـArrayBuffer العادي طوله ثابت. لو عملته بسقف `maxByteLength`، `resize` بتغيّر طوله في نفس الذاكرة، والـview اللي من غير طول بتتبع الطول الجديد لوحدها، والبايتات الجديدة بتتصفّر.</summary>
+  </entry>
+  <entry>
+    <title>SharedArrayBuffer و Atomics: ذاكرة بين threads</title>
+    <link href="https://burhan.mtg9ing.com/js/sharedarraybuffer-atomics/"/>
+    <id>https://burhan.mtg9ing.com/js/sharedarraybuffer-atomics/</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>الـSharedArrayBuffer منطقة bytes مشتركة بين threads. والـAtomics بتعمل عمليات مقفولة عليها، فقراءة وكتابة من threadين مش بتضيع.</summary>
+  </entry>
+  <entry>
+    <title>subarray و slice: مشاركة ولا نسخة</title>
+    <link href="https://burhan.mtg9ing.com/js/typed-array-views/"/>
+    <id>https://burhan.mtg9ing.com/js/typed-array-views/</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>`subarray` بتعمل view على نفس الذاكرة، و`slice` بتنقل نسخة لـbuffer جديد. التعديل على subarray بيظهر في الأصل، والتعديل على slice لأ.</summary>
+  </entry>
+  <entry>
+    <title>الخانات بتقف عند الحد من غير error</title>
+    <link href="https://burhan.mtg9ing.com/js/typed-array-ranges/"/>
+    <id>https://burhan.mtg9ing.com/js/typed-array-ranges/</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>كل typed array عنده مدى ثابت. رقم أكبر من المدى بيتقص أو بيتلف، والكتابة بره الطول بتضيع، ومفيش exception في أي واحدة منهم.</summary>
+  </entry>
+  <entry>
+    <title>Uint8Array و النص: bytes مش حروف</title>
+    <link href="https://burhan.mtg9ing.com/js/uint8array-text-bytes/"/>
+    <id>https://burhan.mtg9ing.com/js/uint8array-text-bytes/</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>النص العربي في UTF-8 بياخد byteين لكل حرف. `length` على النص بتعد الحروف، ومفيش `byteLength` على النص: عشان تعرف عدد الـbytes الحقيقي محتاج `TextEncoder`.</summary>
+  </entry>
+  <entry>
+    <title>ArrayBuffer: نفس الـbytes بأكتر من طريقة قراءة</title>
+    <link href="https://burhan.mtg9ing.com/js/arraybuffer-typed-arrays/"/>
+    <id>https://burhan.mtg9ing.com/js/arraybuffer-typed-arrays/</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <summary>الـArrayBuffer منطقة bytes خام، والـtyped array view عليها مش نسخة منها. تقرا نفس الـ8 bytes كـ8 خانات أو كـ4 خانات، والقيمة بتتغيّر معاك.</summary>
+  </entry>
   <entry>
     <title>الرفع بيشمل التعريفات مش القيم</title>
     <link href="https://burhan.mtg9ing.com/js/function-hoisting/"/>
@@ -244,47 +286,5 @@
     <id>https://burhan.mtg9ing.com/js/servers/</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>الـserver في Node كائن بيسمع على منفذ، وكل طلب بيوصله كحدث بيتعامل معاه في الـevent loop.</summary>
-  </entry>
-  <entry>
-    <title>الـPromise</title>
-    <link href="https://burhan.mtg9ing.com/js/promises/"/>
-    <id>https://burhan.mtg9ing.com/js/promises/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>الـPromise غلاف لقيمة لسه مجتش، وله ثلاث حالات، والـ`then` بيرجّع Promise جديد فتقدر تسلسل.</summary>
-  </entry>
-  <entry>
-    <title>الـparameters والـarguments</title>
-    <link href="https://burhan.mtg9ing.com/js/parameters/"/>
-    <id>https://burhan.mtg9ing.com/js/parameters/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>الparameters هي الأسماء في تعريف الدالة، والـarguments هي القيم اللي وصلت فعلًا، والفرق بينهم بيظهر مع القيم الافتراضية والـrest.</summary>
-  </entry>
-  <entry>
-    <title>الـmethods</title>
-    <link href="https://burhan.mtg9ing.com/js/methods-basics/"/>
-    <id>https://burhan.mtg9ing.com/js/methods-basics/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>الـmethod دالة متخزّنة في خاصية، و`this` جوّاها بيتحدّد بالكائن اللي قبل النقطة وقت الاستدعاء.</summary>
-  </entry>
-  <entry>
-    <title>كل test في عالمه</title>
-    <link href="https://burhan.mtg9ing.com/js/test-isolation/"/>
-    <id>https://burhan.mtg9ing.com/js/test-isolation/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>الـmodule بيتحمّل مرة واحدة ويفضل في الكاش. أي state على مستوى الملف بيتسرب بين الاختبارات، والاختبار اللي بيعدّي لوحده بيفشل في الطابور.</summary>
-  </entry>
-  <entry>
-    <title>إزاي تقرا profile</title>
-    <link href="https://burhan.mtg9ing.com/js/profile-reading/"/>
-    <id>https://burhan.mtg9ing.com/js/profile-reading/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>الـprofile بيديك `hitCount` لكل دالة، وهو عدد المرات اللي الـCPU كان فيها جوه الدالة. أعلى رقم هو المكان اللي تبدأ منه، مش بالضرورة المكان اللي تصلحه.</summary>
-  </entry>
-  <entry>
-    <title>assert اللي بيوقّف الباج</title>
-    <link href="https://burhan.mtg9ing.com/js/assertions-worth-writing/"/>
-    <id>https://burhan.mtg9ing.com/js/assertions-worth-writing/</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>`strictEqual` بتقارن المرجع، و`deepStrictEqual` بتقارن المحتوى والأنواع. استخدام الغلط بينهم بيدي اختبار بيعدّي وهو غلط.</summary>
   </entry>
 </feed>
